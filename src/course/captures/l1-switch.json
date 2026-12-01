@@ -1,0 +1,205 @@
+{
+ "stage": "l1-switch",
+ "video": "captures/course/l1-switch/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 21.16,
+ "frames": 497,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 1.26,
+   "type": "move",
+   "name": "switcher",
+   "box": {
+    "x": 221,
+    "y": 10,
+    "w": 154,
+    "h": 28
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 2.073,
+   "type": "click",
+   "name": "switcher",
+   "box": {
+    "x": 221,
+    "y": 10,
+    "w": 154,
+    "h": 28
+   },
+   "x": 298,
+   "y": 24
+  },
+  {
+   "t": 3.187,
+   "type": "spot",
+   "name": "menu",
+   "box": {
+    "x": 221,
+    "y": 42,
+    "w": 256,
+    "h": 218
+   }
+  },
+  {
+   "t": 3.209,
+   "type": "move",
+   "name": "acme-item",
+   "box": {
+    "x": 266,
+    "y": 192,
+    "w": 174,
+    "h": 16
+   },
+   "from": {
+    "x": 298,
+    "y": 24
+   },
+   "ms": 650
+  },
+  {
+   "t": 5.403,
+   "type": "move",
+   "name": "all",
+   "box": {
+    "x": 258,
+    "y": 233,
+    "w": 78,
+    "h": 16
+   },
+   "from": {
+    "x": 353,
+    "y": 200
+   },
+   "ms": 650
+  },
+  {
+   "t": 6.208,
+   "type": "click",
+   "name": "all",
+   "box": {
+    "x": 258,
+    "y": 233,
+    "w": 78,
+    "h": 16
+   },
+   "x": 297,
+   "y": 241
+  },
+  {
+   "t": 8.073,
+   "type": "mark",
+   "name": "workspaces"
+  },
+  {
+   "t": 9.889,
+   "type": "move",
+   "name": "acme-card",
+   "box": {
+    "x": 893,
+    "y": 408,
+    "w": 127,
+    "h": 24
+   },
+   "from": {
+    "x": 297,
+    "y": 241
+   },
+   "ms": 650
+  },
+  {
+   "t": 10.696,
+   "type": "click",
+   "name": "acme-card",
+   "box": {
+    "x": 893,
+    "y": 408,
+    "w": 127,
+    "h": 24
+   },
+   "x": 956.5,
+   "y": 420
+  },
+  {
+   "t": 13.072,
+   "type": "mark",
+   "name": "back"
+  },
+  {
+   "t": 14.308,
+   "type": "move",
+   "name": "user-menu",
+   "box": {
+    "x": 1425,
+    "y": 6,
+    "w": 159,
+    "h": 36
+   },
+   "from": {
+    "x": 956.5,
+    "y": 420
+   },
+   "ms": 650
+  },
+  {
+   "t": 15.109,
+   "type": "click",
+   "name": "user-menu",
+   "box": {
+    "x": 1425,
+    "y": 6,
+    "w": 159,
+    "h": 36
+   },
+   "x": 1504.5,
+   "y": 24
+  },
+  {
+   "t": 16.184,
+   "type": "spot",
+   "name": "user-menu",
+   "box": {
+    "x": 1376,
+    "y": 46,
+    "w": 208,
+    "h": 143
+   }
+  },
+  {
+   "t": 16.207,
+   "type": "move",
+   "name": "switch-item",
+   "box": {
+    "x": 1411,
+    "y": 119,
+    "w": 95,
+    "h": 16
+   },
+   "from": {
+    "x": 1504.5,
+    "y": 24
+   },
+   "ms": 650
+  },
+  {
+   "t": 19.08,
+   "type": "mark",
+   "name": "close"
+  },
+  {
+   "t": 21.16,
+   "type": "end"
+  }
+ ]
+}

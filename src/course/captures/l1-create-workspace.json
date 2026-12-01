@@ -1,0 +1,277 @@
+{
+ "stage": "l1-create-workspace",
+ "video": "captures/course/l1-create-workspace/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 22.68,
+ "frames": 583,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 1.606,
+   "type": "move",
+   "name": "new-workspace",
+   "box": {
+    "x": 1138,
+    "y": 178,
+    "w": 150,
+    "h": 40
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 2.404,
+   "type": "click",
+   "name": "new-workspace",
+   "box": {
+    "x": 1138,
+    "y": 178,
+    "w": 150,
+    "h": 40
+   },
+   "x": 1213,
+   "y": 198
+  },
+  {
+   "t": 4.576,
+   "type": "mark",
+   "name": "form"
+  },
+  {
+   "t": 4.576,
+   "type": "spot",
+   "name": "form",
+   "box": {
+    "x": 561,
+    "y": 161,
+    "w": 478,
+    "h": 312
+   }
+  },
+  {
+   "t": 4.623,
+   "type": "move",
+   "name": "name",
+   "box": {
+    "x": 561,
+    "y": 185,
+    "w": 238,
+    "h": 40
+   },
+   "from": {
+    "x": 1213,
+    "y": 198
+   },
+   "ms": 650
+  },
+  {
+   "t": 5.425,
+   "type": "click",
+   "name": "name",
+   "box": {
+    "x": 561,
+    "y": 185,
+    "w": 238,
+    "h": 40
+   },
+   "x": 680,
+   "y": 205
+  },
+  {
+   "t": 5.8,
+   "type": "type",
+   "name": "name",
+   "box": {
+    "x": 561,
+    "y": 185,
+    "w": 238,
+    "h": 40
+   },
+   "chars": "Acme Electronics"
+  },
+  {
+   "t": 7.1,
+   "type": "typed",
+   "name": "name"
+  },
+  {
+   "t": 7.1,
+   "type": "spot",
+   "name": "slug",
+   "box": {
+    "x": 587,
+    "y": 269,
+    "w": 452,
+    "h": 36
+   }
+  },
+  {
+   "t": 7.829,
+   "type": "move",
+   "name": "cms",
+   "box": {
+    "x": 815,
+    "y": 185,
+    "w": 224,
+    "h": 40
+   },
+   "from": {
+    "x": 680,
+    "y": 205
+   },
+   "ms": 650
+  },
+  {
+   "t": 8.612,
+   "type": "click",
+   "name": "cms",
+   "box": {
+    "x": 815,
+    "y": 185,
+    "w": 224,
+    "h": 40
+   },
+   "x": 927,
+   "y": 205
+  },
+  {
+   "t": 9.081,
+   "type": "spot",
+   "name": "cms-menu",
+   "box": {
+    "x": 815,
+    "y": 229,
+    "w": 256,
+    "h": 325
+   }
+  },
+  {
+   "t": 10.023,
+   "type": "move",
+   "name": "shopify",
+   "box": {
+    "x": 822,
+    "y": 259,
+    "w": 242,
+    "h": 36
+   },
+   "from": {
+    "x": 927,
+    "y": 205
+   },
+   "ms": 650
+  },
+  {
+   "t": 10.818,
+   "type": "click",
+   "name": "shopify",
+   "box": {
+    "x": 822,
+    "y": 259,
+    "w": 242,
+    "h": 36
+   },
+   "x": 943,
+   "y": 277
+  },
+  {
+   "t": 11.719,
+   "type": "move",
+   "name": "desc",
+   "box": {
+    "x": 561,
+    "y": 349,
+    "w": 478,
+    "h": 58
+   },
+   "from": {
+    "x": 943,
+    "y": 277
+   },
+   "ms": 650
+  },
+  {
+   "t": 12.505,
+   "type": "click",
+   "name": "desc",
+   "box": {
+    "x": 561,
+    "y": 349,
+    "w": 478,
+    "h": 58
+   },
+   "x": 800,
+   "y": 378
+  },
+  {
+   "t": 12.88,
+   "type": "type",
+   "name": "desc",
+   "box": {
+    "x": 561,
+    "y": 349,
+    "w": 478,
+    "h": 58
+   },
+   "chars": "Consumer electronics: audio, wearables, cameras and accessories."
+  },
+  {
+   "t": 15.51,
+   "type": "typed",
+   "name": "desc"
+  },
+  {
+   "t": 16.154,
+   "type": "move",
+   "name": "create",
+   "box": {
+    "x": 561,
+    "y": 433,
+    "w": 478,
+    "h": 40
+   },
+   "from": {
+    "x": 800,
+    "y": 378
+   },
+   "ms": 650
+  },
+  {
+   "t": 16.929,
+   "type": "click",
+   "name": "create",
+   "box": {
+    "x": 561,
+    "y": 433,
+    "w": 478,
+    "h": 40
+   },
+   "x": 800,
+   "y": 453
+  },
+  {
+   "t": 17.841,
+   "type": "mark",
+   "name": "created",
+   "url": "/w/acme-electronics"
+  },
+  {
+   "t": 20.364,
+   "type": "mark",
+   "name": "dashboard"
+  },
+  {
+   "t": 22.68,
+   "type": "end"
+  }
+ ]
+}

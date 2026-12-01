@@ -1,0 +1,519 @@
+{
+ "stage": "l2-gallery-setup",
+ "video": "captures/course/l2-gallery-setup/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 45.138,
+ "frames": 2385,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 0.925,
+   "type": "move",
+   "name": "mode-gallery",
+   "box": {
+    "x": 804,
+    "y": 58,
+    "w": 124,
+    "h": 35
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 1.736,
+   "type": "click",
+   "name": "mode-gallery",
+   "box": {
+    "x": 804,
+    "y": 58,
+    "w": 124,
+    "h": 35
+   },
+   "x": 866,
+   "y": 75.5
+  },
+  {
+   "t": 3.819,
+   "type": "move",
+   "name": "scraping",
+   "box": {
+    "x": 72,
+    "y": 232,
+    "w": 140,
+    "h": 28
+   },
+   "from": {
+    "x": 866,
+    "y": 75.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 4.6,
+   "type": "click",
+   "name": "scraping",
+   "box": {
+    "x": 72,
+    "y": 232,
+    "w": 140,
+    "h": 28
+   },
+   "x": 142,
+   "y": 246
+  },
+  {
+   "t": 5.816,
+   "type": "move",
+   "name": "original",
+   "box": {
+    "x": 68,
+    "y": 312,
+    "w": 287,
+    "h": 32
+   },
+   "from": {
+    "x": 142,
+    "y": 246
+   },
+   "ms": 650
+  },
+  {
+   "t": 6.481,
+   "type": "click",
+   "name": "original",
+   "box": {
+    "x": 68,
+    "y": 312,
+    "w": 287,
+    "h": 32
+   },
+   "x": 211.5,
+   "y": 328
+  },
+  {
+   "t": 7.745,
+   "type": "move",
+   "name": "count",
+   "box": {
+    "x": 68,
+    "y": 490,
+    "w": 287,
+    "h": 32
+   },
+   "from": {
+    "x": 211.5,
+    "y": 328
+   },
+   "ms": 650
+  },
+  {
+   "t": 8.421,
+   "type": "click",
+   "name": "count",
+   "box": {
+    "x": 68,
+    "y": 490,
+    "w": 287,
+    "h": 32
+   },
+   "x": 211.5,
+   "y": 506
+  },
+  {
+   "t": 9.468,
+   "type": "move",
+   "name": "scrape-instructions",
+   "box": {
+    "x": 68,
+    "y": 599,
+    "w": 287,
+    "h": 112
+   },
+   "from": {
+    "x": 211.5,
+    "y": 506
+   },
+   "ms": 650
+  },
+  {
+   "t": 10.271,
+   "type": "click",
+   "name": "scrape-instructions",
+   "box": {
+    "x": 68,
+    "y": 599,
+    "w": 287,
+    "h": 112
+   },
+   "x": 211.5,
+   "y": 655
+  },
+  {
+   "t": 10.705,
+   "type": "type",
+   "name": "scrape-instructions",
+   "box": {
+    "x": 68,
+    "y": 599,
+    "w": 287,
+    "h": 112
+   },
+   "chars": "Prefer the brand's own pages. Side, back and detail angles."
+  },
+  {
+   "t": 14.54,
+   "type": "typed",
+   "name": "scrape-instructions"
+  },
+  {
+   "t": 15.137,
+   "type": "move",
+   "name": "advanced",
+   "box": {
+    "x": 68,
+    "y": 729,
+    "w": 287,
+    "h": 16
+   },
+   "from": {
+    "x": 211.5,
+    "y": 655
+   },
+   "ms": 650
+  },
+  {
+   "t": 15.941,
+   "type": "click",
+   "name": "advanced",
+   "box": {
+    "x": 68,
+    "y": 729,
+    "w": 287,
+    "h": 16
+   },
+   "x": 211.5,
+   "y": 737
+  },
+  {
+   "t": 16.832,
+   "type": "spot",
+   "name": "advanced",
+   "box": {
+    "x": 68,
+    "y": 757,
+    "w": 287,
+    "h": 416
+   }
+  },
+  {
+   "t": 19.458,
+   "type": "move",
+   "name": "advanced-close",
+   "box": {
+    "x": 68,
+    "y": 729,
+    "w": 287,
+    "h": 16
+   },
+   "from": {
+    "x": 211.5,
+    "y": 737
+   },
+   "ms": 650
+  },
+  {
+   "t": 20.297,
+   "type": "click",
+   "name": "advanced-close",
+   "box": {
+    "x": 68,
+    "y": 729,
+    "w": 287,
+    "h": 16
+   },
+   "x": 211.5,
+   "y": 737
+  },
+  {
+   "t": 20.686,
+   "type": "mark",
+   "name": "generate"
+  },
+  {
+   "t": 21.471,
+   "type": "move",
+   "name": "generate",
+   "box": {
+    "x": 212,
+    "y": 232,
+    "w": 140,
+    "h": 28
+   },
+   "from": {
+    "x": 211.5,
+    "y": 737
+   },
+   "ms": 650
+  },
+  {
+   "t": 22.271,
+   "type": "click",
+   "name": "generate",
+   "box": {
+    "x": 212,
+    "y": 232,
+    "w": 140,
+    "h": 28
+   },
+   "x": 282,
+   "y": 246
+  },
+  {
+   "t": 23.676,
+   "type": "move",
+   "name": "standard",
+   "box": {
+    "x": 72,
+    "y": 470,
+    "w": 140,
+    "h": 28
+   },
+   "from": {
+    "x": 282,
+    "y": 246
+   },
+   "ms": 650
+  },
+  {
+   "t": 24.48,
+   "type": "click",
+   "name": "standard",
+   "box": {
+    "x": 72,
+    "y": 470,
+    "w": 140,
+    "h": 28
+   },
+   "x": 142,
+   "y": 484
+  },
+  {
+   "t": 25.016,
+   "type": "move",
+   "name": "premium",
+   "box": {
+    "x": 212,
+    "y": 470,
+    "w": 140,
+    "h": 28
+   },
+   "from": {
+    "x": 142,
+    "y": 484
+   },
+   "ms": 650
+  },
+  {
+   "t": 26.545,
+   "type": "move",
+   "name": "gallery-count",
+   "box": {
+    "x": 68,
+    "y": 538,
+    "w": 287,
+    "h": 32
+   },
+   "from": {
+    "x": 282,
+    "y": 484
+   },
+   "ms": 650
+  },
+  {
+   "t": 27.215,
+   "type": "click",
+   "name": "gallery-count",
+   "box": {
+    "x": 68,
+    "y": 538,
+    "w": 287,
+    "h": 32
+   },
+   "x": 211.5,
+   "y": 554
+  },
+  {
+   "t": 27.849,
+   "type": "move",
+   "name": "aspect",
+   "box": {
+    "x": 68,
+    "y": 647,
+    "w": 139,
+    "h": 32
+   },
+   "from": {
+    "x": 211.5,
+    "y": 554
+   },
+   "ms": 650
+  },
+  {
+   "t": 28.535,
+   "type": "click",
+   "name": "aspect",
+   "box": {
+    "x": 68,
+    "y": 647,
+    "w": 139,
+    "h": 32
+   },
+   "x": 137.5,
+   "y": 663
+  },
+  {
+   "t": 29.137,
+   "type": "move",
+   "name": "style",
+   "box": {
+    "x": 68,
+    "y": 715,
+    "w": 287,
+    "h": 32
+   },
+   "from": {
+    "x": 137.5,
+    "y": 663
+   },
+   "ms": 650
+  },
+  {
+   "t": 29.81,
+   "type": "click",
+   "name": "style",
+   "box": {
+    "x": 68,
+    "y": 715,
+    "w": 287,
+    "h": 32
+   },
+   "x": 211.5,
+   "y": 731
+  },
+  {
+   "t": 30.874,
+   "type": "move",
+   "name": "gen-instructions",
+   "box": {
+    "x": 68,
+    "y": 412,
+    "w": 287,
+    "h": 112
+   },
+   "from": {
+    "x": 211.5,
+    "y": 731
+   },
+   "ms": 650
+  },
+  {
+   "t": 31.676,
+   "type": "click",
+   "name": "gen-instructions",
+   "box": {
+    "x": 68,
+    "y": 412,
+    "w": 287,
+    "h": 112
+   },
+   "x": 211.5,
+   "y": 468
+  },
+  {
+   "t": 32.069,
+   "type": "type",
+   "name": "gen-instructions",
+   "box": {
+    "x": 68,
+    "y": 412,
+    "w": 287,
+    "h": 112
+   },
+   "chars": "The product on a modern wooden desk in soft daylight. Keep the product exactly as it is."
+  },
+  {
+   "t": 36.114,
+   "type": "typed",
+   "name": "gen-instructions"
+  },
+  {
+   "t": 36.66,
+   "type": "move",
+   "name": "scene",
+   "box": {
+    "x": 68,
+    "y": 661,
+    "w": 287,
+    "h": 96
+   },
+   "from": {
+    "x": 211.5,
+    "y": 468
+   },
+   "ms": 650
+  },
+  {
+   "t": 37.44,
+   "type": "click",
+   "name": "scene",
+   "box": {
+    "x": 68,
+    "y": 661,
+    "w": 287,
+    "h": 96
+   },
+   "x": 211.5,
+   "y": 709
+  },
+  {
+   "t": 41.149,
+   "type": "move",
+   "name": "branding",
+   "box": {
+    "x": 302,
+    "y": 457,
+    "w": 40,
+    "h": 24
+   },
+   "from": {
+    "x": 211.5,
+    "y": 709
+   },
+   "ms": 650
+  },
+  {
+   "t": 41.813,
+   "type": "spot",
+   "name": "branding",
+   "box": {
+    "x": 68,
+    "y": 442,
+    "w": 287,
+    "h": 79
+   }
+  },
+  {
+   "t": 45.138,
+   "type": "end"
+  }
+ ]
+}

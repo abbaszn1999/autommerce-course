@@ -1,0 +1,404 @@
+{
+  "stage": "v1b-result",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "result",
+      "file": "captures/v1b-result/01-result.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "csvButton": {
+          "x": 1415,
+          "y": 76,
+          "w": 66,
+          "h": 36
+        },
+        "summary": {
+          "x": 422,
+          "y": 136,
+          "w": 92,
+          "h": 15
+        },
+        "first": {
+          "x": 256,
+          "y": 314,
+          "w": 1304,
+          "h": 375
+        },
+        "stats": {
+          "x": 256,
+          "y": 222,
+          "w": 1304,
+          "h": 68
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "group-1",
+      "file": "captures/v1b-result/02-group-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "group": {
+          "x": 256,
+          "y": 48,
+          "w": 1304,
+          "h": 375
+        },
+        "title": {
+          "x": 277,
+          "y": 73,
+          "w": 1191,
+          "h": 20
+        },
+        "sku": {
+          "x": 277,
+          "y": 127,
+          "w": 96,
+          "h": 21
+        },
+        "count": {
+          "x": 1480,
+          "y": 73,
+          "w": 59,
+          "h": 21
+        }
+      },
+      "note": "Sony WH-1000XM5 Wireless Headphones (Black) | 4 images | SKU: ACM-1001"
+    },
+    {
+      "name": "group-2",
+      "file": "captures/v1b-result/03-group-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "group": {
+          "x": 256,
+          "y": 48,
+          "w": 1304,
+          "h": 375
+        },
+        "title": {
+          "x": 277,
+          "y": 73,
+          "w": 1191,
+          "h": 20
+        },
+        "sku": {
+          "x": 277,
+          "y": 127,
+          "w": 96,
+          "h": 21
+        },
+        "count": {
+          "x": 1480,
+          "y": 73,
+          "w": 59,
+          "h": 21
+        }
+      },
+      "note": "Apple AirPods Pro 2 Wireless Earbuds | 5 images | SKU: ACM-1002"
+    },
+    {
+      "name": "group-3",
+      "file": "captures/v1b-result/04-group-3.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "group": {
+          "x": 256,
+          "y": 48,
+          "w": 1304,
+          "h": 342
+        },
+        "title": {
+          "x": 277,
+          "y": 73,
+          "w": 1197,
+          "h": 20
+        },
+        "count": {
+          "x": 1486,
+          "y": 73,
+          "w": 53,
+          "h": 21
+        }
+      },
+      "note": "Google Pixel Buds Wireless Earbuds Case | 1 image | "
+    },
+    {
+      "name": "group-4",
+      "file": "captures/v1b-result/05-group-4.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "group": {
+          "x": 256,
+          "y": 48,
+          "w": 1304,
+          "h": 375
+        },
+        "title": {
+          "x": 277,
+          "y": 73,
+          "w": 1191,
+          "h": 20
+        },
+        "sku": {
+          "x": 277,
+          "y": 127,
+          "w": 96,
+          "h": 21
+        },
+        "count": {
+          "x": 1480,
+          "y": 73,
+          "w": 59,
+          "h": 21
+        }
+      },
+      "note": "Samsung Galaxy Watch6 Classic Smartwatch (Black) | 5 images | SKU: ACM-1003"
+    },
+    {
+      "name": "group-5",
+      "file": "captures/v1b-result/06-group-5.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "group": {
+          "x": 256,
+          "y": 48,
+          "w": 1304,
+          "h": 609
+        },
+        "title": {
+          "x": 277,
+          "y": 73,
+          "w": 1192,
+          "h": 20
+        },
+        "sku": {
+          "x": 277,
+          "y": 127,
+          "w": 96,
+          "h": 21
+        },
+        "count": {
+          "x": 1481,
+          "y": 73,
+          "w": 58,
+          "h": 21
+        }
+      },
+      "note": "Canon EOS R50 Mirrorless Camera | 7 images | SKU: ACM-1004"
+    },
+    {
+      "name": "group-6",
+      "file": "captures/v1b-result/07-group-6.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "group": {
+          "x": 256,
+          "y": 48,
+          "w": 1304,
+          "h": 609
+        },
+        "title": {
+          "x": 277,
+          "y": 73,
+          "w": 1192,
+          "h": 20
+        },
+        "sku": {
+          "x": 277,
+          "y": 127,
+          "w": 96,
+          "h": 21
+        },
+        "count": {
+          "x": 1481,
+          "y": 73,
+          "w": 58,
+          "h": 21
+        }
+      },
+      "note": "Anker 737 Power Bank (PowerCore 24K) | 7 images | SKU: ACM-1005"
+    },
+    {
+      "name": "group-7",
+      "file": "captures/v1b-result/08-group-7.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "group": {
+          "x": 256,
+          "y": 48,
+          "w": 1304,
+          "h": 609
+        },
+        "title": {
+          "x": 277,
+          "y": 73,
+          "w": 1192,
+          "h": 20
+        },
+        "sku": {
+          "x": 277,
+          "y": 126,
+          "w": 96,
+          "h": 21
+        },
+        "count": {
+          "x": 1481,
+          "y": 73,
+          "w": 58,
+          "h": 21
+        }
+      },
+      "note": "Logitech MX Master 3S Wireless Mouse | 7 images | SKU: ACM-1006"
+    },
+    {
+      "name": "group-8",
+      "file": "captures/v1b-result/09-group-8.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "group": {
+          "x": 256,
+          "y": 48,
+          "w": 1304,
+          "h": 375
+        },
+        "title": {
+          "x": 277,
+          "y": 73,
+          "w": 1191,
+          "h": 20
+        },
+        "sku": {
+          "x": 277,
+          "y": 127,
+          "w": 96,
+          "h": 21
+        },
+        "count": {
+          "x": 1480,
+          "y": 73,
+          "w": 59,
+          "h": 21
+        }
+      },
+      "note": "Sony DualSense Wireless Controller (White) | 6 images | SKU: ACM-1007"
+    },
+    {
+      "name": "group-9",
+      "file": "captures/v1b-result/10-group-9.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "group": {
+          "x": 256,
+          "y": 252,
+          "w": 1304,
+          "h": 609
+        },
+        "title": {
+          "x": 277,
+          "y": 277,
+          "w": 1192,
+          "h": 20
+        },
+        "sku": {
+          "x": 277,
+          "y": 330,
+          "w": 96,
+          "h": 21
+        },
+        "count": {
+          "x": 1481,
+          "y": 277,
+          "w": 58,
+          "h": 21
+        }
+      },
+      "note": "Google Nest Mini (2nd Generation) Smart Speaker (Chalk) | 7 images | SKU: ACM-1008"
+    },
+    {
+      "name": "export",
+      "file": "captures/v1b-result/11-export.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/3b24e8ff-ecfe-4608-b780-98c67da82dd1",
+      "boxes": {
+        "csvButton": {
+          "x": 1415,
+          "y": 76,
+          "w": 66,
+          "h": 36
+        },
+        "first": {
+          "x": 256,
+          "y": 314,
+          "w": 1304,
+          "h": 375
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ci-empty",
+      "file": "captures/v1b-result/12-ci-empty.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "dropzone": {
+          "x": 281,
+          "y": 588,
+          "w": 813,
+          "h": 183
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ci-upload",
+      "file": "captures/v1b-result/13-ci-upload.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "dropzone": {
+          "x": 281,
+          "y": 588,
+          "w": 813,
+          "h": 183
+        },
+        "sessionName": {
+          "x": 281,
+          "y": 312,
+          "w": 813,
+          "h": 40
+        },
+        "stats": {
+          "x": 281,
+          "y": 791,
+          "w": 813,
+          "h": 56
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ci-preview",
+      "file": "captures/v1b-result/14-ci-preview.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "preview": {
+          "x": 281,
+          "y": 634,
+          "w": 813,
+          "h": 137
+        },
+        "stats": {
+          "x": 281,
+          "y": 558,
+          "w": 813,
+          "h": 56
+        }
+      },
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "ash": {
+  "l1-workspace-what": 1
+ },
+ "cedar": {
+  "l2-sources-1": 1,
+  "l2-protip": 1
+ },
+ "captures": {
+  "l2-enrich-setup": "retaken once (2nd take is the good one): first take collapsed the new column and typed into a prefilled instruction",
+  "l2-agent": "FIXED IN THE EDIT: the plan's 'You have about 7,368 credits left' is covered by two blur boxes (shot.blurs in lesson2.tsx) from the plan to the end; the edit jumps from the thinking (~37 s) straight to 54 s so the plan never shows unblurred",
+  "l1-header": "retaken once: the first take clicked Messages instead of the theme toggle",
+  "l1-switch": "client workspace description (Waha Lifestyle card) covered by a blur box in the edit"
+ }
+}

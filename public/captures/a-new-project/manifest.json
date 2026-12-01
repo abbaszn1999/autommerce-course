@@ -1,0 +1,549 @@
+{
+  "stage": "a-new-project",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "projects",
+      "file": "captures/a-new-project/01-projects.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence",
+      "boxes": {
+        "newProject": {
+          "x": 1437,
+          "y": 227,
+          "w": 123,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "new-empty",
+      "file": "captures/a-new-project/02-new-empty.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "productKind": {
+          "x": 281,
+          "y": 398,
+          "w": 402,
+          "h": 81
+        },
+        "plpKind": {
+          "x": 691,
+          "y": 398,
+          "w": 402,
+          "h": 81
+        },
+        "sessionName": {
+          "x": 281,
+          "y": 522,
+          "w": 813,
+          "h": 40
+        },
+        "supplier": {
+          "x": 281,
+          "y": 606,
+          "w": 813,
+          "h": 40
+        },
+        "notes": {
+          "x": 281,
+          "y": 690,
+          "w": 813,
+          "h": 58
+        },
+        "dropzone": {
+          "x": 281,
+          "y": 798,
+          "w": 813,
+          "h": 183
+        },
+        "continue": {
+          "x": 281,
+          "y": 1001,
+          "w": 813,
+          "h": 44
+        },
+        "stepper": {
+          "x": 256,
+          "y": 253,
+          "w": 1304,
+          "h": 76
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "new-plp",
+      "file": "captures/a-new-project/03-new-plp.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "productKind": {
+          "x": 281,
+          "y": 398,
+          "w": 402,
+          "h": 81
+        },
+        "plpKind": {
+          "x": 691,
+          "y": 398,
+          "w": 402,
+          "h": 81
+        },
+        "sessionName": {
+          "x": 281,
+          "y": 522,
+          "w": 813,
+          "h": 40
+        },
+        "notes": {
+          "x": 281,
+          "y": 606,
+          "w": 813,
+          "h": 58
+        },
+        "dropzone": {
+          "x": 281,
+          "y": 714,
+          "w": 813,
+          "h": 183
+        },
+        "continue": {
+          "x": 281,
+          "y": 917,
+          "w": 813,
+          "h": 44
+        }
+      },
+      "note": "PLP: categories file, straight to review"
+    },
+    {
+      "name": "new-product",
+      "file": "captures/a-new-project/04-new-product.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "productKind": {
+          "x": 281,
+          "y": 398,
+          "w": 402,
+          "h": 81
+        },
+        "plpKind": {
+          "x": 691,
+          "y": 398,
+          "w": 402,
+          "h": 81
+        },
+        "sessionName": {
+          "x": 281,
+          "y": 522,
+          "w": 813,
+          "h": 40
+        },
+        "supplier": {
+          "x": 281,
+          "y": 606,
+          "w": 813,
+          "h": 40
+        },
+        "notes": {
+          "x": 281,
+          "y": 690,
+          "w": 813,
+          "h": 58
+        },
+        "dropzone": {
+          "x": 281,
+          "y": 798,
+          "w": 813,
+          "h": 183
+        },
+        "continue": {
+          "x": 281,
+          "y": 1001,
+          "w": 813,
+          "h": 44
+        },
+        "stepper": {
+          "x": 256,
+          "y": 253,
+          "w": 1304,
+          "h": 76
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "uploaded",
+      "file": "captures/a-new-project/05-uploaded.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "productKind": {
+          "x": 281,
+          "y": 386,
+          "w": 402,
+          "h": 81
+        },
+        "plpKind": {
+          "x": 691,
+          "y": 386,
+          "w": 402,
+          "h": 81
+        },
+        "sessionName": {
+          "x": 281,
+          "y": 510,
+          "w": 813,
+          "h": 40
+        },
+        "supplier": {
+          "x": 281,
+          "y": 594,
+          "w": 813,
+          "h": 40
+        },
+        "notes": {
+          "x": 281,
+          "y": 678,
+          "w": 813,
+          "h": 58
+        },
+        "dropzone": {
+          "x": 281,
+          "y": 786,
+          "w": 813,
+          "h": 183
+        },
+        "continue": {
+          "x": 281,
+          "y": 1222,
+          "w": 813,
+          "h": 44
+        },
+        "stepper": {
+          "x": 256,
+          "y": 241,
+          "w": 1304,
+          "h": 76
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "supplier-02",
+      "file": "captures/a-new-project/06-supplier-02.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "supplierName": {
+          "x": 281,
+          "y": 650,
+          "w": 813,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "supplier-04",
+      "file": "captures/a-new-project/07-supplier-04.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "supplierName": {
+          "x": 281,
+          "y": 650,
+          "w": 813,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "supplier-06",
+      "file": "captures/a-new-project/08-supplier-06.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "supplierName": {
+          "x": 281,
+          "y": 650,
+          "w": 813,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "supplier-08",
+      "file": "captures/a-new-project/09-supplier-08.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "supplierName": {
+          "x": 281,
+          "y": 650,
+          "w": 813,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "supplier-10",
+      "file": "captures/a-new-project/10-supplier-10.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "supplierName": {
+          "x": 281,
+          "y": 650,
+          "w": 813,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "supplier-12",
+      "file": "captures/a-new-project/11-supplier-12.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "supplierName": {
+          "x": 281,
+          "y": 650,
+          "w": 813,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "supplier-14",
+      "file": "captures/a-new-project/12-supplier-14.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "supplierName": {
+          "x": 281,
+          "y": 650,
+          "w": 813,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "supplier-16",
+      "file": "captures/a-new-project/13-supplier-16.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "supplierName": {
+          "x": 281,
+          "y": 650,
+          "w": 813,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "filled",
+      "file": "captures/a-new-project/14-filled.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "productKind": {
+          "x": 281,
+          "y": 386,
+          "w": 402,
+          "h": 81
+        },
+        "plpKind": {
+          "x": 691,
+          "y": 386,
+          "w": 402,
+          "h": 81
+        },
+        "sessionName": {
+          "x": 281,
+          "y": 510,
+          "w": 813,
+          "h": 40
+        },
+        "supplier": {
+          "x": 281,
+          "y": 594,
+          "w": 813,
+          "h": 40
+        },
+        "notes": {
+          "x": 281,
+          "y": 730,
+          "w": 813,
+          "h": 58
+        },
+        "dropzone": {
+          "x": 281,
+          "y": 838,
+          "w": 813,
+          "h": 183
+        },
+        "continue": {
+          "x": 281,
+          "y": 1274,
+          "w": 813,
+          "h": 44
+        },
+        "stepper": {
+          "x": 256,
+          "y": 241,
+          "w": 1304,
+          "h": 76
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ready-to-continue",
+      "file": "captures/a-new-project/15-ready-to-continue.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/new",
+      "boxes": {
+        "productKind": {
+          "x": 281,
+          "y": -97,
+          "w": 402,
+          "h": 81
+        },
+        "plpKind": {
+          "x": 691,
+          "y": -97,
+          "w": 402,
+          "h": 81
+        },
+        "sessionName": {
+          "x": 281,
+          "y": 27,
+          "w": 813,
+          "h": 40
+        },
+        "supplier": {
+          "x": 281,
+          "y": 111,
+          "w": 813,
+          "h": 40
+        },
+        "notes": {
+          "x": 281,
+          "y": 247,
+          "w": 813,
+          "h": 58
+        },
+        "dropzone": {
+          "x": 281,
+          "y": 355,
+          "w": 813,
+          "h": 183
+        },
+        "continue": {
+          "x": 281,
+          "y": 791,
+          "w": 813,
+          "h": 44
+        },
+        "stepper": {
+          "x": 256,
+          "y": -242,
+          "w": 1304,
+          "h": 76
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "rules-landing",
+      "file": "captures/a-new-project/16-rules-landing.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002/rules",
+      "boxes": {
+        "supplierColumn": {
+          "x": 277,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "masterColumn": {
+          "x": 556,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "preview": {
+          "x": 1139,
+          "y": 295,
+          "w": 421,
+          "h": 40
+        },
+        "confirm": {
+          "x": 1379,
+          "y": 1543,
+          "w": 181,
+          "h": 36
+        }
+      },
+      "note": ""
+    }
+  ],
+  "rulesSelectOptions": [
+    [
+      "SKU",
+      "Product Name",
+      "Brand",
+      "Model",
+      "Cost Price",
+      "Qty"
+    ],
+    [
+      "sku",
+      "Handle",
+      "Title",
+      "Body (HTML)",
+      "Vendor",
+      "Type",
+      "Tags",
+      "Published",
+      "Option1 Name",
+      "Option1 Value",
+      "Option2 Name",
+      "Option2 Value",
+      "Option3 Name",
+      "Option3 Value",
+      "Variant SKU",
+      "Variant Grams",
+      "Variant Inventory Tracker",
+      "Variant Inventory Qty",
+      "Variant Inventory Policy",
+      "Variant Fulfillment Service",
+      "Variant Price",
+      "Variant Compare At Price",
+      "Variant Requires Shipping",
+      "Variant Taxable",
+      "Variant Barcode",
+      "Image Src",
+      "Image Alt Text",
+      "Gift Card",
+      "SEO Title",
+      "SEO Description",
+      "Google Shopping / Google Product Category",
+      "Google Shopping / Gender",
+      "Google Shopping / Age Group",
+      "Google Shopping / MPN",
+      "Google Shopping / AdWords Grouping",
+      "Google Shopping / AdWords Labels",
+      "Google Shopping / Condition",
+      "Google Shopping / Custom Product",
+      "Google Shopping / Custom Label 0",
+      "Google Shopping / Custom Label 1",
+      "Google Shopping / Custom Label 2",
+      "Google Shopping / Custom Label 3",
+      "Google Shopping / Custom Label 4",
+      "Variant Image",
+      "Variant Weight Unit"
+    ]
+  ]
+}

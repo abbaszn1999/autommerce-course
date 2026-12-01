@@ -1,0 +1,188 @@
+{
+  "stage": "c5-tools-export",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "tools-open",
+      "file": "captures/c5-tools-export/01-tools-open.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "header": {
+          "x": 508,
+          "y": 152,
+          "w": 14,
+          "h": 14
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "column-picked",
+      "file": "captures/c5-tools-export/02-column-picked.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "column": {
+          "x": 192,
+          "y": 194,
+          "w": 287,
+          "h": 32
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "markup-preview",
+      "file": "captures/c5-tools-export/03-markup-preview.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "math": {
+          "x": 192,
+          "y": 302,
+          "w": 287,
+          "h": 28
+        },
+        "amount": {
+          "x": 223,
+          "y": 454,
+          "w": 245,
+          "h": 28
+        },
+        "apply": {
+          "x": 192,
+          "y": 844,
+          "w": 287,
+          "h": 40
+        },
+        "preview": {
+          "x": 224,
+          "y": 508,
+          "w": 106,
+          "h": 24
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "markup-applied",
+      "file": "captures/c5-tools-export/04-markup-applied.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "apply": {
+          "x": 192,
+          "y": 844,
+          "w": 287,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ai-typing-18",
+      "file": "captures/c5-tools-export/05-ai-typing-18.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "ask": {
+          "x": 192,
+          "y": 754,
+          "w": 287,
+          "h": 51
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ai-typing-40",
+      "file": "captures/c5-tools-export/06-ai-typing-40.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "ask": {
+          "x": 192,
+          "y": 754,
+          "w": 287,
+          "h": 51
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ai-typing-74",
+      "file": "captures/c5-tools-export/07-ai-typing-74.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "ask": {
+          "x": 192,
+          "y": 754,
+          "w": 287,
+          "h": 51
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ai-plan",
+      "file": "captures/c5-tools-export/08-ai-plan.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "plan": {
+          "x": 225,
+          "y": 918,
+          "w": 241,
+          "h": 14
+        },
+        "runAi": {
+          "x": 225,
+          "y": 1090,
+          "w": 113,
+          "h": 28
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "ai-applied",
+      "file": "captures/c5-tools-export/09-ai-applied.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "tools-results",
+      "file": "captures/c5-tools-export/10-tools-results.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "export-button",
+      "file": "captures/c5-tools-export/11-export-button.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "exportButton": {
+          "x": 192,
+          "y": 848,
+          "w": 287,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "export-dialog",
+      "file": "captures/c5-tools-export/12-export-dialog.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "dialog": {
+          "x": 544,
+          "y": 250,
+          "w": 512,
+          "h": 400
+        }
+      },
+      "note": ""
+    }
+  ]
+}

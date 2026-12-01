@@ -1,0 +1,313 @@
+{
+ "stage": "l2-visualizer",
+ "video": "captures/course/l2-visualizer/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 223.417,
+ "frames": 12752,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 0.915,
+   "type": "move",
+   "name": "mode-visualizer",
+   "box": {
+    "x": 539,
+    "y": 58,
+    "w": 137,
+    "h": 35
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 1.699,
+   "type": "click",
+   "name": "mode-visualizer",
+   "box": {
+    "x": 539,
+    "y": 58,
+    "w": 137,
+    "h": 35
+   },
+   "x": 607.5,
+   "y": 75.5
+  },
+  {
+   "t": 3.845,
+   "type": "move",
+   "name": "image-column",
+   "box": {
+    "x": 68,
+    "y": 256,
+    "w": 287,
+    "h": 32
+   },
+   "from": {
+    "x": 607.5,
+    "y": 75.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 4.55,
+   "type": "click",
+   "name": "image-column",
+   "box": {
+    "x": 68,
+    "y": 256,
+    "w": 287,
+    "h": 32
+   },
+   "x": 211.5,
+   "y": 272
+  },
+  {
+   "t": 5.841,
+   "type": "move",
+   "name": "standard",
+   "box": {
+    "x": 72,
+    "y": 419,
+    "w": 140,
+    "h": 28
+   },
+   "from": {
+    "x": 211.5,
+    "y": 272
+   },
+   "ms": 650
+  },
+  {
+   "t": 6.649,
+   "type": "click",
+   "name": "standard",
+   "box": {
+    "x": 72,
+    "y": 419,
+    "w": 140,
+    "h": 28
+   },
+   "x": 142,
+   "y": 433
+  },
+  {
+   "t": 7.677,
+   "type": "move",
+   "name": "instructions",
+   "box": {
+    "x": 68,
+    "y": 645,
+    "w": 287,
+    "h": 96
+   },
+   "from": {
+    "x": 142,
+    "y": 433
+   },
+   "ms": 650
+  },
+  {
+   "t": 8.491,
+   "type": "click",
+   "name": "instructions",
+   "box": {
+    "x": 68,
+    "y": 645,
+    "w": 287,
+    "h": 96
+   },
+   "x": 211.5,
+   "y": 693
+  },
+  {
+   "t": 9.054,
+   "type": "type",
+   "name": "instructions",
+   "box": {
+    "x": 68,
+    "y": 645,
+    "w": 287,
+    "h": 96
+   },
+   "chars": "Friendly, confident tone for commuters and travellers. Lifestyle scenes in a city."
+  },
+  {
+   "t": 15.646,
+   "type": "typed",
+   "name": "instructions"
+  },
+  {
+   "t": 16.261,
+   "type": "move",
+   "name": "branding",
+   "box": {
+    "x": 315,
+    "y": 457,
+    "w": 40,
+    "h": 24
+   },
+   "from": {
+    "x": 211.5,
+    "y": 693
+   },
+   "ms": 650
+  },
+  {
+   "t": 18.451,
+   "type": "move",
+   "name": "row-1",
+   "box": {
+    "x": 386,
+    "y": 186,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 335,
+    "y": 469
+   },
+   "ms": 650
+  },
+  {
+   "t": 19.27,
+   "type": "click",
+   "name": "row-1",
+   "box": {
+    "x": 386,
+    "y": 186,
+    "w": 14,
+    "h": 14
+   },
+   "x": 393,
+   "y": 193
+  },
+  {
+   "t": 19.979,
+   "type": "move",
+   "name": "visualizer",
+   "box": {
+    "x": 68,
+    "y": 800,
+    "w": 287,
+    "h": 40
+   },
+   "from": {
+    "x": 393,
+    "y": 193
+   },
+   "ms": 650
+  },
+  {
+   "t": 20.761,
+   "type": "click",
+   "name": "visualizer",
+   "box": {
+    "x": 68,
+    "y": 800,
+    "w": 287,
+    "h": 40
+   },
+   "x": 211.5,
+   "y": 820
+  },
+  {
+   "t": 22.173,
+   "type": "mark",
+   "name": "visualizer-start"
+  },
+  {
+   "t": 199.307,
+   "type": "mark",
+   "name": "visualizer-done"
+  },
+  {
+   "t": 203.336,
+   "type": "mark",
+   "name": "show:enrich:visualizerDescription"
+  },
+  {
+   "t": 208.463,
+   "type": "mark",
+   "name": "shown:enrich:visualizerDescription"
+  },
+  {
+   "t": 208.463,
+   "type": "spot",
+   "name": "col:enrich:visualizerDescription",
+   "box": {
+    "x": 1000,
+    "y": 141,
+    "w": 200,
+    "h": 36
+   }
+  },
+  {
+   "t": 209.739,
+   "type": "move",
+   "name": "visual-cell",
+   "box": {
+    "x": 1040,
+    "y": 186,
+    "w": 147,
+    "h": 48
+   },
+   "from": {
+    "x": 211.5,
+    "y": 820
+   },
+   "ms": 650
+  },
+  {
+   "t": 210.66,
+   "type": "click",
+   "name": "visual-cell",
+   "box": {
+    "x": 1040,
+    "y": 186,
+    "w": 147,
+    "h": 48
+   },
+   "x": 1113.5,
+   "y": 210
+  },
+  {
+   "t": 212.636,
+   "type": "spot",
+   "name": "visual-dialog",
+   "box": {
+    "x": 250,
+    "y": 94,
+    "w": 1100,
+    "h": 712
+   }
+  },
+  {
+   "t": 215.066,
+   "type": "mark",
+   "name": "visual-scroll"
+  },
+  {
+   "t": 218.212,
+   "type": "mark",
+   "name": "visual-scroll-2"
+  },
+  {
+   "t": 221.506,
+   "type": "mark",
+   "name": "visual-close"
+  },
+  {
+   "t": 223.417,
+   "type": "end"
+  }
+ ]
+}

@@ -1,0 +1,931 @@
+{
+ "stage": "l2-enrich-setup",
+ "video": "captures/course/l2-enrich-setup/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 78.172,
+ "frames": 3787,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 1.005,
+   "type": "spot",
+   "name": "columns",
+   "box": null
+  },
+  {
+   "t": 11.185,
+   "type": "move",
+   "name": "on-titleTag",
+   "box": {
+    "x": 117,
+    "y": 312,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 12.001,
+   "type": "click",
+   "name": "on-titleTag",
+   "box": {
+    "x": 117,
+    "y": 312,
+    "w": 14,
+    "h": 14
+   },
+   "x": 124,
+   "y": 319
+  },
+  {
+   "t": 12.734,
+   "type": "move",
+   "name": "on-marketingDescription",
+   "box": {
+    "x": 117,
+    "y": 348,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 124,
+    "y": 319
+   },
+   "ms": 650
+  },
+  {
+   "t": 13.526,
+   "type": "click",
+   "name": "on-marketingDescription",
+   "box": {
+    "x": 117,
+    "y": 348,
+    "w": 14,
+    "h": 14
+   },
+   "x": 124,
+   "y": 355
+  },
+  {
+   "t": 14.165,
+   "type": "move",
+   "name": "on-productSpecifications",
+   "box": {
+    "x": 117,
+    "y": 384,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 124,
+    "y": 355
+   },
+   "ms": 650
+  },
+  {
+   "t": 14.969,
+   "type": "click",
+   "name": "on-productSpecifications",
+   "box": {
+    "x": 117,
+    "y": 384,
+    "w": 14,
+    "h": 14
+   },
+   "x": 124,
+   "y": 391
+  },
+  {
+   "t": 15.579,
+   "type": "move",
+   "name": "on-faq",
+   "box": {
+    "x": 117,
+    "y": 420,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 124,
+    "y": 391
+   },
+   "ms": 650
+  },
+  {
+   "t": 16.385,
+   "type": "click",
+   "name": "on-faq",
+   "box": {
+    "x": 117,
+    "y": 420,
+    "w": 14,
+    "h": 14
+   },
+   "x": 124,
+   "y": 427
+  },
+  {
+   "t": 17.59,
+   "type": "move",
+   "name": "reorder",
+   "box": {
+    "x": 99,
+    "y": 421,
+    "w": 12,
+    "h": 12
+   },
+   "from": {
+    "x": 124,
+    "y": 427
+   },
+   "ms": 650
+  },
+  {
+   "t": 18.319,
+   "type": "click",
+   "name": "reorder:down",
+   "box": {
+    "x": 99,
+    "y": 421,
+    "w": 12,
+    "h": 12
+   },
+   "x": 105,
+   "y": 427
+  },
+  {
+   "t": 18.477,
+   "type": "move",
+   "name": "reorder:drag",
+   "box": {
+    "x": 103,
+    "y": 389,
+    "w": 4,
+    "h": 4
+   },
+   "from": {
+    "x": 105,
+    "y": 427
+   },
+   "ms": 900
+  },
+  {
+   "t": 19.632,
+   "type": "mark",
+   "name": "reorder:up",
+   "x": 105,
+   "y": 391
+  },
+  {
+   "t": 20.033,
+   "type": "mark",
+   "name": "enrich-2"
+  },
+  {
+   "t": 20.985,
+   "type": "move",
+   "name": "expand-specs",
+   "box": {
+    "x": 330,
+    "y": 418,
+    "w": 18,
+    "h": 18
+   },
+   "from": {
+    "x": 105,
+    "y": 391
+   },
+   "ms": 650
+  },
+  {
+   "t": 21.786,
+   "type": "click",
+   "name": "expand-specs",
+   "box": {
+    "x": 330,
+    "y": 418,
+    "w": 18,
+    "h": 18
+   },
+   "x": 339,
+   "y": 427
+  },
+  {
+   "t": 22.765,
+   "type": "move",
+   "name": "specs-instruction-open",
+   "box": {
+    "x": 101,
+    "y": 476,
+    "w": 245,
+    "h": 35
+   },
+   "from": {
+    "x": 339,
+    "y": 427
+   },
+   "ms": 650
+  },
+  {
+   "t": 23.578,
+   "type": "click",
+   "name": "specs-instruction-open",
+   "box": {
+    "x": 101,
+    "y": 476,
+    "w": 245,
+    "h": 35
+   },
+   "x": 223.5,
+   "y": 493.5
+  },
+  {
+   "t": 24.194,
+   "type": "spot",
+   "name": "specs-instruction-dialog",
+   "box": {
+    "x": 544,
+    "y": 256,
+    "w": 512,
+    "h": 389
+   }
+  },
+  {
+   "t": 25.121,
+   "type": "type",
+   "name": "specs-instruction",
+   "box": {
+    "x": 569,
+    "y": 383,
+    "w": 462,
+    "h": 158
+   },
+   "chars": "Write the specifications as an HTML table with two columns, Specification and Value. Only confirmed facts about this exact model, no marketing text."
+  },
+  {
+   "t": 31.722,
+   "type": "typed",
+   "name": "specs-instruction"
+  },
+  {
+   "t": 32.325,
+   "type": "move",
+   "name": "specs-instruction-save",
+   "box": {
+    "x": 970,
+    "y": 584,
+    "w": 61,
+    "h": 36
+   },
+   "from": {
+    "x": 223.5,
+    "y": 493.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 33.117,
+   "type": "click",
+   "name": "specs-instruction-save",
+   "box": {
+    "x": 970,
+    "y": 584,
+    "w": 61,
+    "h": 36
+   },
+   "x": 1000.5,
+   "y": 602
+  },
+  {
+   "t": 34.24,
+   "type": "move",
+   "name": "collapse-specs",
+   "box": {
+    "x": 330,
+    "y": 418,
+    "w": 18,
+    "h": 18
+   },
+   "from": {
+    "x": 1000.5,
+    "y": 602
+   },
+   "ms": 650
+  },
+  {
+   "t": 35.058,
+   "type": "click",
+   "name": "collapse-specs",
+   "box": {
+    "x": 330,
+    "y": 418,
+    "w": 18,
+    "h": 18
+   },
+   "x": 339,
+   "y": 427
+  },
+  {
+   "t": 35.442,
+   "type": "mark",
+   "name": "enrich-3"
+  },
+  {
+   "t": 35.617,
+   "type": "move",
+   "name": "add-column",
+   "box": {
+    "x": 92,
+    "y": 452,
+    "w": 263,
+    "h": 32
+   },
+   "from": {
+    "x": 339,
+    "y": 427
+   },
+   "ms": 650
+  },
+  {
+   "t": 36.409,
+   "type": "click",
+   "name": "add-column",
+   "box": {
+    "x": 92,
+    "y": 452,
+    "w": 263,
+    "h": 32
+   },
+   "x": 223.5,
+   "y": 468
+  },
+  {
+   "t": 36.861,
+   "type": "type",
+   "name": "column-name",
+   "box": {
+    "x": 105,
+    "y": 491,
+    "w": 237,
+    "h": 32
+   },
+   "chars": "Key selling points"
+  },
+  {
+   "t": 38.458,
+   "type": "typed",
+   "name": "column-name"
+  },
+  {
+   "t": 38.587,
+   "type": "move",
+   "name": "add-column-confirm",
+   "box": {
+    "x": 227,
+    "y": 533,
+    "w": 116,
+    "h": 28
+   },
+   "from": {
+    "x": 223.5,
+    "y": 468
+   },
+   "ms": 650
+  },
+  {
+   "t": 39.388,
+   "type": "click",
+   "name": "add-column-confirm",
+   "box": {
+    "x": 227,
+    "y": 533,
+    "w": 116,
+    "h": 28
+   },
+   "x": 285,
+   "y": 547
+  },
+  {
+   "t": 40.727,
+   "type": "move",
+   "name": "ksp-instruction-open",
+   "box": {
+    "x": 101,
+    "y": 575,
+    "w": 245,
+    "h": 35
+   },
+   "from": {
+    "x": 285,
+    "y": 547
+   },
+   "ms": 650
+  },
+  {
+   "t": 41.532,
+   "type": "click",
+   "name": "ksp-instruction-open",
+   "box": {
+    "x": 101,
+    "y": 575,
+    "w": 245,
+    "h": 35
+   },
+   "x": 223.5,
+   "y": 592.5
+  },
+  {
+   "t": 42.11,
+   "type": "spot",
+   "name": "ksp-instruction-dialog",
+   "box": {
+    "x": 544,
+    "y": 256,
+    "w": 512,
+    "h": 389
+   }
+  },
+  {
+   "t": 42.986,
+   "type": "type",
+   "name": "ksp-instruction",
+   "box": {
+    "x": 569,
+    "y": 383,
+    "w": 462,
+    "h": 158
+   },
+   "chars": "Three to five short bullet points a shopper cares about. Lead each one with the benefit."
+  },
+  {
+   "t": 46.221,
+   "type": "typed",
+   "name": "ksp-instruction"
+  },
+  {
+   "t": 46.802,
+   "type": "move",
+   "name": "ksp-instruction-save",
+   "box": {
+    "x": 970,
+    "y": 584,
+    "w": 61,
+    "h": 36
+   },
+   "from": {
+    "x": 223.5,
+    "y": 592.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 47.6,
+   "type": "click",
+   "name": "ksp-instruction-save",
+   "box": {
+    "x": 970,
+    "y": 584,
+    "w": 61,
+    "h": 36
+   },
+   "x": 1000.5,
+   "y": 602
+  },
+  {
+   "t": 48.645,
+   "type": "move",
+   "name": "collapse-ksp",
+   "box": {
+    "x": 330,
+    "y": 454,
+    "w": 18,
+    "h": 18
+   },
+   "from": {
+    "x": 1000.5,
+    "y": 602
+   },
+   "ms": 650
+  },
+  {
+   "t": 49.464,
+   "type": "click",
+   "name": "collapse-ksp",
+   "box": {
+    "x": 330,
+    "y": 454,
+    "w": 18,
+    "h": 18
+   },
+   "x": 339,
+   "y": 463
+  },
+  {
+   "t": 49.845,
+   "type": "mark",
+   "name": "enrich-4"
+  },
+  {
+   "t": 50.252,
+   "type": "spot",
+   "name": "sources",
+   "box": {
+    "x": 68,
+    "y": 561,
+    "w": 287,
+    "h": 291
+   }
+  },
+  {
+   "t": 50.461,
+   "type": "move",
+   "name": "none",
+   "box": {
+    "x": 318,
+    "y": 561,
+    "w": 37,
+    "h": 20
+   },
+   "from": {
+    "x": 339,
+    "y": 463
+   },
+   "ms": 650
+  },
+  {
+   "t": 51.284,
+   "type": "click",
+   "name": "none",
+   "box": {
+    "x": 318,
+    "y": 561,
+    "w": 37,
+    "h": 20
+   },
+   "x": 336.5,
+   "y": 571
+  },
+  {
+   "t": 52.479,
+   "type": "move",
+   "name": "src-SKU",
+   "box": {
+    "x": 92,
+    "y": 663,
+    "w": 263,
+    "h": 28
+   },
+   "from": {
+    "x": 336.5,
+    "y": 571
+   },
+   "ms": 650
+  },
+  {
+   "t": 53.302,
+   "type": "click",
+   "name": "src-SKU",
+   "box": {
+    "x": 92,
+    "y": 663,
+    "w": 263,
+    "h": 28
+   },
+   "x": 223.5,
+   "y": 677
+  },
+  {
+   "t": 53.77,
+   "type": "move",
+   "name": "src-Product Name",
+   "box": {
+    "x": 92,
+    "y": 695,
+    "w": 263,
+    "h": 28
+   },
+   "from": {
+    "x": 223.5,
+    "y": 677
+   },
+   "ms": 650
+  },
+  {
+   "t": 54.566,
+   "type": "click",
+   "name": "src-Product Name",
+   "box": {
+    "x": 92,
+    "y": 695,
+    "w": 263,
+    "h": 28
+   },
+   "x": 223.5,
+   "y": 709
+  },
+  {
+   "t": 55.037,
+   "type": "move",
+   "name": "src-Brand",
+   "box": {
+    "x": 92,
+    "y": 727,
+    "w": 263,
+    "h": 28
+   },
+   "from": {
+    "x": 223.5,
+    "y": 709
+   },
+   "ms": 650
+  },
+  {
+   "t": 55.845,
+   "type": "click",
+   "name": "src-Brand",
+   "box": {
+    "x": 92,
+    "y": 727,
+    "w": 263,
+    "h": 28
+   },
+   "x": 223.5,
+   "y": 741
+  },
+  {
+   "t": 56.355,
+   "type": "move",
+   "name": "src-Model",
+   "box": {
+    "x": 92,
+    "y": 755,
+    "w": 263,
+    "h": 28
+   },
+   "from": {
+    "x": 223.5,
+    "y": 741
+   },
+   "ms": 650
+  },
+  {
+   "t": 57.188,
+   "type": "click",
+   "name": "src-Model",
+   "box": {
+    "x": 92,
+    "y": 755,
+    "w": 263,
+    "h": 28
+   },
+   "x": 223.5,
+   "y": 769
+  },
+  {
+   "t": 57.537,
+   "type": "mark",
+   "name": "enrich-5"
+  },
+  {
+   "t": 58.263,
+   "type": "move",
+   "name": "settings",
+   "box": {
+    "x": 68,
+    "y": 710,
+    "w": 90,
+    "h": 16
+   },
+   "from": {
+    "x": 223.5,
+    "y": 769
+   },
+   "ms": 650
+  },
+  {
+   "t": 59.043,
+   "type": "click",
+   "name": "settings",
+   "box": {
+    "x": 68,
+    "y": 710,
+    "w": 90,
+    "h": 16
+   },
+   "x": 113,
+   "y": 718
+  },
+  {
+   "t": 59.964,
+   "type": "move",
+   "name": "language",
+   "box": {
+    "x": 76,
+    "y": 751,
+    "w": 279,
+    "h": 32
+   },
+   "from": {
+    "x": 113,
+    "y": 718
+   },
+   "ms": 650
+  },
+  {
+   "t": 61.582,
+   "type": "move",
+   "name": "global-instruction-open",
+   "box": {
+    "x": 76,
+    "y": 692,
+    "w": 279,
+    "h": 35
+   },
+   "from": {
+    "x": 215.5,
+    "y": 767
+   },
+   "ms": 650
+  },
+  {
+   "t": 62.368,
+   "type": "click",
+   "name": "global-instruction-open",
+   "box": {
+    "x": 76,
+    "y": 692,
+    "w": 279,
+    "h": 35
+   },
+   "x": 215.5,
+   "y": 709.5
+  },
+  {
+   "t": 62.798,
+   "type": "spot",
+   "name": "global-instruction-dialog",
+   "box": {
+    "x": 544,
+    "y": 236,
+    "w": 512,
+    "h": 429
+   }
+  },
+  {
+   "t": 63.536,
+   "type": "type",
+   "name": "global-instruction",
+   "box": {
+    "x": 569,
+    "y": 403,
+    "w": 462,
+    "h": 158
+   },
+   "chars": "Write in a clear, friendly voice for tech shoppers. Use metric units."
+  },
+  {
+   "t": 65.892,
+   "type": "typed",
+   "name": "global-instruction"
+  },
+  {
+   "t": 66.54,
+   "type": "move",
+   "name": "global-instruction-save",
+   "box": {
+    "x": 970,
+    "y": 604,
+    "w": 61,
+    "h": 36
+   },
+   "from": {
+    "x": 215.5,
+    "y": 709.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 67.346,
+   "type": "click",
+   "name": "global-instruction-save",
+   "box": {
+    "x": 970,
+    "y": 604,
+    "w": 61,
+    "h": 36
+   },
+   "x": 1000.5,
+   "y": 622
+  },
+  {
+   "t": 68.772,
+   "type": "move",
+   "name": "preset-save",
+   "box": {
+    "x": 316,
+    "y": 207,
+    "w": 39,
+    "h": 28
+   },
+   "from": {
+    "x": 1000.5,
+    "y": 622
+   },
+   "ms": 650
+  },
+  {
+   "t": 69.598,
+   "type": "click",
+   "name": "preset-save",
+   "box": {
+    "x": 316,
+    "y": 207,
+    "w": 39,
+    "h": 28
+   },
+   "x": 335.5,
+   "y": 221
+  },
+  {
+   "t": 70.123,
+   "type": "type",
+   "name": "preset-name",
+   "box": {
+    "x": 601,
+    "y": 489,
+    "w": 398,
+    "h": 36
+   },
+   "chars": "Acme electronics"
+  },
+  {
+   "t": 71.721,
+   "type": "typed",
+   "name": "preset-name"
+  },
+  {
+   "t": 71.847,
+   "type": "move",
+   "name": "preset-save-confirm",
+   "box": {
+    "x": 938,
+    "y": 541,
+    "w": 61,
+    "h": 36
+   },
+   "from": {
+    "x": 335.5,
+    "y": 221
+   },
+   "ms": 650
+  },
+  {
+   "t": 72.633,
+   "type": "click",
+   "name": "preset-save-confirm",
+   "box": {
+    "x": 938,
+    "y": 541,
+    "w": 61,
+    "h": 36
+   },
+   "x": 968.5,
+   "y": 559
+  },
+  {
+   "t": 74.239,
+   "type": "mark",
+   "name": "saved"
+  },
+  {
+   "t": 74.478,
+   "type": "move",
+   "name": "preset",
+   "box": {
+    "x": 68,
+    "y": 207,
+    "w": 242,
+    "h": 28
+   },
+   "from": {
+    "x": 968.5,
+    "y": 559
+   },
+   "ms": 650
+  },
+  {
+   "t": 78.172,
+   "type": "end"
+  }
+ ]
+}

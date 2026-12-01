@@ -1,0 +1,849 @@
+{
+  "stage": "v3-visualizer",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "list",
+      "file": "captures/v3-visualizer/01-list.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer",
+      "boxes": {
+        "navItem": {
+          "x": 8,
+          "y": 356,
+          "w": 176,
+          "h": 28
+        },
+        "card": {
+          "x": 342,
+          "y": 601,
+          "w": 45,
+          "h": 20
+        },
+        "newProject": {
+          "x": 1461,
+          "y": 215,
+          "w": 99,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "open",
+      "file": "captures/v3-visualizer/02-open.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "aside": {
+          "x": 0,
+          "y": 103,
+          "w": 320,
+          "h": 790
+        },
+        "grid": {
+          "x": 337,
+          "y": 164,
+          "w": 2326,
+          "h": 692
+        },
+        "imageSelect": {
+          "x": 16,
+          "y": 216,
+          "w": 287,
+          "h": 32
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "columns",
+      "file": "captures/v3-visualizer/03-columns.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "imageSelect": {
+          "x": 16,
+          "y": 216,
+          "w": 287,
+          "h": 32
+        },
+        "columns": {
+          "x": 16,
+          "y": 302,
+          "w": 287,
+          "h": 253
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "quality",
+      "file": "captures/v3-visualizer/04-quality.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "quality": {
+          "x": 16,
+          "y": 225,
+          "w": 287,
+          "h": 445
+        },
+        "standard": {
+          "x": 20,
+          "y": 294,
+          "w": 140,
+          "h": 28
+        },
+        "premium": {
+          "x": 160,
+          "y": 294,
+          "w": 140,
+          "h": 28
+        },
+        "layoutButton": {
+          "x": 16,
+          "y": 363,
+          "w": 287,
+          "h": 121
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "layout-zigzag",
+      "file": "captures/v3-visualizer/05-layout-zigzag.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 210,
+          "y": 70,
+          "w": 1180,
+          "h": 760
+        },
+        "rail": {
+          "x": 1089,
+          "y": 71,
+          "w": 300,
+          "h": 758
+        },
+        "toggle": {
+          "x": 979,
+          "y": 98,
+          "w": 86,
+          "h": 25
+        },
+        "stage": {
+          "x": 211,
+          "y": 71,
+          "w": 1178,
+          "h": 758
+        },
+        "cancel": {
+          "x": 1105,
+          "y": 785,
+          "w": 130,
+          "h": 32
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "layout-zigzag-images",
+      "file": "captures/v3-visualizer/06-layout-zigzag-images.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 210,
+          "y": 70,
+          "w": 1180,
+          "h": 760
+        },
+        "rail": {
+          "x": 1089,
+          "y": 71,
+          "w": 300,
+          "h": 758
+        },
+        "toggle": {
+          "x": 979,
+          "y": 98,
+          "w": 86,
+          "h": 25
+        },
+        "stage": {
+          "x": 211,
+          "y": 71,
+          "w": 1178,
+          "h": 758
+        },
+        "cancel": {
+          "x": 1105,
+          "y": 785,
+          "w": 130,
+          "h": 32
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "layout-feature-grid",
+      "file": "captures/v3-visualizer/07-layout-feature-grid.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 210,
+          "y": 70,
+          "w": 1180,
+          "h": 760
+        },
+        "rail": {
+          "x": 1089,
+          "y": 71,
+          "w": 300,
+          "h": 758
+        },
+        "toggle": {
+          "x": 979,
+          "y": 98,
+          "w": 86,
+          "h": 25
+        },
+        "stage": {
+          "x": 211,
+          "y": 71,
+          "w": 1178,
+          "h": 758
+        },
+        "cancel": {
+          "x": 1105,
+          "y": 785,
+          "w": 130,
+          "h": 32
+        },
+        "item": {
+          "x": 1097,
+          "y": 193,
+          "w": 284,
+          "h": 52
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "layout-carousel",
+      "file": "captures/v3-visualizer/08-layout-carousel.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 210,
+          "y": 70,
+          "w": 1180,
+          "h": 760
+        },
+        "rail": {
+          "x": 1089,
+          "y": 71,
+          "w": 300,
+          "h": 758
+        },
+        "toggle": {
+          "x": 979,
+          "y": 98,
+          "w": 86,
+          "h": 25
+        },
+        "stage": {
+          "x": 211,
+          "y": 71,
+          "w": 1178,
+          "h": 758
+        },
+        "cancel": {
+          "x": 1105,
+          "y": 785,
+          "w": 130,
+          "h": 32
+        },
+        "item": {
+          "x": 1097,
+          "y": 247,
+          "w": 284,
+          "h": 52
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "layout-showcase",
+      "file": "captures/v3-visualizer/09-layout-showcase.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 210,
+          "y": 70,
+          "w": 1180,
+          "h": 760
+        },
+        "rail": {
+          "x": 1089,
+          "y": 71,
+          "w": 300,
+          "h": 758
+        },
+        "toggle": {
+          "x": 979,
+          "y": 98,
+          "w": 86,
+          "h": 25
+        },
+        "stage": {
+          "x": 211,
+          "y": 71,
+          "w": 1178,
+          "h": 758
+        },
+        "cancel": {
+          "x": 1105,
+          "y": 785,
+          "w": 130,
+          "h": 32
+        },
+        "item": {
+          "x": 1097,
+          "y": 463,
+          "w": 284,
+          "h": 52
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "layout-count",
+      "file": "captures/v3-visualizer/10-layout-count.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 210,
+          "y": 70,
+          "w": 1180,
+          "h": 760
+        },
+        "rail": {
+          "x": 1089,
+          "y": 71,
+          "w": 300,
+          "h": 758
+        },
+        "toggle": {
+          "x": 979,
+          "y": 98,
+          "w": 86,
+          "h": 25
+        },
+        "stage": {
+          "x": 211,
+          "y": 71,
+          "w": 1178,
+          "h": 758
+        },
+        "cancel": {
+          "x": 1105,
+          "y": 785,
+          "w": 130,
+          "h": 32
+        },
+        "more": {
+          "x": 1040,
+          "y": 789,
+          "w": 28,
+          "h": 28
+        },
+        "fewer": {
+          "x": 859,
+          "y": 789,
+          "w": 28,
+          "h": 28
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "layout-themes",
+      "file": "captures/v3-visualizer/11-layout-themes.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 210,
+          "y": 70,
+          "w": 1180,
+          "h": 760
+        },
+        "rail": {
+          "x": 1089,
+          "y": 71,
+          "w": 300,
+          "h": 758
+        },
+        "toggle": {
+          "x": 979,
+          "y": 98,
+          "w": 86,
+          "h": 25
+        },
+        "stage": {
+          "x": 211,
+          "y": 71,
+          "w": 1178,
+          "h": 758
+        },
+        "cancel": {
+          "x": 1105,
+          "y": 785,
+          "w": 130,
+          "h": 32
+        },
+        "themeButton": {
+          "x": 649,
+          "y": 789,
+          "w": 116,
+          "h": 28
+        },
+        "panel": {
+          "x": 227,
+          "y": 382,
+          "w": 845,
+          "h": 383
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "instruct-1",
+      "file": "captures/v3-visualizer/12-instruct-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "instructions": {
+          "x": 16,
+          "y": 520,
+          "w": 287,
+          "h": 96
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "instruct-2",
+      "file": "captures/v3-visualizer/13-instruct-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "instructions": {
+          "x": 16,
+          "y": 520,
+          "w": 287,
+          "h": 96
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "instruct-3",
+      "file": "captures/v3-visualizer/14-instruct-3.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "instructions": {
+          "x": 16,
+          "y": 520,
+          "w": 287,
+          "h": 96
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "branding",
+      "file": "captures/v3-visualizer/15-branding.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "branding": {
+          "x": 263,
+          "y": 709,
+          "w": 40,
+          "h": 24
+        },
+        "panel": {
+          "x": 16,
+          "y": 772,
+          "w": 287,
+          "h": 281
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "rows-selected",
+      "file": "captures/v3-visualizer/16-rows-selected.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "run": {
+          "x": 16,
+          "y": 792,
+          "w": 287,
+          "h": 40
+        },
+        "firstRow": {
+          "x": 358,
+          "y": 219,
+          "w": 14,
+          "h": 14
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "progress-01",
+      "file": "captures/v3-visualizer/17-progress-01.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-02",
+      "file": "captures/v3-visualizer/18-progress-02.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-03",
+      "file": "captures/v3-visualizer/19-progress-03.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-04",
+      "file": "captures/v3-visualizer/20-progress-04.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-05",
+      "file": "captures/v3-visualizer/21-progress-05.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-06",
+      "file": "captures/v3-visualizer/22-progress-06.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-07",
+      "file": "captures/v3-visualizer/23-progress-07.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-08",
+      "file": "captures/v3-visualizer/24-progress-08.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-09",
+      "file": "captures/v3-visualizer/25-progress-09.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-10",
+      "file": "captures/v3-visualizer/26-progress-10.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-11",
+      "file": "captures/v3-visualizer/27-progress-11.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-12",
+      "file": "captures/v3-visualizer/28-progress-12.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "results",
+      "file": "captures/v3-visualizer/29-results.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "grid": {
+          "x": 337,
+          "y": 164,
+          "w": 2326,
+          "h": 692
+        },
+        "eye": {
+          "x": 405,
+          "y": 219,
+          "w": 20,
+          "h": 20
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-row",
+      "file": "captures/v3-visualizer/30-robot-row.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "eye": {
+          "x": 405,
+          "y": 705,
+          "w": 20,
+          "h": 20
+        },
+        "row": {
+          "x": 337,
+          "y": 695,
+          "w": 2326,
+          "h": 81
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-hero",
+      "file": "captures/v3-visualizer/31-robot-hero.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-scroll-1",
+      "file": "captures/v3-visualizer/32-robot-scroll-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-scroll-2",
+      "file": "captures/v3-visualizer/33-robot-scroll-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-swipe-1",
+      "file": "captures/v3-visualizer/34-robot-swipe-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":550,\"y\":1079,\"w\":980,\"h\":558}"
+    },
+    {
+      "name": "robot-swipe-2",
+      "file": "captures/v3-visualizer/35-robot-swipe-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":550,\"y\":1079,\"w\":980,\"h\":558}"
+    },
+    {
+      "name": "kitchen-row",
+      "file": "captures/v3-visualizer/36-kitchen-row.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "eye": {
+          "x": 405,
+          "y": 786,
+          "w": 20,
+          "h": 20
+        },
+        "row": {
+          "x": 337,
+          "y": 776,
+          "w": 2326,
+          "h": 81
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "kitchen-hero",
+      "file": "captures/v3-visualizer/37-kitchen-hero.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "kitchen-scroll-1",
+      "file": "captures/v3-visualizer/38-kitchen-scroll-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "kitchen-scroll-2",
+      "file": "captures/v3-visualizer/39-kitchen-scroll-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "kitchen-swipe-1",
+      "file": "captures/v3-visualizer/40-kitchen-swipe-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":550,\"y\":1048,\"w\":980,\"h\":558}"
+    },
+    {
+      "name": "kitchen-swipe-2",
+      "file": "captures/v3-visualizer/41-kitchen-swipe-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":550,\"y\":1048,\"w\":980,\"h\":558}"
+    }
+  ],
+  "runSeconds": 136
+}

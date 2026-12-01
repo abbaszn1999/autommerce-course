@@ -1,0 +1,368 @@
+{
+  "stage": "g1-discover",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "nav",
+      "file": "captures/g1-discover/01-nav.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/growth-sync",
+      "boxes": {
+        "group": {
+          "x": 8,
+          "y": 296,
+          "w": 199,
+          "h": 33
+        },
+        "research": {
+          "x": 8,
+          "y": 365,
+          "w": 199,
+          "h": 28
+        },
+        "customize": {
+          "x": 8,
+          "y": 395,
+          "w": 199,
+          "h": 28
+        },
+        "sync": {
+          "x": 8,
+          "y": 425,
+          "w": 199,
+          "h": 28
+        },
+        "wallet": {
+          "x": 8,
+          "y": 455,
+          "w": 199,
+          "h": 28
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "landing",
+      "file": "captures/g1-discover/02-landing.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "toggle": {
+          "x": 1546,
+          "y": 69,
+          "w": 36,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "projects",
+      "file": "captures/g1-discover/03-projects.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "panel": {
+          "x": 1332,
+          "y": 56,
+          "w": 260,
+          "h": 836
+        },
+        "test": {
+          "x": 1353,
+          "y": 203,
+          "w": 190,
+          "h": 45
+        },
+        "yyy": {
+          "x": 1353,
+          "y": 264,
+          "w": 190,
+          "h": 45
+        },
+        "third": {
+          "x": 1353,
+          "y": 324,
+          "w": 190,
+          "h": 45
+        },
+        "newProject": {
+          "x": 1444,
+          "y": 117,
+          "w": 36,
+          "h": 36
+        },
+        "limit": {
+          "x": 1347,
+          "y": 149,
+          "w": 232,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "niches",
+      "file": "captures/g1-discover/04-niches.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "tab": {
+          "x": 737,
+          "y": 65,
+          "w": 71,
+          "h": 28
+        },
+        "stepper": {
+          "x": 737,
+          "y": 65,
+          "w": 778,
+          "h": 28
+        },
+        "card": {
+          "x": 745,
+          "y": 224,
+          "w": 762,
+          "h": 125
+        },
+        "heading": {
+          "x": 745,
+          "y": 123,
+          "w": 80,
+          "h": 20
+        },
+        "chat": {
+          "x": 725,
+          "y": 57,
+          "w": 802,
+          "h": 834
+        },
+        "locked": {
+          "x": 648,
+          "y": 77,
+          "w": 60,
+          "h": 21
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "catalog",
+      "file": "captures/g1-discover/05-catalog.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "tab": {
+          "x": 784,
+          "y": 65,
+          "w": 79,
+          "h": 28
+        },
+        "tip": {
+          "x": 950,
+          "y": 122,
+          "w": 167,
+          "h": 25
+        },
+        "niche": {
+          "x": 718,
+          "y": 192,
+          "w": 760,
+          "h": 49
+        },
+        "products": {
+          "x": 1360,
+          "y": 208,
+          "w": 70,
+          "h": 16
+        },
+        "firstRows": {
+          "x": 718,
+          "y": 241,
+          "w": 760,
+          "h": 73
+        },
+        "summary": {
+          "x": 9,
+          "y": 151,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "catalog-counts",
+      "file": "captures/g1-discover/06-catalog-counts.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "row": {
+          "x": 718,
+          "y": 241,
+          "w": 760,
+          "h": 73
+        },
+        "count": {
+          "x": 1449,
+          "y": 268,
+          "w": 13,
+          "h": 16
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "tip",
+      "file": "captures/g1-discover/07-tip.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "dialog": {
+          "x": 544,
+          "y": 224,
+          "w": 512,
+          "h": 452
+        },
+        "recommendation": {
+          "x": 569,
+          "y": 351,
+          "w": 462,
+          "h": 105
+        },
+        "example": {
+          "x": 569,
+          "y": 472,
+          "w": 462,
+          "h": 180
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "seeds",
+      "file": "captures/g1-discover/08-seeds.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "tab": {
+          "x": 895,
+          "y": 65,
+          "w": 97,
+          "h": 28
+        },
+        "market": {
+          "x": 58,
+          "y": 629,
+          "w": 262,
+          "h": 33
+        },
+        "cap": {
+          "x": 745,
+          "y": 171,
+          "w": 162,
+          "h": 27
+        },
+        "family": {
+          "x": 746,
+          "y": 254,
+          "w": 1265,
+          "h": 57
+        },
+        "rows": {
+          "x": 746,
+          "y": 348,
+          "w": 1265,
+          "h": 38
+        },
+        "totals": {
+          "x": 745,
+          "y": 686,
+          "w": 762,
+          "h": 185
+        },
+        "raw": {
+          "x": 25,
+          "y": 455,
+          "w": 683,
+          "h": 159
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "seeds-selected",
+      "file": "captures/g1-discover/09-seeds-selected.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "row": {
+          "x": 746,
+          "y": 425,
+          "w": 1265,
+          "h": 38
+        },
+        "rows": {
+          "x": 746,
+          "y": 463,
+          "w": 1265,
+          "h": 38
+        },
+        "totals": {
+          "x": 745,
+          "y": 686,
+          "w": 762,
+          "h": 185
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "seeds-sample",
+      "file": "captures/g1-discover/10-seeds-sample.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "row": {
+          "x": 746,
+          "y": 425,
+          "w": 1265,
+          "h": 38
+        },
+        "sample": {
+          "x": 746,
+          "y": 463,
+          "w": 1265,
+          "h": 110
+        },
+        "totals": {
+          "x": 745,
+          "y": 686,
+          "w": 762,
+          "h": 185
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "seeds-right",
+      "file": "captures/g1-discover/11-seeds-right.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {
+        "row": {
+          "x": 241,
+          "y": 425,
+          "w": 1265,
+          "h": 38
+        },
+        "sample": {
+          "x": 241,
+          "y": 463,
+          "w": 1265,
+          "h": 110
+        },
+        "totals": {
+          "x": 745,
+          "y": 686,
+          "w": 762,
+          "h": 185
+        }
+      },
+      "note": ""
+    }
+  ]
+}

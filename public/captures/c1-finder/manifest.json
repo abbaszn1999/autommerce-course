@@ -1,0 +1,383 @@
+{
+  "stage": "c1-finder",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "workspace",
+      "file": "captures/c1-finder/01-workspace.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "finderRail": {
+          "x": 8,
+          "y": 243,
+          "w": 159,
+          "h": 39
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "finder-open",
+      "file": "captures/c1-finder/02-finder-open.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "sourceUrlsToggle": {
+          "x": 199,
+          "y": 302,
+          "w": 14,
+          "h": 14
+        },
+        "imagesToggle": {
+          "x": 199,
+          "y": 338,
+          "w": 14,
+          "h": 14
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "source-urls-on",
+      "file": "captures/c1-finder/03-source-urls-on.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "card": {
+          "x": 192,
+          "y": 292,
+          "w": 287,
+          "h": 189
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "source-columns",
+      "file": "captures/c1-finder/04-source-columns.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "productName": {
+          "x": 216,
+          "y": 691,
+          "w": 263,
+          "h": 28
+        },
+        "brand": {
+          "x": 216,
+          "y": 723,
+          "w": 263,
+          "h": 28
+        },
+        "model": {
+          "x": 216,
+          "y": 755,
+          "w": 263,
+          "h": 28
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "rows-selected",
+      "file": "captures/c1-finder/05-rows-selected.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "header": {
+          "x": 508,
+          "y": 152,
+          "w": 14,
+          "h": 14
+        },
+        "run": {
+          "x": 192,
+          "y": 800,
+          "w": 287,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "sources-progress-01",
+      "file": "captures/c1-finder/06-sources-progress-01.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-02",
+      "file": "captures/c1-finder/07-sources-progress-02.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-03",
+      "file": "captures/c1-finder/08-sources-progress-03.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-04",
+      "file": "captures/c1-finder/09-sources-progress-04.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-05",
+      "file": "captures/c1-finder/10-sources-progress-05.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-06",
+      "file": "captures/c1-finder/11-sources-progress-06.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-07",
+      "file": "captures/c1-finder/12-sources-progress-07.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-08",
+      "file": "captures/c1-finder/13-sources-progress-08.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-09",
+      "file": "captures/c1-finder/14-sources-progress-09.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-10",
+      "file": "captures/c1-finder/15-sources-progress-10.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-11",
+      "file": "captures/c1-finder/16-sources-progress-11.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-progress-12",
+      "file": "captures/c1-finder/17-sources-progress-12.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "sources-done",
+      "file": "captures/c1-finder/18-sources-done.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-on",
+      "file": "captures/c1-finder/19-images-on.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "card": {
+          "x": 192,
+          "y": 481,
+          "w": 287,
+          "h": 382
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "images-sources",
+      "file": "captures/c1-finder/20-images-sources.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "sourceUrls": {
+          "x": 216,
+          "y": 755,
+          "w": 263,
+          "h": 28
+        },
+        "productName": {
+          "x": 216,
+          "y": 568,
+          "w": 263,
+          "h": 28
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "images-ready",
+      "file": "captures/c1-finder/21-images-ready.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "run": {
+          "x": 192,
+          "y": 800,
+          "w": 287,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "images-progress-01",
+      "file": "captures/c1-finder/22-images-progress-01.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-02",
+      "file": "captures/c1-finder/23-images-progress-02.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-03",
+      "file": "captures/c1-finder/24-images-progress-03.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-04",
+      "file": "captures/c1-finder/25-images-progress-04.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-05",
+      "file": "captures/c1-finder/26-images-progress-05.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-06",
+      "file": "captures/c1-finder/27-images-progress-06.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-07",
+      "file": "captures/c1-finder/28-images-progress-07.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-08",
+      "file": "captures/c1-finder/29-images-progress-08.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-09",
+      "file": "captures/c1-finder/30-images-progress-09.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-10",
+      "file": "captures/c1-finder/31-images-progress-10.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-11",
+      "file": "captures/c1-finder/32-images-progress-11.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-12",
+      "file": "captures/c1-finder/33-images-progress-12.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-13",
+      "file": "captures/c1-finder/34-images-progress-13.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-14",
+      "file": "captures/c1-finder/35-images-progress-14.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-15",
+      "file": "captures/c1-finder/36-images-progress-15.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-16",
+      "file": "captures/c1-finder/37-images-progress-16.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-17",
+      "file": "captures/c1-finder/38-images-progress-17.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-18",
+      "file": "captures/c1-finder/39-images-progress-18.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-progress-19",
+      "file": "captures/c1-finder/40-images-progress-19.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "images-done",
+      "file": "captures/c1-finder/41-images-done.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,8566 @@
+{
+ "l1-workspace-what": {
+  "hash": "efa2b9989a94",
+  "take": "0fe6ab1b4f77",
+  "seconds": 9.958,
+  "heard": "Everything in Automerse happens inside a workspace. Think of it as one store. It's catalog projects, it's categories, it's team, and it's agents, all in one place.",
+  "words": [
+   {
+    "w": "Everything",
+    "s": 0,
+    "e": 0.52
+   },
+   {
+    "w": "in",
+    "s": 0.52,
+    "e": 0.84
+   },
+   {
+    "w": "Automerse",
+    "s": 0.84,
+    "e": 1.26
+   },
+   {
+    "w": "happens",
+    "s": 1.26,
+    "e": 1.62
+   },
+   {
+    "w": "inside",
+    "s": 1.62,
+    "e": 2.04
+   },
+   {
+    "w": "a",
+    "s": 2.04,
+    "e": 2.24
+   },
+   {
+    "w": "workspace",
+    "s": 2.24,
+    "e": 2.62
+   },
+   {
+    "w": "Think",
+    "s": 3.4,
+    "e": 3.42
+   },
+   {
+    "w": "of",
+    "s": 3.42,
+    "e": 3.52
+   },
+   {
+    "w": "it",
+    "s": 3.52,
+    "e": 3.58
+   },
+   {
+    "w": "as",
+    "s": 3.58,
+    "e": 3.82
+   },
+   {
+    "w": "one",
+    "s": 3.82,
+    "e": 4.02
+   },
+   {
+    "w": "store",
+    "s": 4.02,
+    "e": 4.26
+   },
+   {
+    "w": "It's",
+    "s": 4.74,
+    "e": 5
+   },
+   {
+    "w": "catalog",
+    "s": 5,
+    "e": 5.14
+   },
+   {
+    "w": "projects",
+    "s": 5.14,
+    "e": 5.68
+   },
+   {
+    "w": "it's",
+    "s": 6.06,
+    "e": 6.28
+   },
+   {
+    "w": "categories",
+    "s": 6.28,
+    "e": 6.6
+   },
+   {
+    "w": "it's",
+    "s": 7.08,
+    "e": 7.34
+   },
+   {
+    "w": "team",
+    "s": 7.34,
+    "e": 7.58
+   },
+   {
+    "w": "and",
+    "s": 7.68,
+    "e": 7.92
+   },
+   {
+    "w": "it's",
+    "s": 7.92,
+    "e": 8.18
+   },
+   {
+    "w": "agents",
+    "s": 8.18,
+    "e": 8.4
+   },
+   {
+    "w": "all",
+    "s": 8.98,
+    "e": 9.12
+   },
+   {
+    "w": "in",
+    "s": 9.12,
+    "e": 9.38
+   },
+   {
+    "w": "one",
+    "s": 9.38,
+    "e": 9.56
+   },
+   {
+    "w": "place",
+    "s": 9.56,
+    "e": 9.84
+   }
+  ]
+ },
+ "l1-signin": {
+  "hash": "ab284649a934",
+  "take": "d6652c716671",
+  "seconds": 8.658,
+  "heard": "Automerse OS lives at platform.automerse.com. Sign in with Google or with your email and password. Forgot your password? Reset it right here.",
+  "words": [
+   {
+    "w": "Automerse",
+    "s": 0,
+    "e": 0.56
+   },
+   {
+    "w": "OS",
+    "s": 0.56,
+    "e": 1
+   },
+   {
+    "w": "lives",
+    "s": 1,
+    "e": 1.42
+   },
+   {
+    "w": "at",
+    "s": 1.42,
+    "e": 1.62
+   },
+   {
+    "w": "platform",
+    "s": 1.62,
+    "e": 2.04
+   },
+   {
+    "w": "automerse",
+    "s": 2.04,
+    "e": 2.74
+   },
+   {
+    "w": "com",
+    "s": 2.74,
+    "e": 3.38
+   },
+   {
+    "w": "Sign",
+    "s": 3.94,
+    "e": 3.94
+   },
+   {
+    "w": "in",
+    "s": 3.94,
+    "e": 4.08
+   },
+   {
+    "w": "with",
+    "s": 4.08,
+    "e": 4.28
+   },
+   {
+    "w": "Google",
+    "s": 4.28,
+    "e": 4.48
+   },
+   {
+    "w": "or",
+    "s": 4.48,
+    "e": 5.04
+   },
+   {
+    "w": "with",
+    "s": 5.04,
+    "e": 5.24
+   },
+   {
+    "w": "your",
+    "s": 5.24,
+    "e": 5.4
+   },
+   {
+    "w": "email",
+    "s": 5.4,
+    "e": 5.68
+   },
+   {
+    "w": "and",
+    "s": 5.68,
+    "e": 5.98
+   },
+   {
+    "w": "password",
+    "s": 5.98,
+    "e": 6.22
+   },
+   {
+    "w": "Forgot",
+    "s": 6.8,
+    "e": 6.94
+   },
+   {
+    "w": "your",
+    "s": 6.94,
+    "e": 7.22
+   },
+   {
+    "w": "password",
+    "s": 7.22,
+    "e": 7.34
+   },
+   {
+    "w": "Reset",
+    "s": 8.02,
+    "e": 8.1
+   },
+   {
+    "w": "it",
+    "s": 8.1,
+    "e": 8.26
+   },
+   {
+    "w": "right",
+    "s": 8.26,
+    "e": 8.46
+   },
+   {
+    "w": "here",
+    "s": 8.46,
+    "e": 8.62
+   }
+  ]
+ },
+ "l1-workspace-create": {
+  "hash": "946ba4af981b",
+  "take": "fe6f73d51cde",
+  "seconds": 14.094,
+  "heard": "Your workspaces live here. Let's create a new one for our store. Give the workspace a name, choose your platform, Shopify or WooCommerce, and the web address fills in by itself. Add a short description if you like, then create the workspace.",
+  "words": [
+   {
+    "w": "Your",
+    "s": 0,
+    "e": 0.36
+   },
+   {
+    "w": "workspaces",
+    "s": 0.36,
+    "e": 0.88
+   },
+   {
+    "w": "live",
+    "s": 0.88,
+    "e": 1.16
+   },
+   {
+    "w": "here",
+    "s": 1.16,
+    "e": 1.38
+   },
+   {
+    "w": "Let's",
+    "s": 2,
+    "e": 2.12
+   },
+   {
+    "w": "create",
+    "s": 2.12,
+    "e": 2.3
+   },
+   {
+    "w": "a",
+    "s": 2.3,
+    "e": 2.46
+   },
+   {
+    "w": "new",
+    "s": 2.46,
+    "e": 2.62
+   },
+   {
+    "w": "one",
+    "s": 2.62,
+    "e": 2.74
+   },
+   {
+    "w": "for",
+    "s": 2.74,
+    "e": 2.86
+   },
+   {
+    "w": "our",
+    "s": 2.86,
+    "e": 3.12
+   },
+   {
+    "w": "store",
+    "s": 3.12,
+    "e": 3.3
+   },
+   {
+    "w": "Give",
+    "s": 4,
+    "e": 4.08
+   },
+   {
+    "w": "the",
+    "s": 4.08,
+    "e": 4.26
+   },
+   {
+    "w": "workspace",
+    "s": 4.26,
+    "e": 4.52
+   },
+   {
+    "w": "a",
+    "s": 4.52,
+    "e": 4.78
+   },
+   {
+    "w": "name",
+    "s": 4.78,
+    "e": 4.96
+   },
+   {
+    "w": "choose",
+    "s": 5.62,
+    "e": 5.64
+   },
+   {
+    "w": "your",
+    "s": 5.64,
+    "e": 5.86
+   },
+   {
+    "w": "platform",
+    "s": 5.86,
+    "e": 6.22
+   },
+   {
+    "w": "Shopify",
+    "s": 6.9,
+    "e": 7.04
+   },
+   {
+    "w": "or",
+    "s": 7.04,
+    "e": 7.46
+   },
+   {
+    "w": "WooCommerce",
+    "s": 7.46,
+    "e": 8
+   },
+   {
+    "w": "and",
+    "s": 8.32,
+    "e": 8.58
+   },
+   {
+    "w": "the",
+    "s": 8.58,
+    "e": 8.72
+   },
+   {
+    "w": "web",
+    "s": 8.72,
+    "e": 8.88
+   },
+   {
+    "w": "address",
+    "s": 8.88,
+    "e": 9.08
+   },
+   {
+    "w": "fills",
+    "s": 9.08,
+    "e": 9.36
+   },
+   {
+    "w": "in",
+    "s": 9.36,
+    "e": 9.54
+   },
+   {
+    "w": "by",
+    "s": 9.54,
+    "e": 9.76
+   },
+   {
+    "w": "itself",
+    "s": 9.76,
+    "e": 10.08
+   },
+   {
+    "w": "Add",
+    "s": 10.9,
+    "e": 10.98
+   },
+   {
+    "w": "a",
+    "s": 10.98,
+    "e": 11.16
+   },
+   {
+    "w": "short",
+    "s": 11.16,
+    "e": 11.36
+   },
+   {
+    "w": "description",
+    "s": 11.36,
+    "e": 11.6
+   },
+   {
+    "w": "if",
+    "s": 11.6,
+    "e": 11.82
+   },
+   {
+    "w": "you",
+    "s": 11.82,
+    "e": 11.94
+   },
+   {
+    "w": "like",
+    "s": 11.94,
+    "e": 12.12
+   },
+   {
+    "w": "then",
+    "s": 12.6,
+    "e": 12.88
+   },
+   {
+    "w": "create",
+    "s": 12.88,
+    "e": 13.42
+   },
+   {
+    "w": "the",
+    "s": 13.42,
+    "e": 13.62
+   },
+   {
+    "w": "workspace",
+    "s": 13.62,
+    "e": 13.84
+   }
+  ]
+ },
+ "l1-intro": {
+  "hash": "12e7b402b6a0",
+  "take": "8ad7df4ebd3a",
+  "seconds": 20.265,
+  "heard": "Welcome to Automerse OS. This short course shows you the platform from the inside, in three lessons. First, getting started. Your account, your workspace, and the screens you'll use every day. Then, catalog intelligence, where your product data gets done. And finally, the agents that work on your store and your ads.",
+  "words": [
+   {
+    "w": "Welcome",
+    "s": 0,
+    "e": 0.48
+   },
+   {
+    "w": "to",
+    "s": 0.48,
+    "e": 1
+   },
+   {
+    "w": "Automerse",
+    "s": 1,
+    "e": 1.48
+   },
+   {
+    "w": "OS",
+    "s": 1.48,
+    "e": 1.92
+   },
+   {
+    "w": "This",
+    "s": 2.18,
+    "e": 2.74
+   },
+   {
+    "w": "short",
+    "s": 2.74,
+    "e": 3.06
+   },
+   {
+    "w": "course",
+    "s": 3.06,
+    "e": 3.38
+   },
+   {
+    "w": "shows",
+    "s": 3.38,
+    "e": 3.9
+   },
+   {
+    "w": "you",
+    "s": 3.9,
+    "e": 4.08
+   },
+   {
+    "w": "the",
+    "s": 4.08,
+    "e": 4.14
+   },
+   {
+    "w": "platform",
+    "s": 4.14,
+    "e": 4.42
+   },
+   {
+    "w": "from",
+    "s": 4.42,
+    "e": 4.68
+   },
+   {
+    "w": "the",
+    "s": 4.68,
+    "e": 5.2
+   },
+   {
+    "w": "inside",
+    "s": 5.2,
+    "e": 5.2
+   },
+   {
+    "w": "in",
+    "s": 5.66,
+    "e": 5.8
+   },
+   {
+    "w": "three",
+    "s": 5.8,
+    "e": 6.1
+   },
+   {
+    "w": "lessons",
+    "s": 6.1,
+    "e": 6.46
+   },
+   {
+    "w": "First",
+    "s": 7.08,
+    "e": 7.46
+   },
+   {
+    "w": "getting",
+    "s": 7.7,
+    "e": 7.96
+   },
+   {
+    "w": "started",
+    "s": 7.96,
+    "e": 8.36
+   },
+   {
+    "w": "Your",
+    "s": 8.9,
+    "e": 9.04
+   },
+   {
+    "w": "account",
+    "s": 9.04,
+    "e": 9.36
+   },
+   {
+    "w": "your",
+    "s": 9.82,
+    "e": 10.14
+   },
+   {
+    "w": "workspace",
+    "s": 10.14,
+    "e": 10.42
+   },
+   {
+    "w": "and",
+    "s": 10.62,
+    "e": 10.96
+   },
+   {
+    "w": "the",
+    "s": 10.96,
+    "e": 11.38
+   },
+   {
+    "w": "screens",
+    "s": 11.38,
+    "e": 11.38
+   },
+   {
+    "w": "you'll",
+    "s": 11.38,
+    "e": 11.6
+   },
+   {
+    "w": "use",
+    "s": 11.6,
+    "e": 11.84
+   },
+   {
+    "w": "every",
+    "s": 11.84,
+    "e": 12.22
+   },
+   {
+    "w": "day",
+    "s": 12.22,
+    "e": 12.42
+   },
+   {
+    "w": "Then",
+    "s": 13.14,
+    "e": 13.7
+   },
+   {
+    "w": "catalog",
+    "s": 13.88,
+    "e": 14.06
+   },
+   {
+    "w": "intelligence",
+    "s": 14.06,
+    "e": 14.62
+   },
+   {
+    "w": "where",
+    "s": 14.94,
+    "e": 15.16
+   },
+   {
+    "w": "your",
+    "s": 15.16,
+    "e": 15.36
+   },
+   {
+    "w": "product",
+    "s": 15.36,
+    "e": 15.64
+   },
+   {
+    "w": "data",
+    "s": 15.64,
+    "e": 15.9
+   },
+   {
+    "w": "gets",
+    "s": 15.9,
+    "e": 16.18
+   },
+   {
+    "w": "done",
+    "s": 16.18,
+    "e": 16.46
+   },
+   {
+    "w": "And",
+    "s": 16.66,
+    "e": 17.2
+   },
+   {
+    "w": "finally",
+    "s": 17.2,
+    "e": 17.56
+   },
+   {
+    "w": "the",
+    "s": 17.62,
+    "e": 18.24
+   },
+   {
+    "w": "agents",
+    "s": 18.24,
+    "e": 18.36
+   },
+   {
+    "w": "that",
+    "s": 18.36,
+    "e": 18.62
+   },
+   {
+    "w": "work",
+    "s": 18.62,
+    "e": 18.8
+   },
+   {
+    "w": "on",
+    "s": 18.8,
+    "e": 18.92
+   },
+   {
+    "w": "your",
+    "s": 18.92,
+    "e": 19.18
+   },
+   {
+    "w": "store",
+    "s": 19.18,
+    "e": 19.36
+   },
+   {
+    "w": "and",
+    "s": 19.36,
+    "e": 19.74
+   },
+   {
+    "w": "your",
+    "s": 19.74,
+    "e": 20.24
+   },
+   {
+    "w": "ads",
+    "s": 20.24,
+    "e": 20.24
+   }
+  ]
+ },
+ "l1-switch": {
+  "hash": "7366e15e63b0",
+  "take": "2e6c89bccd0a",
+  "seconds": 14.766,
+  "heard": "running more than one store? Each one gets its own workspace. Click the name at the top to see your workspaces in Switch, or open all workspaces to see them side by side and pick one. The same list is in your user menu under Switch Workspace.",
+  "words": [
+   {
+    "w": "running",
+    "s": 0,
+    "e": 0.36
+   },
+   {
+    "w": "more",
+    "s": 0.36,
+    "e": 0.74
+   },
+   {
+    "w": "than",
+    "s": 0.74,
+    "e": 1
+   },
+   {
+    "w": "one",
+    "s": 1,
+    "e": 1.32
+   },
+   {
+    "w": "store",
+    "s": 1.32,
+    "e": 1.5
+   },
+   {
+    "w": "Each",
+    "s": 2.3,
+    "e": 2.52
+   },
+   {
+    "w": "one",
+    "s": 2.52,
+    "e": 2.74
+   },
+   {
+    "w": "gets",
+    "s": 2.74,
+    "e": 2.92
+   },
+   {
+    "w": "its",
+    "s": 2.92,
+    "e": 3.08
+   },
+   {
+    "w": "own",
+    "s": 3.08,
+    "e": 3.42
+   },
+   {
+    "w": "workspace",
+    "s": 3.42,
+    "e": 3.78
+   },
+   {
+    "w": "Click",
+    "s": 4.62,
+    "e": 4.66
+   },
+   {
+    "w": "the",
+    "s": 4.66,
+    "e": 4.94
+   },
+   {
+    "w": "name",
+    "s": 4.94,
+    "e": 4.96
+   },
+   {
+    "w": "at",
+    "s": 4.96,
+    "e": 5.12
+   },
+   {
+    "w": "the",
+    "s": 5.12,
+    "e": 5.22
+   },
+   {
+    "w": "top",
+    "s": 5.22,
+    "e": 5.4
+   },
+   {
+    "w": "to",
+    "s": 5.4,
+    "e": 5.58
+   },
+   {
+    "w": "see",
+    "s": 5.58,
+    "e": 5.72
+   },
+   {
+    "w": "your",
+    "s": 5.72,
+    "e": 5.92
+   },
+   {
+    "w": "workspaces",
+    "s": 5.92,
+    "e": 6.36
+   },
+   {
+    "w": "in",
+    "s": 6.36,
+    "e": 6.8
+   },
+   {
+    "w": "Switch",
+    "s": 6.8,
+    "e": 6.8
+   },
+   {
+    "w": "or",
+    "s": 7.28,
+    "e": 7.8
+   },
+   {
+    "w": "open",
+    "s": 7.8,
+    "e": 8.08
+   },
+   {
+    "w": "all",
+    "s": 8.08,
+    "e": 8.5
+   },
+   {
+    "w": "workspaces",
+    "s": 8.5,
+    "e": 8.94
+   },
+   {
+    "w": "to",
+    "s": 8.94,
+    "e": 9.2
+   },
+   {
+    "w": "see",
+    "s": 9.2,
+    "e": 9.34
+   },
+   {
+    "w": "them",
+    "s": 9.34,
+    "e": 9.62
+   },
+   {
+    "w": "side",
+    "s": 9.62,
+    "e": 9.74
+   },
+   {
+    "w": "by",
+    "s": 9.74,
+    "e": 9.92
+   },
+   {
+    "w": "side",
+    "s": 9.92,
+    "e": 10.14
+   },
+   {
+    "w": "and",
+    "s": 10.14,
+    "e": 10.6
+   },
+   {
+    "w": "pick",
+    "s": 10.6,
+    "e": 10.76
+   },
+   {
+    "w": "one",
+    "s": 10.76,
+    "e": 11.1
+   },
+   {
+    "w": "The",
+    "s": 11.42,
+    "e": 11.82
+   },
+   {
+    "w": "same",
+    "s": 11.82,
+    "e": 12.06
+   },
+   {
+    "w": "list",
+    "s": 12.06,
+    "e": 12.28
+   },
+   {
+    "w": "is",
+    "s": 12.28,
+    "e": 12.5
+   },
+   {
+    "w": "in",
+    "s": 12.5,
+    "e": 12.6
+   },
+   {
+    "w": "your",
+    "s": 12.6,
+    "e": 12.72
+   },
+   {
+    "w": "user",
+    "s": 12.72,
+    "e": 13
+   },
+   {
+    "w": "menu",
+    "s": 13,
+    "e": 13.24
+   },
+   {
+    "w": "under",
+    "s": 13.24,
+    "e": 13.88
+   },
+   {
+    "w": "Switch",
+    "s": 13.88,
+    "e": 14.2
+   },
+   {
+    "w": "Workspace",
+    "s": 14.2,
+    "e": 14.64
+   }
+  ]
+ },
+ "l1-header": {
+  "hash": "34b4d93a7bf7",
+  "take": "79fa2f3b0cd8",
+  "seconds": 18.264,
+  "heard": "The header stays with you on every page. The logo takes you home to the dashboard. Next to it, the workspace you're in. On the right, messages, where a long run tells you when it is finished, paused, or needs a look. Then light or dark mode and your user menu with your profile and sign out.",
+  "words": [
+   {
+    "w": "The",
+    "s": 0,
+    "e": 0.26
+   },
+   {
+    "w": "header",
+    "s": 0.26,
+    "e": 0.5
+   },
+   {
+    "w": "stays",
+    "s": 0.5,
+    "e": 1.28
+   },
+   {
+    "w": "with",
+    "s": 1.28,
+    "e": 1.56
+   },
+   {
+    "w": "you",
+    "s": 1.56,
+    "e": 1.74
+   },
+   {
+    "w": "on",
+    "s": 1.74,
+    "e": 1.98
+   },
+   {
+    "w": "every",
+    "s": 1.98,
+    "e": 2.38
+   },
+   {
+    "w": "page",
+    "s": 2.38,
+    "e": 2.68
+   },
+   {
+    "w": "The",
+    "s": 3.32,
+    "e": 3.52
+   },
+   {
+    "w": "logo",
+    "s": 3.52,
+    "e": 3.72
+   },
+   {
+    "w": "takes",
+    "s": 3.72,
+    "e": 3.98
+   },
+   {
+    "w": "you",
+    "s": 3.98,
+    "e": 4.2
+   },
+   {
+    "w": "home",
+    "s": 4.2,
+    "e": 4.34
+   },
+   {
+    "w": "to",
+    "s": 4.34,
+    "e": 4.44
+   },
+   {
+    "w": "the",
+    "s": 4.44,
+    "e": 4.58
+   },
+   {
+    "w": "dashboard",
+    "s": 4.58,
+    "e": 4.94
+   },
+   {
+    "w": "Next",
+    "s": 5.76,
+    "e": 5.8
+   },
+   {
+    "w": "to",
+    "s": 5.8,
+    "e": 5.98
+   },
+   {
+    "w": "it",
+    "s": 5.98,
+    "e": 6.1
+   },
+   {
+    "w": "the",
+    "s": 6.22,
+    "e": 6.38
+   },
+   {
+    "w": "workspace",
+    "s": 6.38,
+    "e": 6.66
+   },
+   {
+    "w": "you're",
+    "s": 6.66,
+    "e": 6.96
+   },
+   {
+    "w": "in",
+    "s": 6.96,
+    "e": 7.36
+   },
+   {
+    "w": "On",
+    "s": 7.88,
+    "e": 7.96
+   },
+   {
+    "w": "the",
+    "s": 7.96,
+    "e": 8.12
+   },
+   {
+    "w": "right",
+    "s": 8.12,
+    "e": 8.36
+   },
+   {
+    "w": "messages",
+    "s": 8.84,
+    "e": 9.14
+   },
+   {
+    "w": "where",
+    "s": 9.62,
+    "e": 9.72
+   },
+   {
+    "w": "a",
+    "s": 9.72,
+    "e": 9.88
+   },
+   {
+    "w": "long",
+    "s": 9.88,
+    "e": 10.1
+   },
+   {
+    "w": "run",
+    "s": 10.1,
+    "e": 10.26
+   },
+   {
+    "w": "tells",
+    "s": 10.26,
+    "e": 10.5
+   },
+   {
+    "w": "you",
+    "s": 10.5,
+    "e": 10.64
+   },
+   {
+    "w": "when",
+    "s": 10.64,
+    "e": 10.76
+   },
+   {
+    "w": "it",
+    "s": 10.76,
+    "e": 10.86
+   },
+   {
+    "w": "is",
+    "s": 10.86,
+    "e": 11.08
+   },
+   {
+    "w": "finished",
+    "s": 11.08,
+    "e": 11.36
+   },
+   {
+    "w": "paused",
+    "s": 12.08,
+    "e": 12.08
+   },
+   {
+    "w": "or",
+    "s": 12.1,
+    "e": 12.48
+   },
+   {
+    "w": "needs",
+    "s": 12.48,
+    "e": 12.48
+   },
+   {
+    "w": "a",
+    "s": 12.48,
+    "e": 12.84
+   },
+   {
+    "w": "look",
+    "s": 12.84,
+    "e": 12.84
+   },
+   {
+    "w": "Then",
+    "s": 13.48,
+    "e": 13.96
+   },
+   {
+    "w": "light",
+    "s": 13.96,
+    "e": 14.16
+   },
+   {
+    "w": "or",
+    "s": 14.16,
+    "e": 14.32
+   },
+   {
+    "w": "dark",
+    "s": 14.32,
+    "e": 14.54
+   },
+   {
+    "w": "mode",
+    "s": 14.54,
+    "e": 14.8
+   },
+   {
+    "w": "and",
+    "s": 14.8,
+    "e": 15.28
+   },
+   {
+    "w": "your",
+    "s": 15.28,
+    "e": 15.5
+   },
+   {
+    "w": "user",
+    "s": 15.5,
+    "e": 15.7
+   },
+   {
+    "w": "menu",
+    "s": 15.7,
+    "e": 15.96
+   },
+   {
+    "w": "with",
+    "s": 16.18,
+    "e": 16.66
+   },
+   {
+    "w": "your",
+    "s": 16.66,
+    "e": 16.86
+   },
+   {
+    "w": "profile",
+    "s": 16.86,
+    "e": 17.24
+   },
+   {
+    "w": "and",
+    "s": 17.24,
+    "e": 17.9
+   },
+   {
+    "w": "sign",
+    "s": 17.9,
+    "e": 18.06
+   },
+   {
+    "w": "out",
+    "s": 18.06,
+    "e": 18.24
+   }
+  ]
+ },
+ "l1-sidebar-2": {
+  "hash": "3bda62d5c6f7",
+  "take": "89c8acb8ef71",
+  "seconds": 15.029,
+  "heard": "Under Agents, Vera, your store agent, plus the Google Ads and Meta Ads agents. And under Workspace, Team, Settings, Usage and Subscription. If your store's permissions don't cover a tool, it shows a lock. Click it to see what's missing.",
+  "words": [
+   {
+    "w": "Under",
+    "s": 0,
+    "e": 0.36
+   },
+   {
+    "w": "Agents",
+    "s": 0.36,
+    "e": 0.88
+   },
+   {
+    "w": "Vera",
+    "s": 1.72,
+    "e": 1.72
+   },
+   {
+    "w": "your",
+    "s": 2.08,
+    "e": 2.34
+   },
+   {
+    "w": "store",
+    "s": 2.34,
+    "e": 2.5
+   },
+   {
+    "w": "agent",
+    "s": 2.5,
+    "e": 2.88
+   },
+   {
+    "w": "plus",
+    "s": 3.3,
+    "e": 3.52
+   },
+   {
+    "w": "the",
+    "s": 3.52,
+    "e": 3.74
+   },
+   {
+    "w": "Google",
+    "s": 3.74,
+    "e": 3.9
+   },
+   {
+    "w": "Ads",
+    "s": 3.9,
+    "e": 4.2
+   },
+   {
+    "w": "and",
+    "s": 4.2,
+    "e": 4.46
+   },
+   {
+    "w": "Meta",
+    "s": 4.46,
+    "e": 4.76
+   },
+   {
+    "w": "Ads",
+    "s": 4.76,
+    "e": 4.9
+   },
+   {
+    "w": "agents",
+    "s": 4.9,
+    "e": 5.34
+   },
+   {
+    "w": "And",
+    "s": 5.94,
+    "e": 6.04
+   },
+   {
+    "w": "under",
+    "s": 6.04,
+    "e": 6.32
+   },
+   {
+    "w": "Workspace",
+    "s": 6.32,
+    "e": 6.84
+   },
+   {
+    "w": "Team",
+    "s": 7.48,
+    "e": 7.58
+   },
+   {
+    "w": "Settings",
+    "s": 8.32,
+    "e": 8.32
+   },
+   {
+    "w": "Usage",
+    "s": 8.98,
+    "e": 9
+   },
+   {
+    "w": "and",
+    "s": 9,
+    "e": 9.26
+   },
+   {
+    "w": "Subscription",
+    "s": 9.26,
+    "e": 9.64
+   },
+   {
+    "w": "If",
+    "s": 10.26,
+    "e": 10.44
+   },
+   {
+    "w": "your",
+    "s": 10.44,
+    "e": 10.62
+   },
+   {
+    "w": "store's",
+    "s": 10.62,
+    "e": 11.4
+   },
+   {
+    "w": "permissions",
+    "s": 11.4,
+    "e": 11.4
+   },
+   {
+    "w": "don't",
+    "s": 11.4,
+    "e": 11.68
+   },
+   {
+    "w": "cover",
+    "s": 11.68,
+    "e": 11.9
+   },
+   {
+    "w": "a",
+    "s": 11.9,
+    "e": 12.36
+   },
+   {
+    "w": "tool",
+    "s": 12.36,
+    "e": 12.36
+   },
+   {
+    "w": "it",
+    "s": 12.76,
+    "e": 12.9
+   },
+   {
+    "w": "shows",
+    "s": 12.9,
+    "e": 13.08
+   },
+   {
+    "w": "a",
+    "s": 13.08,
+    "e": 13.26
+   },
+   {
+    "w": "lock",
+    "s": 13.26,
+    "e": 13.5
+   },
+   {
+    "w": "Click",
+    "s": 14,
+    "e": 14.06
+   },
+   {
+    "w": "it",
+    "s": 14.06,
+    "e": 14.22
+   },
+   {
+    "w": "to",
+    "s": 14.22,
+    "e": 14.38
+   },
+   {
+    "w": "see",
+    "s": 14.38,
+    "e": 14.5
+   },
+   {
+    "w": "what's",
+    "s": 14.5,
+    "e": 14.78
+   },
+   {
+    "w": "missing",
+    "s": 14.78,
+    "e": 14.9
+   }
+  ]
+ },
+ "l1-dash-1": {
+  "hash": "107844addd87",
+  "take": "9f970c4feaf5",
+  "seconds": 11.05,
+  "heard": "The Dashboard is your morning briefing. Needs your attention lists what is waiting for you. A store to connect, a run that failed, or credits running low. Each with a button that takes you straight there.",
+  "words": [
+   {
+    "w": "The",
+    "s": 0,
+    "e": 0.24
+   },
+   {
+    "w": "Dashboard",
+    "s": 0.24,
+    "e": 0.82
+   },
+   {
+    "w": "is",
+    "s": 0.82,
+    "e": 1.16
+   },
+   {
+    "w": "your",
+    "s": 1.16,
+    "e": 1.38
+   },
+   {
+    "w": "morning",
+    "s": 1.38,
+    "e": 1.78
+   },
+   {
+    "w": "briefing",
+    "s": 1.78,
+    "e": 2.14
+   },
+   {
+    "w": "Needs",
+    "s": 2.86,
+    "e": 2.9
+   },
+   {
+    "w": "your",
+    "s": 2.9,
+    "e": 3.08
+   },
+   {
+    "w": "attention",
+    "s": 3.08,
+    "e": 3.44
+   },
+   {
+    "w": "lists",
+    "s": 3.44,
+    "e": 3.74
+   },
+   {
+    "w": "what",
+    "s": 3.74,
+    "e": 4.12
+   },
+   {
+    "w": "is",
+    "s": 4.12,
+    "e": 4.28
+   },
+   {
+    "w": "waiting",
+    "s": 4.28,
+    "e": 4.48
+   },
+   {
+    "w": "for",
+    "s": 4.48,
+    "e": 4.74
+   },
+   {
+    "w": "you",
+    "s": 4.74,
+    "e": 4.96
+   },
+   {
+    "w": "A",
+    "s": 5.28,
+    "e": 5.44
+   },
+   {
+    "w": "store",
+    "s": 5.44,
+    "e": 5.62
+   },
+   {
+    "w": "to",
+    "s": 5.62,
+    "e": 5.82
+   },
+   {
+    "w": "connect",
+    "s": 5.82,
+    "e": 6.08
+   },
+   {
+    "w": "a",
+    "s": 6.56,
+    "e": 6.7
+   },
+   {
+    "w": "run",
+    "s": 6.7,
+    "e": 6.8
+   },
+   {
+    "w": "that",
+    "s": 6.8,
+    "e": 7.3
+   },
+   {
+    "w": "failed",
+    "s": 7.3,
+    "e": 7.3
+   },
+   {
+    "w": "or",
+    "s": 7.68,
+    "e": 8.12
+   },
+   {
+    "w": "credits",
+    "s": 8.12,
+    "e": 8.12
+   },
+   {
+    "w": "running",
+    "s": 8.12,
+    "e": 8.4
+   },
+   {
+    "w": "low",
+    "s": 8.4,
+    "e": 8.7
+   },
+   {
+    "w": "Each",
+    "s": 9.22,
+    "e": 9.38
+   },
+   {
+    "w": "with",
+    "s": 9.38,
+    "e": 9.52
+   },
+   {
+    "w": "a",
+    "s": 9.52,
+    "e": 9.86
+   },
+   {
+    "w": "button",
+    "s": 9.86,
+    "e": 9.86
+   },
+   {
+    "w": "that",
+    "s": 9.86,
+    "e": 10.12
+   },
+   {
+    "w": "takes",
+    "s": 10.12,
+    "e": 10.26
+   },
+   {
+    "w": "you",
+    "s": 10.26,
+    "e": 10.5
+   },
+   {
+    "w": "straight",
+    "s": 10.5,
+    "e": 10.76
+   },
+   {
+    "w": "there",
+    "s": 10.76,
+    "e": 11.02
+   }
+  ]
+ },
+ "l1-dash-2": {
+  "hash": "748eee38d8ab",
+  "take": "2a68fef4a77d",
+  "seconds": 17.142,
+  "heard": "Below that, your numbers. Credits available, credits used this week, catalog started and categories. Then your agents and their status, your latest catalog runs, and a shortcut to the one category tree every agent shares. Two buttons at the top, start the work. New import and Ask Vera.",
+  "words": [
+   {
+    "w": "Below",
+    "s": 0,
+    "e": 0.24
+   },
+   {
+    "w": "that",
+    "s": 0.24,
+    "e": 0.6
+   },
+   {
+    "w": "your",
+    "s": 0.82,
+    "e": 0.96
+   },
+   {
+    "w": "numbers",
+    "s": 0.96,
+    "e": 1.3
+   },
+   {
+    "w": "Credits",
+    "s": 1.9,
+    "e": 1.92
+   },
+   {
+    "w": "available",
+    "s": 1.92,
+    "e": 2.36
+   },
+   {
+    "w": "credits",
+    "s": 2.86,
+    "e": 3.02
+   },
+   {
+    "w": "used",
+    "s": 3.02,
+    "e": 3.32
+   },
+   {
+    "w": "this",
+    "s": 3.32,
+    "e": 3.62
+   },
+   {
+    "w": "week",
+    "s": 3.62,
+    "e": 3.76
+   },
+   {
+    "w": "catalog",
+    "s": 4.36,
+    "e": 4.54
+   },
+   {
+    "w": "started",
+    "s": 4.54,
+    "e": 4.98
+   },
+   {
+    "w": "and",
+    "s": 4.98,
+    "e": 5.2
+   },
+   {
+    "w": "categories",
+    "s": 5.2,
+    "e": 5.64
+   },
+   {
+    "w": "Then",
+    "s": 6.16,
+    "e": 6.4
+   },
+   {
+    "w": "your",
+    "s": 6.4,
+    "e": 6.6
+   },
+   {
+    "w": "agents",
+    "s": 6.6,
+    "e": 6.82
+   },
+   {
+    "w": "and",
+    "s": 6.82,
+    "e": 6.96
+   },
+   {
+    "w": "their",
+    "s": 6.96,
+    "e": 7.46
+   },
+   {
+    "w": "status",
+    "s": 7.46,
+    "e": 7.46
+   },
+   {
+    "w": "your",
+    "s": 7.96,
+    "e": 8.08
+   },
+   {
+    "w": "latest",
+    "s": 8.08,
+    "e": 8.32
+   },
+   {
+    "w": "catalog",
+    "s": 8.32,
+    "e": 8.62
+   },
+   {
+    "w": "runs",
+    "s": 8.62,
+    "e": 9.04
+   },
+   {
+    "w": "and",
+    "s": 9.5,
+    "e": 9.56
+   },
+   {
+    "w": "a",
+    "s": 9.56,
+    "e": 9.74
+   },
+   {
+    "w": "shortcut",
+    "s": 9.74,
+    "e": 9.94
+   },
+   {
+    "w": "to",
+    "s": 9.94,
+    "e": 10.18
+   },
+   {
+    "w": "the",
+    "s": 10.18,
+    "e": 10.38
+   },
+   {
+    "w": "one",
+    "s": 10.38,
+    "e": 10.62
+   },
+   {
+    "w": "category",
+    "s": 10.62,
+    "e": 10.9
+   },
+   {
+    "w": "tree",
+    "s": 10.9,
+    "e": 11.3
+   },
+   {
+    "w": "every",
+    "s": 11.3,
+    "e": 11.96
+   },
+   {
+    "w": "agent",
+    "s": 11.96,
+    "e": 12.2
+   },
+   {
+    "w": "shares",
+    "s": 12.2,
+    "e": 12.54
+   },
+   {
+    "w": "Two",
+    "s": 13.18,
+    "e": 13.34
+   },
+   {
+    "w": "buttons",
+    "s": 13.34,
+    "e": 13.5
+   },
+   {
+    "w": "at",
+    "s": 13.5,
+    "e": 13.68
+   },
+   {
+    "w": "the",
+    "s": 13.68,
+    "e": 13.94
+   },
+   {
+    "w": "top",
+    "s": 13.94,
+    "e": 14
+   },
+   {
+    "w": "start",
+    "s": 14.36,
+    "e": 14.46
+   },
+   {
+    "w": "the",
+    "s": 14.46,
+    "e": 14.72
+   },
+   {
+    "w": "work",
+    "s": 14.72,
+    "e": 14.84
+   },
+   {
+    "w": "New",
+    "s": 15.3,
+    "e": 15.52
+   },
+   {
+    "w": "import",
+    "s": 15.52,
+    "e": 15.86
+   },
+   {
+    "w": "and",
+    "s": 15.86,
+    "e": 16.5
+   },
+   {
+    "w": "Ask",
+    "s": 16.5,
+    "e": 16.86
+   },
+   {
+    "w": "Vera",
+    "s": 16.86,
+    "e": 17
+   }
+  ]
+ },
+ "l1-settings-2": {
+  "hash": "15b38012800d",
+  "take": "3f3ec9efbd4e",
+  "seconds": 11.725,
+  "heard": "For Shopify, paste your store address and an admin API access token. You create the token in your Shopify admin with the permissions listed right here, and you can copy them all in one click.",
+  "words": [
+   {
+    "w": "For",
+    "s": 0,
+    "e": 0.26
+   },
+   {
+    "w": "Shopify",
+    "s": 0.26,
+    "e": 0.72
+   },
+   {
+    "w": "paste",
+    "s": 1.2,
+    "e": 1.48
+   },
+   {
+    "w": "your",
+    "s": 1.48,
+    "e": 1.74
+   },
+   {
+    "w": "store",
+    "s": 1.74,
+    "e": 1.96
+   },
+   {
+    "w": "address",
+    "s": 1.96,
+    "e": 2.36
+   },
+   {
+    "w": "and",
+    "s": 2.36,
+    "e": 2.82
+   },
+   {
+    "w": "an",
+    "s": 2.82,
+    "e": 3.06
+   },
+   {
+    "w": "admin",
+    "s": 3.06,
+    "e": 3.32
+   },
+   {
+    "w": "API",
+    "s": 3.32,
+    "e": 3.84
+   },
+   {
+    "w": "access",
+    "s": 3.84,
+    "e": 4.26
+   },
+   {
+    "w": "token",
+    "s": 4.26,
+    "e": 4.48
+   },
+   {
+    "w": "You",
+    "s": 5.14,
+    "e": 5.24
+   },
+   {
+    "w": "create",
+    "s": 5.24,
+    "e": 5.5
+   },
+   {
+    "w": "the",
+    "s": 5.5,
+    "e": 5.94
+   },
+   {
+    "w": "token",
+    "s": 5.94,
+    "e": 5.94
+   },
+   {
+    "w": "in",
+    "s": 5.94,
+    "e": 6.36
+   },
+   {
+    "w": "your",
+    "s": 6.36,
+    "e": 6.54
+   },
+   {
+    "w": "Shopify",
+    "s": 6.54,
+    "e": 6.88
+   },
+   {
+    "w": "admin",
+    "s": 6.88,
+    "e": 7.26
+   },
+   {
+    "w": "with",
+    "s": 7.26,
+    "e": 7.76
+   },
+   {
+    "w": "the",
+    "s": 7.76,
+    "e": 8.02
+   },
+   {
+    "w": "permissions",
+    "s": 8.02,
+    "e": 8.28
+   },
+   {
+    "w": "listed",
+    "s": 8.28,
+    "e": 8.64
+   },
+   {
+    "w": "right",
+    "s": 8.64,
+    "e": 9
+   },
+   {
+    "w": "here",
+    "s": 9,
+    "e": 9.22
+   },
+   {
+    "w": "and",
+    "s": 9.44,
+    "e": 9.88
+   },
+   {
+    "w": "you",
+    "s": 9.88,
+    "e": 9.98
+   },
+   {
+    "w": "can",
+    "s": 9.98,
+    "e": 10.22
+   },
+   {
+    "w": "copy",
+    "s": 10.22,
+    "e": 10.38
+   },
+   {
+    "w": "them",
+    "s": 10.38,
+    "e": 10.56
+   },
+   {
+    "w": "all",
+    "s": 10.56,
+    "e": 10.84
+   },
+   {
+    "w": "in",
+    "s": 10.84,
+    "e": 11.22
+   },
+   {
+    "w": "one",
+    "s": 11.22,
+    "e": 11.48
+   },
+   {
+    "w": "click",
+    "s": 11.48,
+    "e": 11.7
+   }
+  ]
+ },
+ "l1-settings-3": {
+  "hash": "43402b47e59b",
+  "take": "39ddcb4edec9",
+  "seconds": 11.792,
+  "heard": "For WooCommerce, it's your site address, your WordPress username, and an application password, never your normal login password. Test the connection, create the integration, and your store is connected.",
+  "words": [
+   {
+    "w": "For",
+    "s": 0,
+    "e": 0.26
+   },
+   {
+    "w": "WooCommerce",
+    "s": 0.26,
+    "e": 0.78
+   },
+   {
+    "w": "it's",
+    "s": 0.92,
+    "e": 1.28
+   },
+   {
+    "w": "your",
+    "s": 1.28,
+    "e": 1.5
+   },
+   {
+    "w": "site",
+    "s": 1.5,
+    "e": 1.72
+   },
+   {
+    "w": "address",
+    "s": 1.72,
+    "e": 2.04
+   },
+   {
+    "w": "your",
+    "s": 2.44,
+    "e": 2.62
+   },
+   {
+    "w": "WordPress",
+    "s": 2.62,
+    "e": 2.94
+   },
+   {
+    "w": "username",
+    "s": 2.94,
+    "e": 3.38
+   },
+   {
+    "w": "and",
+    "s": 3.74,
+    "e": 4.06
+   },
+   {
+    "w": "an",
+    "s": 4.06,
+    "e": 4.24
+   },
+   {
+    "w": "application",
+    "s": 4.24,
+    "e": 4.64
+   },
+   {
+    "w": "password",
+    "s": 4.64,
+    "e": 5.04
+   },
+   {
+    "w": "never",
+    "s": 5.74,
+    "e": 5.74
+   },
+   {
+    "w": "your",
+    "s": 5.74,
+    "e": 6.02
+   },
+   {
+    "w": "normal",
+    "s": 6.02,
+    "e": 6.42
+   },
+   {
+    "w": "login",
+    "s": 6.42,
+    "e": 6.68
+   },
+   {
+    "w": "password",
+    "s": 6.68,
+    "e": 7.08
+   },
+   {
+    "w": "Test",
+    "s": 8.14,
+    "e": 8.16
+   },
+   {
+    "w": "the",
+    "s": 8.16,
+    "e": 8.7
+   },
+   {
+    "w": "connection",
+    "s": 8.7,
+    "e": 8.7
+   },
+   {
+    "w": "create",
+    "s": 9.4,
+    "e": 9.4
+   },
+   {
+    "w": "the",
+    "s": 9.4,
+    "e": 9.66
+   },
+   {
+    "w": "integration",
+    "s": 9.66,
+    "e": 9.96
+   },
+   {
+    "w": "and",
+    "s": 10.16,
+    "e": 10.56
+   },
+   {
+    "w": "your",
+    "s": 10.56,
+    "e": 10.76
+   },
+   {
+    "w": "store",
+    "s": 10.76,
+    "e": 11.02
+   },
+   {
+    "w": "is",
+    "s": 11.02,
+    "e": 11.64
+   },
+   {
+    "w": "connected",
+    "s": 11.64,
+    "e": 11.64
+   }
+  ]
+ },
+ "l1-settings-1": {
+  "hash": "1aa99bf9b99c",
+  "take": "39c268f82198",
+  "seconds": 7.461,
+  "heard": "Settings is where the workspace is set up. Under General, the name and the platform. Under Integrations, you connect your store.",
+  "words": [
+   {
+    "w": "Settings",
+    "s": 0,
+    "e": 0.5
+   },
+   {
+    "w": "is",
+    "s": 0.5,
+    "e": 0.96
+   },
+   {
+    "w": "where",
+    "s": 0.96,
+    "e": 1.1
+   },
+   {
+    "w": "the",
+    "s": 1.1,
+    "e": 1.3
+   },
+   {
+    "w": "workspace",
+    "s": 1.3,
+    "e": 1.58
+   },
+   {
+    "w": "is",
+    "s": 1.58,
+    "e": 1.92
+   },
+   {
+    "w": "set",
+    "s": 1.92,
+    "e": 2.14
+   },
+   {
+    "w": "up",
+    "s": 2.14,
+    "e": 2.6
+   },
+   {
+    "w": "Under",
+    "s": 2.92,
+    "e": 3.02
+   },
+   {
+    "w": "General",
+    "s": 3.02,
+    "e": 3.38
+   },
+   {
+    "w": "the",
+    "s": 3.7,
+    "e": 3.92
+   },
+   {
+    "w": "name",
+    "s": 3.92,
+    "e": 4.1
+   },
+   {
+    "w": "and",
+    "s": 4.1,
+    "e": 4.4
+   },
+   {
+    "w": "the",
+    "s": 4.4,
+    "e": 4.56
+   },
+   {
+    "w": "platform",
+    "s": 4.56,
+    "e": 4.9
+   },
+   {
+    "w": "Under",
+    "s": 5.54,
+    "e": 5.66
+   },
+   {
+    "w": "Integrations",
+    "s": 5.66,
+    "e": 6.22
+   },
+   {
+    "w": "you",
+    "s": 6.6,
+    "e": 6.8
+   },
+   {
+    "w": "connect",
+    "s": 6.8,
+    "e": 6.98
+   },
+   {
+    "w": "your",
+    "s": 6.98,
+    "e": 7.18
+   },
+   {
+    "w": "store",
+    "s": 7.18,
+    "e": 7.38
+   }
+  ]
+ },
+ "l1-sidebar-1": {
+  "hash": "6be600f8fbc7",
+  "take": "96c9edae640d",
+  "seconds": 13.365,
+  "heard": "The sidebar is your map. At the top, search. Press Control-K and jump anywhere. Then, your dashboard. Under Catalog, Catalog Intelligence. For supplier sheets and categories, your store's taxonomy.",
+  "words": [
+   {
+    "w": "The",
+    "s": 0,
+    "e": 0.24
+   },
+   {
+    "w": "sidebar",
+    "s": 0.24,
+    "e": 0.68
+   },
+   {
+    "w": "is",
+    "s": 0.68,
+    "e": 1.06
+   },
+   {
+    "w": "your",
+    "s": 1.06,
+    "e": 1.28
+   },
+   {
+    "w": "map",
+    "s": 1.28,
+    "e": 1.56
+   },
+   {
+    "w": "At",
+    "s": 2.12,
+    "e": 2.14
+   },
+   {
+    "w": "the",
+    "s": 2.14,
+    "e": 2.42
+   },
+   {
+    "w": "top",
+    "s": 2.42,
+    "e": 2.54
+   },
+   {
+    "w": "search",
+    "s": 2.84,
+    "e": 3.1
+   },
+   {
+    "w": "Press",
+    "s": 3.66,
+    "e": 3.66
+   },
+   {
+    "w": "Control",
+    "s": 3.66,
+    "e": 4.04
+   },
+   {
+    "w": "K",
+    "s": 4.04,
+    "e": 4.3
+   },
+   {
+    "w": "and",
+    "s": 4.3,
+    "e": 4.78
+   },
+   {
+    "w": "jump",
+    "s": 4.78,
+    "e": 5
+   },
+   {
+    "w": "anywhere",
+    "s": 5,
+    "e": 5.46
+   },
+   {
+    "w": "Then",
+    "s": 6.04,
+    "e": 6.32
+   },
+   {
+    "w": "your",
+    "s": 6.4,
+    "e": 6.76
+   },
+   {
+    "w": "dashboard",
+    "s": 6.76,
+    "e": 7.12
+   },
+   {
+    "w": "Under",
+    "s": 7.94,
+    "e": 8.02
+   },
+   {
+    "w": "Catalog",
+    "s": 8.02,
+    "e": 8.44
+   },
+   {
+    "w": "Catalog",
+    "s": 8.96,
+    "e": 9.28
+   },
+   {
+    "w": "Intelligence",
+    "s": 9.28,
+    "e": 9.84
+   },
+   {
+    "w": "For",
+    "s": 10.24,
+    "e": 10.36
+   },
+   {
+    "w": "supplier",
+    "s": 10.36,
+    "e": 10.68
+   },
+   {
+    "w": "sheets",
+    "s": 10.68,
+    "e": 10.96
+   },
+   {
+    "w": "and",
+    "s": 10.96,
+    "e": 11.56
+   },
+   {
+    "w": "categories",
+    "s": 11.56,
+    "e": 11.92
+   },
+   {
+    "w": "your",
+    "s": 12.26,
+    "e": 12.48
+   },
+   {
+    "w": "store's",
+    "s": 12.48,
+    "e": 12.98
+   },
+   {
+    "w": "taxonomy",
+    "s": 12.98,
+    "e": 13.22
+   }
+  ]
+ },
+ "l1-team": {
+  "hash": "22c3dedbbf3f",
+  "take": "45b1519a73aa",
+  "seconds": 18.278,
+  "heard": "Bring your team in. Type an email, pick a role, and send the invite. There are four roles. The owner has full control, billing included. Admins run the workspace, except billing and roles. Editors run the tools and edit the catalog. Viewers open the pages and look without changing anything. The table below spells out every action.",
+  "words": [
+   {
+    "w": "Bring",
+    "s": 0,
+    "e": 0.22
+   },
+   {
+    "w": "your",
+    "s": 0.22,
+    "e": 0.4
+   },
+   {
+    "w": "team",
+    "s": 0.4,
+    "e": 0.64
+   },
+   {
+    "w": "in",
+    "s": 0.64,
+    "e": 1.22
+   },
+   {
+    "w": "Type",
+    "s": 1.58,
+    "e": 1.6
+   },
+   {
+    "w": "an",
+    "s": 1.6,
+    "e": 1.82
+   },
+   {
+    "w": "email",
+    "s": 1.82,
+    "e": 1.96
+   },
+   {
+    "w": "pick",
+    "s": 2.64,
+    "e": 2.74
+   },
+   {
+    "w": "a",
+    "s": 2.74,
+    "e": 3.08
+   },
+   {
+    "w": "role",
+    "s": 3.08,
+    "e": 3.08
+   },
+   {
+    "w": "and",
+    "s": 3.28,
+    "e": 3.56
+   },
+   {
+    "w": "send",
+    "s": 3.56,
+    "e": 3.6
+   },
+   {
+    "w": "the",
+    "s": 3.6,
+    "e": 4.02
+   },
+   {
+    "w": "invite",
+    "s": 4.02,
+    "e": 4.02
+   },
+   {
+    "w": "There",
+    "s": 4.46,
+    "e": 4.54
+   },
+   {
+    "w": "are",
+    "s": 4.54,
+    "e": 4.7
+   },
+   {
+    "w": "four",
+    "s": 4.7,
+    "e": 4.92
+   },
+   {
+    "w": "roles",
+    "s": 4.92,
+    "e": 5.18
+   },
+   {
+    "w": "The",
+    "s": 5.66,
+    "e": 5.9
+   },
+   {
+    "w": "owner",
+    "s": 5.9,
+    "e": 5.96
+   },
+   {
+    "w": "has",
+    "s": 5.96,
+    "e": 6.2
+   },
+   {
+    "w": "full",
+    "s": 6.2,
+    "e": 6.44
+   },
+   {
+    "w": "control",
+    "s": 6.44,
+    "e": 6.78
+   },
+   {
+    "w": "billing",
+    "s": 7.38,
+    "e": 7.38
+   },
+   {
+    "w": "included",
+    "s": 7.38,
+    "e": 7.78
+   },
+   {
+    "w": "Admins",
+    "s": 8.56,
+    "e": 8.62
+   },
+   {
+    "w": "run",
+    "s": 8.62,
+    "e": 8.8
+   },
+   {
+    "w": "the",
+    "s": 8.8,
+    "e": 9
+   },
+   {
+    "w": "workspace",
+    "s": 9,
+    "e": 9.32
+   },
+   {
+    "w": "except",
+    "s": 9.56,
+    "e": 9.92
+   },
+   {
+    "w": "billing",
+    "s": 9.92,
+    "e": 10.16
+   },
+   {
+    "w": "and",
+    "s": 10.16,
+    "e": 10.42
+   },
+   {
+    "w": "roles",
+    "s": 10.42,
+    "e": 10.62
+   },
+   {
+    "w": "Editors",
+    "s": 11.44,
+    "e": 11.44
+   },
+   {
+    "w": "run",
+    "s": 11.44,
+    "e": 11.68
+   },
+   {
+    "w": "the",
+    "s": 11.68,
+    "e": 12.08
+   },
+   {
+    "w": "tools",
+    "s": 12.08,
+    "e": 12.08
+   },
+   {
+    "w": "and",
+    "s": 12.08,
+    "e": 12.52
+   },
+   {
+    "w": "edit",
+    "s": 12.52,
+    "e": 12.68
+   },
+   {
+    "w": "the",
+    "s": 12.68,
+    "e": 13.22
+   },
+   {
+    "w": "catalog",
+    "s": 13.22,
+    "e": 13.22
+   },
+   {
+    "w": "Viewers",
+    "s": 13.92,
+    "e": 14.02
+   },
+   {
+    "w": "open",
+    "s": 14.02,
+    "e": 14.2
+   },
+   {
+    "w": "the",
+    "s": 14.2,
+    "e": 14.54
+   },
+   {
+    "w": "pages",
+    "s": 14.54,
+    "e": 14.54
+   },
+   {
+    "w": "and",
+    "s": 14.54,
+    "e": 14.78
+   },
+   {
+    "w": "look",
+    "s": 14.78,
+    "e": 14.94
+   },
+   {
+    "w": "without",
+    "s": 14.94,
+    "e": 15.36
+   },
+   {
+    "w": "changing",
+    "s": 15.36,
+    "e": 15.7
+   },
+   {
+    "w": "anything",
+    "s": 15.7,
+    "e": 16.02
+   },
+   {
+    "w": "The",
+    "s": 16.52,
+    "e": 16.78
+   },
+   {
+    "w": "table",
+    "s": 16.78,
+    "e": 16.92
+   },
+   {
+    "w": "below",
+    "s": 16.92,
+    "e": 17.3
+   },
+   {
+    "w": "spells",
+    "s": 17.3,
+    "e": 17.5
+   },
+   {
+    "w": "out",
+    "s": 17.5,
+    "e": 17.72
+   },
+   {
+    "w": "every",
+    "s": 17.72,
+    "e": 17.92
+   },
+   {
+    "w": "action",
+    "s": 17.92,
+    "e": 18.18
+   }
+  ]
+ },
+ "l1-subscription": {
+  "hash": "67b1c5f3db44",
+  "take": "3b798dd4ca33",
+  "seconds": 5.786,
+  "heard": "And Subscription is where the owner compares plans, switches between monthly and yearly billing, and manages billing.",
+  "words": [
+   {
+    "w": "And",
+    "s": 0,
+    "e": 0.3
+   },
+   {
+    "w": "Subscription",
+    "s": 0.3,
+    "e": 0.84
+   },
+   {
+    "w": "is",
+    "s": 0.84,
+    "e": 1.18
+   },
+   {
+    "w": "where",
+    "s": 1.18,
+    "e": 1.32
+   },
+   {
+    "w": "the",
+    "s": 1.32,
+    "e": 1.46
+   },
+   {
+    "w": "owner",
+    "s": 1.46,
+    "e": 1.6
+   },
+   {
+    "w": "compares",
+    "s": 1.6,
+    "e": 2.02
+   },
+   {
+    "w": "plans",
+    "s": 2.02,
+    "e": 2.44
+   },
+   {
+    "w": "switches",
+    "s": 3.16,
+    "e": 3.16
+   },
+   {
+    "w": "between",
+    "s": 3.16,
+    "e": 3.48
+   },
+   {
+    "w": "monthly",
+    "s": 3.48,
+    "e": 3.78
+   },
+   {
+    "w": "and",
+    "s": 3.78,
+    "e": 4.1
+   },
+   {
+    "w": "yearly",
+    "s": 4.1,
+    "e": 4.36
+   },
+   {
+    "w": "billing",
+    "s": 4.36,
+    "e": 4.62
+   },
+   {
+    "w": "and",
+    "s": 4.98,
+    "e": 5.28
+   },
+   {
+    "w": "manages",
+    "s": 5.28,
+    "e": 5.44
+   },
+   {
+    "w": "billing",
+    "s": 5.44,
+    "e": 5.68
+   }
+  ]
+ },
+ "l1-outro": {
+  "hash": "912cff1b025b",
+  "take": "c0dfc18d127e",
+  "seconds": 4.82,
+  "heard": "That's the platform around you. Next, the heart of it, Catalog Intelligence.",
+  "words": [
+   {
+    "w": "That's",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "the",
+    "s": 0.4,
+    "e": 0.54
+   },
+   {
+    "w": "platform",
+    "s": 0.54,
+    "e": 0.94
+   },
+   {
+    "w": "around",
+    "s": 0.94,
+    "e": 1.32
+   },
+   {
+    "w": "you",
+    "s": 1.32,
+    "e": 2
+   },
+   {
+    "w": "Next",
+    "s": 2.56,
+    "e": 2.58
+   },
+   {
+    "w": "the",
+    "s": 2.9,
+    "e": 2.98
+   },
+   {
+    "w": "heart",
+    "s": 2.98,
+    "e": 3.1
+   },
+   {
+    "w": "of",
+    "s": 3.1,
+    "e": 3.26
+   },
+   {
+    "w": "it",
+    "s": 3.26,
+    "e": 3.56
+   },
+   {
+    "w": "Catalog",
+    "s": 3.92,
+    "e": 4.16
+   },
+   {
+    "w": "Intelligence",
+    "s": 4.16,
+    "e": 4.68
+   }
+  ]
+ },
+ "l1-usage": {
+  "hash": "70b0865e1b10",
+  "take": "231e8fc396fe",
+  "seconds": 8.227,
+  "heard": "Usage shows where your AI credits go, what uses credits, and a log of every transaction, so you always know which tool used what.",
+  "words": [
+   {
+    "w": "Usage",
+    "s": 0,
+    "e": 0.48
+   },
+   {
+    "w": "shows",
+    "s": 0.48,
+    "e": 0.92
+   },
+   {
+    "w": "where",
+    "s": 0.92,
+    "e": 1.44
+   },
+   {
+    "w": "your",
+    "s": 1.44,
+    "e": 1.68
+   },
+   {
+    "w": "AI",
+    "s": 1.68,
+    "e": 2.02
+   },
+   {
+    "w": "credits",
+    "s": 2.02,
+    "e": 2.26
+   },
+   {
+    "w": "go",
+    "s": 2.26,
+    "e": 2.62
+   },
+   {
+    "w": "what",
+    "s": 3.14,
+    "e": 3.18
+   },
+   {
+    "w": "uses",
+    "s": 3.18,
+    "e": 3.48
+   },
+   {
+    "w": "credits",
+    "s": 3.48,
+    "e": 3.84
+   },
+   {
+    "w": "and",
+    "s": 4.24,
+    "e": 4.34
+   },
+   {
+    "w": "a",
+    "s": 4.34,
+    "e": 4.5
+   },
+   {
+    "w": "log",
+    "s": 4.5,
+    "e": 4.72
+   },
+   {
+    "w": "of",
+    "s": 4.72,
+    "e": 4.96
+   },
+   {
+    "w": "every",
+    "s": 4.96,
+    "e": 5.18
+   },
+   {
+    "w": "transaction",
+    "s": 5.18,
+    "e": 5.64
+   },
+   {
+    "w": "so",
+    "s": 6.06,
+    "e": 6.18
+   },
+   {
+    "w": "you",
+    "s": 6.18,
+    "e": 6.32
+   },
+   {
+    "w": "always",
+    "s": 6.32,
+    "e": 6.74
+   },
+   {
+    "w": "know",
+    "s": 6.74,
+    "e": 7.08
+   },
+   {
+    "w": "which",
+    "s": 7.08,
+    "e": 7.44
+   },
+   {
+    "w": "tool",
+    "s": 7.44,
+    "e": 7.68
+   },
+   {
+    "w": "used",
+    "s": 7.68,
+    "e": 7.94
+   },
+   {
+    "w": "what",
+    "s": 7.94,
+    "e": 8.2
+   }
+  ]
+ },
+ "l2-intro": {
+  "hash": "d2aa1ab49c7e",
+  "take": "e1d5ebd324c6",
+  "seconds": 15.882,
+  "heard": "Catalog Intelligence takes any supplier sheet and gives you back a store-ready catalog. It has five modes, Enrichment, Categorize, Source Finder, Image Finder, and Lens Source Checker. Products Gallery and Products Visualizer work on the same sheet. Let's use every one of them as you would.",
+  "words": [
+   {
+    "w": "Catalog",
+    "s": 0,
+    "e": 0.42
+   },
+   {
+    "w": "Intelligence",
+    "s": 0.42,
+    "e": 0.92
+   },
+   {
+    "w": "takes",
+    "s": 0.92,
+    "e": 1.22
+   },
+   {
+    "w": "any",
+    "s": 1.22,
+    "e": 1.66
+   },
+   {
+    "w": "supplier",
+    "s": 1.66,
+    "e": 1.98
+   },
+   {
+    "w": "sheet",
+    "s": 1.98,
+    "e": 2.26
+   },
+   {
+    "w": "and",
+    "s": 2.26,
+    "e": 2.72
+   },
+   {
+    "w": "gives",
+    "s": 2.72,
+    "e": 2.86
+   },
+   {
+    "w": "you",
+    "s": 2.86,
+    "e": 2.98
+   },
+   {
+    "w": "back",
+    "s": 2.98,
+    "e": 3.18
+   },
+   {
+    "w": "a",
+    "s": 3.18,
+    "e": 3.4
+   },
+   {
+    "w": "store",
+    "s": 3.4,
+    "e": 3.54
+   },
+   {
+    "w": "ready",
+    "s": 3.54,
+    "e": 3.76
+   },
+   {
+    "w": "catalog",
+    "s": 3.76,
+    "e": 4.12
+   },
+   {
+    "w": "It",
+    "s": 4.74,
+    "e": 4.74
+   },
+   {
+    "w": "has",
+    "s": 4.74,
+    "e": 4.92
+   },
+   {
+    "w": "five",
+    "s": 4.92,
+    "e": 5.24
+   },
+   {
+    "w": "modes",
+    "s": 5.24,
+    "e": 5.52
+   },
+   {
+    "w": "Enrichment",
+    "s": 6.04,
+    "e": 6.34
+   },
+   {
+    "w": "Categorize",
+    "s": 6.78,
+    "e": 7.2
+   },
+   {
+    "w": "Source",
+    "s": 7.84,
+    "e": 7.84
+   },
+   {
+    "w": "Finder",
+    "s": 7.84,
+    "e": 8.06
+   },
+   {
+    "w": "Image",
+    "s": 8.56,
+    "e": 8.58
+   },
+   {
+    "w": "Finder",
+    "s": 8.58,
+    "e": 8.86
+   },
+   {
+    "w": "and",
+    "s": 9.26,
+    "e": 9.54
+   },
+   {
+    "w": "Lens",
+    "s": 9.54,
+    "e": 9.62
+   },
+   {
+    "w": "Source",
+    "s": 9.62,
+    "e": 9.88
+   },
+   {
+    "w": "Checker",
+    "s": 9.88,
+    "e": 10.52
+   },
+   {
+    "w": "Products",
+    "s": 10.98,
+    "e": 11.02
+   },
+   {
+    "w": "Gallery",
+    "s": 11.02,
+    "e": 11.3
+   },
+   {
+    "w": "and",
+    "s": 11.3,
+    "e": 11.58
+   },
+   {
+    "w": "Products",
+    "s": 11.58,
+    "e": 11.9
+   },
+   {
+    "w": "Visualizer",
+    "s": 11.9,
+    "e": 12.44
+   },
+   {
+    "w": "work",
+    "s": 12.44,
+    "e": 12.7
+   },
+   {
+    "w": "on",
+    "s": 12.7,
+    "e": 12.84
+   },
+   {
+    "w": "the",
+    "s": 12.84,
+    "e": 12.98
+   },
+   {
+    "w": "same",
+    "s": 12.98,
+    "e": 13.28
+   },
+   {
+    "w": "sheet",
+    "s": 13.28,
+    "e": 13.42
+   },
+   {
+    "w": "Let's",
+    "s": 14.08,
+    "e": 14.34
+   },
+   {
+    "w": "use",
+    "s": 14.34,
+    "e": 14.44
+   },
+   {
+    "w": "every",
+    "s": 14.44,
+    "e": 14.72
+   },
+   {
+    "w": "one",
+    "s": 14.72,
+    "e": 14.82
+   },
+   {
+    "w": "of",
+    "s": 14.82,
+    "e": 15.1
+   },
+   {
+    "w": "them",
+    "s": 15.1,
+    "e": 15.1
+   },
+   {
+    "w": "as",
+    "s": 15.1,
+    "e": 15.54
+   },
+   {
+    "w": "you",
+    "s": 15.54,
+    "e": 15.7
+   },
+   {
+    "w": "would",
+    "s": 15.7,
+    "e": 15.86
+   }
+  ]
+ },
+ "l2-cat-1": {
+  "hash": "d12ba73b85b4",
+  "take": "1a9f9b022073",
+  "seconds": 13.289,
+  "heard": "Start with your categories. This is your store's taxonomy, and every agent classifies against it, so it's worth setting up first. On Shopify, they're your collections, one flat list. On WooCommerce, they form a category tree.",
+  "words": [
+   {
+    "w": "Start",
+    "s": 0,
+    "e": 0.38
+   },
+   {
+    "w": "with",
+    "s": 0.38,
+    "e": 0.54
+   },
+   {
+    "w": "your",
+    "s": 0.54,
+    "e": 0.84
+   },
+   {
+    "w": "categories",
+    "s": 0.84,
+    "e": 1.14
+   },
+   {
+    "w": "This",
+    "s": 1.86,
+    "e": 2.02
+   },
+   {
+    "w": "is",
+    "s": 2.02,
+    "e": 2.16
+   },
+   {
+    "w": "your",
+    "s": 2.16,
+    "e": 2.36
+   },
+   {
+    "w": "store's",
+    "s": 2.36,
+    "e": 2.74
+   },
+   {
+    "w": "taxonomy",
+    "s": 2.74,
+    "e": 3.06
+   },
+   {
+    "w": "and",
+    "s": 3.4,
+    "e": 3.74
+   },
+   {
+    "w": "every",
+    "s": 3.74,
+    "e": 3.98
+   },
+   {
+    "w": "agent",
+    "s": 3.98,
+    "e": 4.24
+   },
+   {
+    "w": "classifies",
+    "s": 4.24,
+    "e": 4.78
+   },
+   {
+    "w": "against",
+    "s": 4.78,
+    "e": 5.08
+   },
+   {
+    "w": "it",
+    "s": 5.08,
+    "e": 5.28
+   },
+   {
+    "w": "so",
+    "s": 5.64,
+    "e": 5.82
+   },
+   {
+    "w": "it's",
+    "s": 5.82,
+    "e": 6.02
+   },
+   {
+    "w": "worth",
+    "s": 6.02,
+    "e": 6.14
+   },
+   {
+    "w": "setting",
+    "s": 6.14,
+    "e": 6.3
+   },
+   {
+    "w": "up",
+    "s": 6.3,
+    "e": 6.58
+   },
+   {
+    "w": "first",
+    "s": 6.58,
+    "e": 6.88
+   },
+   {
+    "w": "On",
+    "s": 7.46,
+    "e": 7.98
+   },
+   {
+    "w": "Shopify",
+    "s": 7.98,
+    "e": 8.3
+   },
+   {
+    "w": "they're",
+    "s": 8.72,
+    "e": 8.86
+   },
+   {
+    "w": "your",
+    "s": 8.86,
+    "e": 9.08
+   },
+   {
+    "w": "collections",
+    "s": 9.08,
+    "e": 9.42
+   },
+   {
+    "w": "one",
+    "s": 9.86,
+    "e": 10.1
+   },
+   {
+    "w": "flat",
+    "s": 10.1,
+    "e": 10.34
+   },
+   {
+    "w": "list",
+    "s": 10.34,
+    "e": 10.6
+   },
+   {
+    "w": "On",
+    "s": 11.28,
+    "e": 11.46
+   },
+   {
+    "w": "WooCommerce",
+    "s": 11.46,
+    "e": 11.92
+   },
+   {
+    "w": "they",
+    "s": 12.22,
+    "e": 12.38
+   },
+   {
+    "w": "form",
+    "s": 12.38,
+    "e": 12.5
+   },
+   {
+    "w": "a",
+    "s": 12.5,
+    "e": 12.74
+   },
+   {
+    "w": "category",
+    "s": 12.74,
+    "e": 12.9
+   },
+   {
+    "w": "tree",
+    "s": 12.9,
+    "e": 13.2
+   }
+  ]
+ },
+ "l2-cat-2": {
+  "hash": "56fc864fc891",
+  "take": "3ebc70be4c98",
+  "seconds": 11.093,
+  "heard": "Add one by hand, with a name and an optional description. Or import them all from a sheet. Merge ads and updates. Replace all. Starts over. In a few seconds, they're all here.",
+  "words": [
+   {
+    "w": "Add",
+    "s": 0,
+    "e": 0.28
+   },
+   {
+    "w": "one",
+    "s": 0.28,
+    "e": 0.6
+   },
+   {
+    "w": "by",
+    "s": 0.6,
+    "e": 0.8
+   },
+   {
+    "w": "hand",
+    "s": 0.8,
+    "e": 1.14
+   },
+   {
+    "w": "with",
+    "s": 1.4,
+    "e": 1.54
+   },
+   {
+    "w": "a",
+    "s": 1.54,
+    "e": 1.88
+   },
+   {
+    "w": "name",
+    "s": 1.88,
+    "e": 1.88
+   },
+   {
+    "w": "and",
+    "s": 1.88,
+    "e": 2.18
+   },
+   {
+    "w": "an",
+    "s": 2.18,
+    "e": 2.48
+   },
+   {
+    "w": "optional",
+    "s": 2.48,
+    "e": 2.62
+   },
+   {
+    "w": "description",
+    "s": 2.62,
+    "e": 3.02
+   },
+   {
+    "w": "Or",
+    "s": 3.8,
+    "e": 4
+   },
+   {
+    "w": "import",
+    "s": 4,
+    "e": 4.2
+   },
+   {
+    "w": "them",
+    "s": 4.2,
+    "e": 4.36
+   },
+   {
+    "w": "all",
+    "s": 4.36,
+    "e": 4.56
+   },
+   {
+    "w": "from",
+    "s": 4.56,
+    "e": 4.64
+   },
+   {
+    "w": "a",
+    "s": 4.64,
+    "e": 5.14
+   },
+   {
+    "w": "sheet",
+    "s": 5.14,
+    "e": 5.3
+   },
+   {
+    "w": "Merge",
+    "s": 6.02,
+    "e": 6.16
+   },
+   {
+    "w": "ads",
+    "s": 6.16,
+    "e": 6.4
+   },
+   {
+    "w": "and",
+    "s": 6.4,
+    "e": 6.6
+   },
+   {
+    "w": "updates",
+    "s": 6.6,
+    "e": 6.86
+   },
+   {
+    "w": "Replace",
+    "s": 7.44,
+    "e": 7.64
+   },
+   {
+    "w": "all",
+    "s": 7.64,
+    "e": 7.92
+   },
+   {
+    "w": "Starts",
+    "s": 8.24,
+    "e": 8.66
+   },
+   {
+    "w": "over",
+    "s": 8.66,
+    "e": 8.66
+   },
+   {
+    "w": "In",
+    "s": 9.42,
+    "e": 9.5
+   },
+   {
+    "w": "a",
+    "s": 9.5,
+    "e": 9.7
+   },
+   {
+    "w": "few",
+    "s": 9.7,
+    "e": 9.84
+   },
+   {
+    "w": "seconds",
+    "s": 9.84,
+    "e": 10.12
+   },
+   {
+    "w": "they're",
+    "s": 10.5,
+    "e": 10.66
+   },
+   {
+    "w": "all",
+    "s": 10.66,
+    "e": 10.9
+   },
+   {
+    "w": "here",
+    "s": 10.9,
+    "e": 11.06
+   }
+  ]
+ },
+ "l2-variants-2": {
+  "hash": "d1698670d0dc",
+  "take": "6f210a8ef5e5",
+  "seconds": 4.358,
+  "heard": "So, you enrich the parent once, and expand it whenever you want to see its variations.",
+  "words": [
+   {
+    "w": "So",
+    "s": 0,
+    "e": 0.34
+   },
+   {
+    "w": "you",
+    "s": 0.62,
+    "e": 0.74
+   },
+   {
+    "w": "enrich",
+    "s": 0.74,
+    "e": 1
+   },
+   {
+    "w": "the",
+    "s": 1,
+    "e": 1.2
+   },
+   {
+    "w": "parent",
+    "s": 1.2,
+    "e": 1.4
+   },
+   {
+    "w": "once",
+    "s": 1.4,
+    "e": 1.8
+   },
+   {
+    "w": "and",
+    "s": 2.16,
+    "e": 2.34
+   },
+   {
+    "w": "expand",
+    "s": 2.34,
+    "e": 2.56
+   },
+   {
+    "w": "it",
+    "s": 2.56,
+    "e": 2.7
+   },
+   {
+    "w": "whenever",
+    "s": 2.7,
+    "e": 2.94
+   },
+   {
+    "w": "you",
+    "s": 2.94,
+    "e": 3.18
+   },
+   {
+    "w": "want",
+    "s": 3.18,
+    "e": 3.32
+   },
+   {
+    "w": "to",
+    "s": 3.32,
+    "e": 3.48
+   },
+   {
+    "w": "see",
+    "s": 3.48,
+    "e": 3.6
+   },
+   {
+    "w": "its",
+    "s": 3.6,
+    "e": 3.8
+   },
+   {
+    "w": "variations",
+    "s": 3.8,
+    "e": 4.12
+   }
+  ]
+ },
+ "l2-variants-1": {
+  "hash": "ea8313eb1dcf",
+  "take": "10bc34a933f6",
+  "seconds": 11.162,
+  "heard": "What's the difference? A parent product is the product itself. A variant is one version of it – a size, a color. In a variable sheet, rows with the same handle or parent SKU belong together.",
+  "words": [
+   {
+    "w": "What's",
+    "s": 0,
+    "e": 0.24
+   },
+   {
+    "w": "the",
+    "s": 0.24,
+    "e": 0.66
+   },
+   {
+    "w": "difference",
+    "s": 0.66,
+    "e": 0.66
+   },
+   {
+    "w": "A",
+    "s": 1.44,
+    "e": 1.62
+   },
+   {
+    "w": "parent",
+    "s": 1.62,
+    "e": 1.74
+   },
+   {
+    "w": "product",
+    "s": 1.74,
+    "e": 2.12
+   },
+   {
+    "w": "is",
+    "s": 2.12,
+    "e": 2.26
+   },
+   {
+    "w": "the",
+    "s": 2.26,
+    "e": 2.42
+   },
+   {
+    "w": "product",
+    "s": 2.42,
+    "e": 2.62
+   },
+   {
+    "w": "itself",
+    "s": 2.62,
+    "e": 3
+   },
+   {
+    "w": "A",
+    "s": 3.5,
+    "e": 3.74
+   },
+   {
+    "w": "variant",
+    "s": 3.74,
+    "e": 3.92
+   },
+   {
+    "w": "is",
+    "s": 3.92,
+    "e": 4.16
+   },
+   {
+    "w": "one",
+    "s": 4.16,
+    "e": 4.4
+   },
+   {
+    "w": "version",
+    "s": 4.4,
+    "e": 4.64
+   },
+   {
+    "w": "of",
+    "s": 4.64,
+    "e": 4.94
+   },
+   {
+    "w": "it",
+    "s": 4.94,
+    "e": 4.94
+   },
+   {
+    "w": "–",
+    "s": 4.94,
+    "e": 5.22
+   },
+   {
+    "w": "a",
+    "s": 5.22,
+    "e": 5.68
+   },
+   {
+    "w": "size",
+    "s": 5.68,
+    "e": 5.68
+   },
+   {
+    "w": "a",
+    "s": 5.88,
+    "e": 6.22
+   },
+   {
+    "w": "color",
+    "s": 6.22,
+    "e": 6.22
+   },
+   {
+    "w": "In",
+    "s": 6.86,
+    "e": 6.94
+   },
+   {
+    "w": "a",
+    "s": 6.94,
+    "e": 7.18
+   },
+   {
+    "w": "variable",
+    "s": 7.18,
+    "e": 7.4
+   },
+   {
+    "w": "sheet",
+    "s": 7.4,
+    "e": 7.66
+   },
+   {
+    "w": "rows",
+    "s": 8.32,
+    "e": 8.32
+   },
+   {
+    "w": "with",
+    "s": 8.32,
+    "e": 8.5
+   },
+   {
+    "w": "the",
+    "s": 8.5,
+    "e": 8.66
+   },
+   {
+    "w": "same",
+    "s": 8.66,
+    "e": 8.92
+   },
+   {
+    "w": "handle",
+    "s": 8.92,
+    "e": 9.12
+   },
+   {
+    "w": "or",
+    "s": 9.12,
+    "e": 9.46
+   },
+   {
+    "w": "parent",
+    "s": 9.46,
+    "e": 9.74
+   },
+   {
+    "w": "SKU",
+    "s": 9.74,
+    "e": 10.2
+   },
+   {
+    "w": "belong",
+    "s": 10.2,
+    "e": 10.76
+   },
+   {
+    "w": "together",
+    "s": 10.76,
+    "e": 11.08
+   }
+  ]
+ },
+ "l2-new-2": {
+  "hash": "7f1eea6f01f2",
+  "take": "3e1132b3e10f",
+  "seconds": 13.158,
+  "heard": "name the project, pick the supplier, or add a new one, and drop in the supplier file, Excel or CSV, any columns. You get a preview of the rows and columns before anything runs. Then open the project.",
+  "words": [
+   {
+    "w": "name",
+    "s": 0,
+    "e": 0.34
+   },
+   {
+    "w": "the",
+    "s": 0.34,
+    "e": 0.88
+   },
+   {
+    "w": "project",
+    "s": 0.88,
+    "e": 0.88
+   },
+   {
+    "w": "pick",
+    "s": 1.38,
+    "e": 1.56
+   },
+   {
+    "w": "the",
+    "s": 1.56,
+    "e": 1.76
+   },
+   {
+    "w": "supplier",
+    "s": 1.76,
+    "e": 2.02
+   },
+   {
+    "w": "or",
+    "s": 2.42,
+    "e": 2.84
+   },
+   {
+    "w": "add",
+    "s": 2.84,
+    "e": 2.88
+   },
+   {
+    "w": "a",
+    "s": 2.88,
+    "e": 3.04
+   },
+   {
+    "w": "new",
+    "s": 3.04,
+    "e": 3.16
+   },
+   {
+    "w": "one",
+    "s": 3.16,
+    "e": 3.4
+   },
+   {
+    "w": "and",
+    "s": 3.42,
+    "e": 3.92
+   },
+   {
+    "w": "drop",
+    "s": 3.92,
+    "e": 4.12
+   },
+   {
+    "w": "in",
+    "s": 4.12,
+    "e": 4.32
+   },
+   {
+    "w": "the",
+    "s": 4.32,
+    "e": 4.48
+   },
+   {
+    "w": "supplier",
+    "s": 4.48,
+    "e": 4.74
+   },
+   {
+    "w": "file",
+    "s": 4.74,
+    "e": 5.46
+   },
+   {
+    "w": "Excel",
+    "s": 5.98,
+    "e": 6.04
+   },
+   {
+    "w": "or",
+    "s": 6.04,
+    "e": 6.42
+   },
+   {
+    "w": "CSV",
+    "s": 6.42,
+    "e": 6.84
+   },
+   {
+    "w": "any",
+    "s": 7.46,
+    "e": 7.7
+   },
+   {
+    "w": "columns",
+    "s": 7.7,
+    "e": 7.96
+   },
+   {
+    "w": "You",
+    "s": 8.64,
+    "e": 8.76
+   },
+   {
+    "w": "get",
+    "s": 8.76,
+    "e": 8.9
+   },
+   {
+    "w": "a",
+    "s": 8.9,
+    "e": 9.16
+   },
+   {
+    "w": "preview",
+    "s": 9.16,
+    "e": 9.26
+   },
+   {
+    "w": "of",
+    "s": 9.26,
+    "e": 9.46
+   },
+   {
+    "w": "the",
+    "s": 9.46,
+    "e": 9.76
+   },
+   {
+    "w": "rows",
+    "s": 9.76,
+    "e": 9.76
+   },
+   {
+    "w": "and",
+    "s": 9.76,
+    "e": 10.28
+   },
+   {
+    "w": "columns",
+    "s": 10.28,
+    "e": 10.28
+   },
+   {
+    "w": "before",
+    "s": 10.28,
+    "e": 10.54
+   },
+   {
+    "w": "anything",
+    "s": 10.54,
+    "e": 10.96
+   },
+   {
+    "w": "runs",
+    "s": 10.96,
+    "e": 11.28
+   },
+   {
+    "w": "Then",
+    "s": 11.74,
+    "e": 12.26
+   },
+   {
+    "w": "open",
+    "s": 12.26,
+    "e": 12.6
+   },
+   {
+    "w": "the",
+    "s": 12.6,
+    "e": 12.86
+   },
+   {
+    "w": "project",
+    "s": 12.86,
+    "e": 13.06
+   }
+  ]
+ },
+ "l2-tour": {
+  "hash": "a19585c98ae9",
+  "take": "1b9c6d52feda",
+  "seconds": 12.016,
+  "heard": "This is where the work happens. Your sheet is on the right. The modes sit at the top. The settings for the open mode are on the left, and you can resize or hide them. Tick the rows you want to work on. The count up here tells you how many will run.",
+  "words": [
+   {
+    "w": "This",
+    "s": 0,
+    "e": 0.32
+   },
+   {
+    "w": "is",
+    "s": 0.32,
+    "e": 0.54
+   },
+   {
+    "w": "where",
+    "s": 0.54,
+    "e": 0.64
+   },
+   {
+    "w": "the",
+    "s": 0.64,
+    "e": 0.86
+   },
+   {
+    "w": "work",
+    "s": 0.86,
+    "e": 1
+   },
+   {
+    "w": "happens",
+    "s": 1,
+    "e": 1.32
+   },
+   {
+    "w": "Your",
+    "s": 1.82,
+    "e": 2
+   },
+   {
+    "w": "sheet",
+    "s": 2,
+    "e": 2.14
+   },
+   {
+    "w": "is",
+    "s": 2.14,
+    "e": 2.26
+   },
+   {
+    "w": "on",
+    "s": 2.26,
+    "e": 2.4
+   },
+   {
+    "w": "the",
+    "s": 2.4,
+    "e": 2.54
+   },
+   {
+    "w": "right",
+    "s": 2.54,
+    "e": 2.68
+   },
+   {
+    "w": "The",
+    "s": 3.06,
+    "e": 3.28
+   },
+   {
+    "w": "modes",
+    "s": 3.28,
+    "e": 3.46
+   },
+   {
+    "w": "sit",
+    "s": 3.46,
+    "e": 3.68
+   },
+   {
+    "w": "at",
+    "s": 3.68,
+    "e": 3.84
+   },
+   {
+    "w": "the",
+    "s": 3.84,
+    "e": 4.08
+   },
+   {
+    "w": "top",
+    "s": 4.08,
+    "e": 4.16
+   },
+   {
+    "w": "The",
+    "s": 4.62,
+    "e": 4.82
+   },
+   {
+    "w": "settings",
+    "s": 4.82,
+    "e": 4.96
+   },
+   {
+    "w": "for",
+    "s": 4.96,
+    "e": 5.14
+   },
+   {
+    "w": "the",
+    "s": 5.14,
+    "e": 5.32
+   },
+   {
+    "w": "open",
+    "s": 5.32,
+    "e": 5.48
+   },
+   {
+    "w": "mode",
+    "s": 5.48,
+    "e": 5.68
+   },
+   {
+    "w": "are",
+    "s": 5.68,
+    "e": 5.78
+   },
+   {
+    "w": "on",
+    "s": 5.78,
+    "e": 5.9
+   },
+   {
+    "w": "the",
+    "s": 5.9,
+    "e": 6.2
+   },
+   {
+    "w": "left",
+    "s": 6.2,
+    "e": 6.22
+   },
+   {
+    "w": "and",
+    "s": 6.44,
+    "e": 6.78
+   },
+   {
+    "w": "you",
+    "s": 6.78,
+    "e": 6.86
+   },
+   {
+    "w": "can",
+    "s": 6.86,
+    "e": 7.04
+   },
+   {
+    "w": "resize",
+    "s": 7.04,
+    "e": 7.42
+   },
+   {
+    "w": "or",
+    "s": 7.42,
+    "e": 7.6
+   },
+   {
+    "w": "hide",
+    "s": 7.6,
+    "e": 7.78
+   },
+   {
+    "w": "them",
+    "s": 7.78,
+    "e": 8.28
+   },
+   {
+    "w": "Tick",
+    "s": 8.66,
+    "e": 8.7
+   },
+   {
+    "w": "the",
+    "s": 8.7,
+    "e": 8.9
+   },
+   {
+    "w": "rows",
+    "s": 8.9,
+    "e": 9.04
+   },
+   {
+    "w": "you",
+    "s": 9.04,
+    "e": 9.18
+   },
+   {
+    "w": "want",
+    "s": 9.18,
+    "e": 9.3
+   },
+   {
+    "w": "to",
+    "s": 9.3,
+    "e": 9.5
+   },
+   {
+    "w": "work",
+    "s": 9.5,
+    "e": 9.56
+   },
+   {
+    "w": "on",
+    "s": 9.56,
+    "e": 9.78
+   },
+   {
+    "w": "The",
+    "s": 10.16,
+    "e": 10.32
+   },
+   {
+    "w": "count",
+    "s": 10.32,
+    "e": 10.5
+   },
+   {
+    "w": "up",
+    "s": 10.5,
+    "e": 10.7
+   },
+   {
+    "w": "here",
+    "s": 10.7,
+    "e": 10.92
+   },
+   {
+    "w": "tells",
+    "s": 10.92,
+    "e": 11.08
+   },
+   {
+    "w": "you",
+    "s": 11.08,
+    "e": 11.26
+   },
+   {
+    "w": "how",
+    "s": 11.26,
+    "e": 11.4
+   },
+   {
+    "w": "many",
+    "s": 11.4,
+    "e": 11.56
+   },
+   {
+    "w": "will",
+    "s": 11.56,
+    "e": 11.74
+   },
+   {
+    "w": "run",
+    "s": 11.74,
+    "e": 11.92
+   }
+  ]
+ },
+ "l2-enrich-3": {
+  "hash": "9034ac48e16e",
+  "take": "8c78a53296e3",
+  "seconds": 10.124,
+  "heard": "Need something that isn't there? Add a new column, name it, say, Key Selling Points, and instruct it. That's the idea. Add any column, instruct it, and it's done.",
+  "words": [
+   {
+    "w": "Need",
+    "s": 0,
+    "e": 0.32
+   },
+   {
+    "w": "something",
+    "s": 0.32,
+    "e": 0.6
+   },
+   {
+    "w": "that",
+    "s": 0.6,
+    "e": 0.96
+   },
+   {
+    "w": "isn't",
+    "s": 0.96,
+    "e": 0.96
+   },
+   {
+    "w": "there",
+    "s": 0.96,
+    "e": 1.22
+   },
+   {
+    "w": "Add",
+    "s": 1.96,
+    "e": 2.04
+   },
+   {
+    "w": "a",
+    "s": 2.04,
+    "e": 2.14
+   },
+   {
+    "w": "new",
+    "s": 2.14,
+    "e": 2.54
+   },
+   {
+    "w": "column",
+    "s": 2.54,
+    "e": 2.54
+   },
+   {
+    "w": "name",
+    "s": 3.28,
+    "e": 3.3
+   },
+   {
+    "w": "it",
+    "s": 3.3,
+    "e": 3.66
+   },
+   {
+    "w": "say",
+    "s": 3.68,
+    "e": 4.02
+   },
+   {
+    "w": "Key",
+    "s": 4.28,
+    "e": 4.42
+   },
+   {
+    "w": "Selling",
+    "s": 4.42,
+    "e": 4.66
+   },
+   {
+    "w": "Points",
+    "s": 4.66,
+    "e": 4.98
+   },
+   {
+    "w": "and",
+    "s": 5.3,
+    "e": 5.58
+   },
+   {
+    "w": "instruct",
+    "s": 5.58,
+    "e": 5.82
+   },
+   {
+    "w": "it",
+    "s": 5.82,
+    "e": 6.04
+   },
+   {
+    "w": "That's",
+    "s": 6.46,
+    "e": 6.96
+   },
+   {
+    "w": "the",
+    "s": 6.96,
+    "e": 7.2
+   },
+   {
+    "w": "idea",
+    "s": 7.2,
+    "e": 7.38
+   },
+   {
+    "w": "Add",
+    "s": 7.9,
+    "e": 8
+   },
+   {
+    "w": "any",
+    "s": 8,
+    "e": 8.48
+   },
+   {
+    "w": "column",
+    "s": 8.48,
+    "e": 8.48
+   },
+   {
+    "w": "instruct",
+    "s": 8.96,
+    "e": 9.14
+   },
+   {
+    "w": "it",
+    "s": 9.14,
+    "e": 9.34
+   },
+   {
+    "w": "and",
+    "s": 9.5,
+    "e": 9.72
+   },
+   {
+    "w": "it's",
+    "s": 9.72,
+    "e": 9.96
+   },
+   {
+    "w": "done",
+    "s": 9.96,
+    "e": 10.04
+   }
+  ]
+ },
+ "l2-enrich-2": {
+  "hash": "5fbb0b22e68c",
+  "take": "f89392321373",
+  "seconds": 11.43,
+  "heard": "Every column takes its own custom instruction. The angle, the structure, the tone, what to include, and what to avoid. Here we ask for the specifications as an HTML table, ready for your store.",
+  "words": [
+   {
+    "w": "Every",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "column",
+    "s": 0.4,
+    "e": 0.7
+   },
+   {
+    "w": "takes",
+    "s": 0.7,
+    "e": 1.04
+   },
+   {
+    "w": "its",
+    "s": 1.04,
+    "e": 1.26
+   },
+   {
+    "w": "own",
+    "s": 1.26,
+    "e": 1.66
+   },
+   {
+    "w": "custom",
+    "s": 1.66,
+    "e": 1.96
+   },
+   {
+    "w": "instruction",
+    "s": 1.96,
+    "e": 2.38
+   },
+   {
+    "w": "The",
+    "s": 2.98,
+    "e": 3.08
+   },
+   {
+    "w": "angle",
+    "s": 3.08,
+    "e": 3.32
+   },
+   {
+    "w": "the",
+    "s": 3.7,
+    "e": 4.08
+   },
+   {
+    "w": "structure",
+    "s": 4.08,
+    "e": 4.08
+   },
+   {
+    "w": "the",
+    "s": 4.34,
+    "e": 4.76
+   },
+   {
+    "w": "tone",
+    "s": 4.76,
+    "e": 4.76
+   },
+   {
+    "w": "what",
+    "s": 5.24,
+    "e": 5.3
+   },
+   {
+    "w": "to",
+    "s": 5.3,
+    "e": 5.82
+   },
+   {
+    "w": "include",
+    "s": 5.82,
+    "e": 5.82
+   },
+   {
+    "w": "and",
+    "s": 6.16,
+    "e": 6.32
+   },
+   {
+    "w": "what",
+    "s": 6.32,
+    "e": 6.36
+   },
+   {
+    "w": "to",
+    "s": 6.36,
+    "e": 6.82
+   },
+   {
+    "w": "avoid",
+    "s": 6.82,
+    "e": 6.82
+   },
+   {
+    "w": "Here",
+    "s": 7.64,
+    "e": 7.74
+   },
+   {
+    "w": "we",
+    "s": 7.74,
+    "e": 7.9
+   },
+   {
+    "w": "ask",
+    "s": 7.9,
+    "e": 8.1
+   },
+   {
+    "w": "for",
+    "s": 8.1,
+    "e": 8.26
+   },
+   {
+    "w": "the",
+    "s": 8.26,
+    "e": 8.46
+   },
+   {
+    "w": "specifications",
+    "s": 8.46,
+    "e": 8.94
+   },
+   {
+    "w": "as",
+    "s": 8.94,
+    "e": 9.28
+   },
+   {
+    "w": "an",
+    "s": 9.28,
+    "e": 9.48
+   },
+   {
+    "w": "HTML",
+    "s": 9.48,
+    "e": 9.9
+   },
+   {
+    "w": "table",
+    "s": 9.9,
+    "e": 10.36
+   },
+   {
+    "w": "ready",
+    "s": 10.72,
+    "e": 10.82
+   },
+   {
+    "w": "for",
+    "s": 10.82,
+    "e": 11
+   },
+   {
+    "w": "your",
+    "s": 11,
+    "e": 11.16
+   },
+   {
+    "w": "store",
+    "s": 11.16,
+    "e": 11.4
+   }
+  ]
+ },
+ "l2-enrich-1": {
+  "hash": "2702508fb26f",
+  "take": "f71d74d409c1",
+  "seconds": 11.86,
+  "heard": "Enrichment writes any column you can imagine. Under AI Output Columns, switch on the ones you need. A title, a description, specifications, FAQs. Drag to set the order.",
+  "words": [
+   {
+    "w": "Enrichment",
+    "s": 0,
+    "e": 0.54
+   },
+   {
+    "w": "writes",
+    "s": 0.54,
+    "e": 0.88
+   },
+   {
+    "w": "any",
+    "s": 0.88,
+    "e": 1.38
+   },
+   {
+    "w": "column",
+    "s": 1.38,
+    "e": 1.48
+   },
+   {
+    "w": "you",
+    "s": 1.48,
+    "e": 1.68
+   },
+   {
+    "w": "can",
+    "s": 1.68,
+    "e": 1.92
+   },
+   {
+    "w": "imagine",
+    "s": 1.92,
+    "e": 2.14
+   },
+   {
+    "w": "Under",
+    "s": 3,
+    "e": 3.02
+   },
+   {
+    "w": "AI",
+    "s": 3.02,
+    "e": 3.5
+   },
+   {
+    "w": "Output",
+    "s": 3.5,
+    "e": 3.88
+   },
+   {
+    "w": "Columns",
+    "s": 3.88,
+    "e": 4.26
+   },
+   {
+    "w": "switch",
+    "s": 4.96,
+    "e": 4.96
+   },
+   {
+    "w": "on",
+    "s": 4.96,
+    "e": 5.18
+   },
+   {
+    "w": "the",
+    "s": 5.18,
+    "e": 5.28
+   },
+   {
+    "w": "ones",
+    "s": 5.28,
+    "e": 5.42
+   },
+   {
+    "w": "you",
+    "s": 5.42,
+    "e": 5.6
+   },
+   {
+    "w": "need",
+    "s": 5.6,
+    "e": 5.82
+   },
+   {
+    "w": "A",
+    "s": 6.34,
+    "e": 6.46
+   },
+   {
+    "w": "title",
+    "s": 6.46,
+    "e": 6.62
+   },
+   {
+    "w": "a",
+    "s": 7.22,
+    "e": 7.76
+   },
+   {
+    "w": "description",
+    "s": 7.76,
+    "e": 7.76
+   },
+   {
+    "w": "specifications",
+    "s": 8.42,
+    "e": 8.98
+   },
+   {
+    "w": "FAQs",
+    "s": 9.66,
+    "e": 10.42
+   },
+   {
+    "w": "Drag",
+    "s": 11.12,
+    "e": 11.12
+   },
+   {
+    "w": "to",
+    "s": 11.12,
+    "e": 11.34
+   },
+   {
+    "w": "set",
+    "s": 11.34,
+    "e": 11.5
+   },
+   {
+    "w": "the",
+    "s": 11.5,
+    "e": 11.84
+   },
+   {
+    "w": "order",
+    "s": 11.84,
+    "e": 11.84
+   }
+  ]
+ },
+ "l2-new-1": {
+  "hash": "31368e42c706",
+  "take": "e096172f0844",
+  "seconds": 12.893,
+  "heard": "Now, open Catalog Intelligence and start a new project. First, what are you enriching? Parent products, where every row is its own product? Or variable products, where rows that share a parent key are variations of one product?",
+  "words": [
+   {
+    "w": "Now",
+    "s": 0,
+    "e": 0.48
+   },
+   {
+    "w": "open",
+    "s": 0.88,
+    "e": 1.14
+   },
+   {
+    "w": "Catalog",
+    "s": 1.14,
+    "e": 1.76
+   },
+   {
+    "w": "Intelligence",
+    "s": 1.76,
+    "e": 2.28
+   },
+   {
+    "w": "and",
+    "s": 2.28,
+    "e": 2.8
+   },
+   {
+    "w": "start",
+    "s": 2.8,
+    "e": 3.04
+   },
+   {
+    "w": "a",
+    "s": 3.04,
+    "e": 3.2
+   },
+   {
+    "w": "new",
+    "s": 3.2,
+    "e": 3.38
+   },
+   {
+    "w": "project",
+    "s": 3.38,
+    "e": 3.7
+   },
+   {
+    "w": "First",
+    "s": 4.24,
+    "e": 4.48
+   },
+   {
+    "w": "what",
+    "s": 4.68,
+    "e": 4.94
+   },
+   {
+    "w": "are",
+    "s": 4.94,
+    "e": 5
+   },
+   {
+    "w": "you",
+    "s": 5,
+    "e": 5.18
+   },
+   {
+    "w": "enriching",
+    "s": 5.18,
+    "e": 5.94
+   },
+   {
+    "w": "Parent",
+    "s": 6.26,
+    "e": 6.36
+   },
+   {
+    "w": "products",
+    "s": 6.36,
+    "e": 6.68
+   },
+   {
+    "w": "where",
+    "s": 6.94,
+    "e": 7.08
+   },
+   {
+    "w": "every",
+    "s": 7.08,
+    "e": 7.4
+   },
+   {
+    "w": "row",
+    "s": 7.4,
+    "e": 7.48
+   },
+   {
+    "w": "is",
+    "s": 7.48,
+    "e": 7.68
+   },
+   {
+    "w": "its",
+    "s": 7.68,
+    "e": 7.8
+   },
+   {
+    "w": "own",
+    "s": 7.8,
+    "e": 8.04
+   },
+   {
+    "w": "product",
+    "s": 8.04,
+    "e": 8.24
+   },
+   {
+    "w": "Or",
+    "s": 8.6,
+    "e": 8.86
+   },
+   {
+    "w": "variable",
+    "s": 8.86,
+    "e": 9.08
+   },
+   {
+    "w": "products",
+    "s": 9.08,
+    "e": 9.42
+   },
+   {
+    "w": "where",
+    "s": 9.86,
+    "e": 10.04
+   },
+   {
+    "w": "rows",
+    "s": 10.04,
+    "e": 10.18
+   },
+   {
+    "w": "that",
+    "s": 10.18,
+    "e": 10.54
+   },
+   {
+    "w": "share",
+    "s": 10.54,
+    "e": 10.56
+   },
+   {
+    "w": "a",
+    "s": 10.56,
+    "e": 10.92
+   },
+   {
+    "w": "parent",
+    "s": 10.92,
+    "e": 10.92
+   },
+   {
+    "w": "key",
+    "s": 10.92,
+    "e": 11.18
+   },
+   {
+    "w": "are",
+    "s": 11.18,
+    "e": 11.66
+   },
+   {
+    "w": "variations",
+    "s": 11.66,
+    "e": 12.06
+   },
+   {
+    "w": "of",
+    "s": 12.06,
+    "e": 12.36
+   },
+   {
+    "w": "one",
+    "s": 12.36,
+    "e": 12.54
+   },
+   {
+    "w": "product",
+    "s": 12.54,
+    "e": 12.76
+   }
+  ]
+ },
+ "l2-enrich-6": {
+  "hash": "2860a5607bf9",
+  "take": "86bde53d7dc5",
+  "seconds": 2.077,
+  "heard": "Select your rows and enrich.",
+  "words": [
+   {
+    "w": "Select",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "your",
+    "s": 0.4,
+    "e": 0.62
+   },
+   {
+    "w": "rows",
+    "s": 0.62,
+    "e": 0.96
+   },
+   {
+    "w": "and",
+    "s": 0.96,
+    "e": 1.62
+   },
+   {
+    "w": "enrich",
+    "s": 1.62,
+    "e": 1.96
+   }
+  ]
+ },
+ "l2-enrich-5": {
+  "hash": "98fc8ca99a42",
+  "take": "d781f4faa7f8",
+  "seconds": 12.445,
+  "heard": "Under Settings, choose the output language and add one instruction for all columns, such as your brand voice. When the setup is right, save it as a setting and pick it again for the next supplier sheet instead of starting over.",
+  "words": [
+   {
+    "w": "Under",
+    "s": 0,
+    "e": 0.34
+   },
+   {
+    "w": "Settings",
+    "s": 0.34,
+    "e": 0.7
+   },
+   {
+    "w": "choose",
+    "s": 1.18,
+    "e": 1.46
+   },
+   {
+    "w": "the",
+    "s": 1.46,
+    "e": 1.72
+   },
+   {
+    "w": "output",
+    "s": 1.72,
+    "e": 1.88
+   },
+   {
+    "w": "language",
+    "s": 1.88,
+    "e": 2.28
+   },
+   {
+    "w": "and",
+    "s": 2.28,
+    "e": 2.76
+   },
+   {
+    "w": "add",
+    "s": 2.76,
+    "e": 2.92
+   },
+   {
+    "w": "one",
+    "s": 2.92,
+    "e": 3.26
+   },
+   {
+    "w": "instruction",
+    "s": 3.26,
+    "e": 3.54
+   },
+   {
+    "w": "for",
+    "s": 3.54,
+    "e": 3.82
+   },
+   {
+    "w": "all",
+    "s": 3.82,
+    "e": 4.14
+   },
+   {
+    "w": "columns",
+    "s": 4.14,
+    "e": 4.4
+   },
+   {
+    "w": "such",
+    "s": 4.92,
+    "e": 5.02
+   },
+   {
+    "w": "as",
+    "s": 5.02,
+    "e": 5.16
+   },
+   {
+    "w": "your",
+    "s": 5.16,
+    "e": 5.32
+   },
+   {
+    "w": "brand",
+    "s": 5.32,
+    "e": 5.52
+   },
+   {
+    "w": "voice",
+    "s": 5.52,
+    "e": 5.88
+   },
+   {
+    "w": "When",
+    "s": 6.46,
+    "e": 6.66
+   },
+   {
+    "w": "the",
+    "s": 6.66,
+    "e": 6.86
+   },
+   {
+    "w": "setup",
+    "s": 6.86,
+    "e": 7
+   },
+   {
+    "w": "is",
+    "s": 7,
+    "e": 7.18
+   },
+   {
+    "w": "right",
+    "s": 7.18,
+    "e": 7.42
+   },
+   {
+    "w": "save",
+    "s": 8.12,
+    "e": 8.16
+   },
+   {
+    "w": "it",
+    "s": 8.16,
+    "e": 8.32
+   },
+   {
+    "w": "as",
+    "s": 8.32,
+    "e": 8.54
+   },
+   {
+    "w": "a",
+    "s": 8.54,
+    "e": 8.7
+   },
+   {
+    "w": "setting",
+    "s": 8.7,
+    "e": 8.88
+   },
+   {
+    "w": "and",
+    "s": 8.88,
+    "e": 9.5
+   },
+   {
+    "w": "pick",
+    "s": 9.5,
+    "e": 9.66
+   },
+   {
+    "w": "it",
+    "s": 9.66,
+    "e": 9.78
+   },
+   {
+    "w": "again",
+    "s": 9.78,
+    "e": 10.04
+   },
+   {
+    "w": "for",
+    "s": 10.04,
+    "e": 10.22
+   },
+   {
+    "w": "the",
+    "s": 10.22,
+    "e": 10.32
+   },
+   {
+    "w": "next",
+    "s": 10.32,
+    "e": 10.54
+   },
+   {
+    "w": "supplier",
+    "s": 10.54,
+    "e": 10.86
+   },
+   {
+    "w": "sheet",
+    "s": 10.86,
+    "e": 11.16
+   },
+   {
+    "w": "instead",
+    "s": 11.18,
+    "e": 11.7
+   },
+   {
+    "w": "of",
+    "s": 11.7,
+    "e": 11.98
+   },
+   {
+    "w": "starting",
+    "s": 11.98,
+    "e": 12.14
+   },
+   {
+    "w": "over",
+    "s": 12.14,
+    "e": 12.42
+   }
+  ]
+ },
+ "l2-enrich-7": {
+  "hash": "9534f1e3a2bd",
+  "take": "a5b4fc2cd049",
+  "seconds": 8.615,
+  "heard": "Here's the result. Open the specifications, and they're a clean table, ready to import. Open the FAQ, and every question has its answer.",
+  "words": [
+   {
+    "w": "Here's",
+    "s": 0,
+    "e": 0.3
+   },
+   {
+    "w": "the",
+    "s": 0.3,
+    "e": 0.48
+   },
+   {
+    "w": "result",
+    "s": 0.48,
+    "e": 0.76
+   },
+   {
+    "w": "Open",
+    "s": 1.66,
+    "e": 1.66
+   },
+   {
+    "w": "the",
+    "s": 1.66,
+    "e": 1.82
+   },
+   {
+    "w": "specifications",
+    "s": 1.82,
+    "e": 2.3
+   },
+   {
+    "w": "and",
+    "s": 2.82,
+    "e": 2.88
+   },
+   {
+    "w": "they're",
+    "s": 2.88,
+    "e": 3
+   },
+   {
+    "w": "a",
+    "s": 3,
+    "e": 3.2
+   },
+   {
+    "w": "clean",
+    "s": 3.2,
+    "e": 3.4
+   },
+   {
+    "w": "table",
+    "s": 3.4,
+    "e": 3.7
+   },
+   {
+    "w": "ready",
+    "s": 4.24,
+    "e": 4.3
+   },
+   {
+    "w": "to",
+    "s": 4.3,
+    "e": 4.86
+   },
+   {
+    "w": "import",
+    "s": 4.86,
+    "e": 4.86
+   },
+   {
+    "w": "Open",
+    "s": 5.9,
+    "e": 5.98
+   },
+   {
+    "w": "the",
+    "s": 5.98,
+    "e": 6.22
+   },
+   {
+    "w": "FAQ",
+    "s": 6.22,
+    "e": 6.62
+   },
+   {
+    "w": "and",
+    "s": 6.96,
+    "e": 7.24
+   },
+   {
+    "w": "every",
+    "s": 7.24,
+    "e": 7.52
+   },
+   {
+    "w": "question",
+    "s": 7.52,
+    "e": 7.86
+   },
+   {
+    "w": "has",
+    "s": 7.86,
+    "e": 8.14
+   },
+   {
+    "w": "its",
+    "s": 8.14,
+    "e": 8.3
+   },
+   {
+    "w": "answer",
+    "s": 8.3,
+    "e": 8.58
+   }
+  ]
+ },
+ "l2-enrich-4": {
+  "hash": "189e2b5e942e",
+  "take": "7b49c8b03bea",
+  "seconds": 9.634,
+  "heard": "Source columns are what the AI reads, the identifiers already in your sheet, like the product name, brand, model, and SKU. Clear them with none, then tick exactly the ones you trust.",
+  "words": [
+   {
+    "w": "Source",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "columns",
+    "s": 0.4,
+    "e": 0.68
+   },
+   {
+    "w": "are",
+    "s": 0.68,
+    "e": 0.86
+   },
+   {
+    "w": "what",
+    "s": 0.86,
+    "e": 1
+   },
+   {
+    "w": "the",
+    "s": 1,
+    "e": 1.14
+   },
+   {
+    "w": "AI",
+    "s": 1.14,
+    "e": 1.38
+   },
+   {
+    "w": "reads",
+    "s": 1.38,
+    "e": 1.72
+   },
+   {
+    "w": "the",
+    "s": 2.06,
+    "e": 2.26
+   },
+   {
+    "w": "identifiers",
+    "s": 2.26,
+    "e": 2.64
+   },
+   {
+    "w": "already",
+    "s": 2.64,
+    "e": 3.1
+   },
+   {
+    "w": "in",
+    "s": 3.1,
+    "e": 3.24
+   },
+   {
+    "w": "your",
+    "s": 3.24,
+    "e": 3.38
+   },
+   {
+    "w": "sheet",
+    "s": 3.38,
+    "e": 3.56
+   },
+   {
+    "w": "like",
+    "s": 3.94,
+    "e": 3.98
+   },
+   {
+    "w": "the",
+    "s": 3.98,
+    "e": 4.16
+   },
+   {
+    "w": "product",
+    "s": 4.16,
+    "e": 4.38
+   },
+   {
+    "w": "name",
+    "s": 4.38,
+    "e": 4.64
+   },
+   {
+    "w": "brand",
+    "s": 5.12,
+    "e": 5.2
+   },
+   {
+    "w": "model",
+    "s": 5.54,
+    "e": 5.74
+   },
+   {
+    "w": "and",
+    "s": 5.94,
+    "e": 6.12
+   },
+   {
+    "w": "SKU",
+    "s": 6.12,
+    "e": 6.7
+   },
+   {
+    "w": "Clear",
+    "s": 7.16,
+    "e": 7.22
+   },
+   {
+    "w": "them",
+    "s": 7.22,
+    "e": 7.36
+   },
+   {
+    "w": "with",
+    "s": 7.36,
+    "e": 7.58
+   },
+   {
+    "w": "none",
+    "s": 7.58,
+    "e": 7.74
+   },
+   {
+    "w": "then",
+    "s": 8.04,
+    "e": 8.2
+   },
+   {
+    "w": "tick",
+    "s": 8.2,
+    "e": 8.4
+   },
+   {
+    "w": "exactly",
+    "s": 8.4,
+    "e": 8.86
+   },
+   {
+    "w": "the",
+    "s": 8.86,
+    "e": 9.14
+   },
+   {
+    "w": "ones",
+    "s": 9.14,
+    "e": 9.14
+   },
+   {
+    "w": "you",
+    "s": 9.14,
+    "e": 9.28
+   },
+   {
+    "w": "trust",
+    "s": 9.28,
+    "e": 9.54
+   }
+  ]
+ },
+ "l2-sources-2": {
+  "hash": "f5653e7088be",
+  "take": "d97f23057927",
+  "seconds": 3.904,
+  "heard": "Run it, and every row gets the links to its real product pages.",
+  "words": [
+   {
+    "w": "Run",
+    "s": 0,
+    "e": 0.3
+   },
+   {
+    "w": "it",
+    "s": 0.3,
+    "e": 0.8
+   },
+   {
+    "w": "and",
+    "s": 1.02,
+    "e": 1.16
+   },
+   {
+    "w": "every",
+    "s": 1.16,
+    "e": 1.56
+   },
+   {
+    "w": "row",
+    "s": 1.56,
+    "e": 1.8
+   },
+   {
+    "w": "gets",
+    "s": 1.8,
+    "e": 2.02
+   },
+   {
+    "w": "the",
+    "s": 2.02,
+    "e": 2.28
+   },
+   {
+    "w": "links",
+    "s": 2.28,
+    "e": 2.4
+   },
+   {
+    "w": "to",
+    "s": 2.4,
+    "e": 2.62
+   },
+   {
+    "w": "its",
+    "s": 2.62,
+    "e": 2.76
+   },
+   {
+    "w": "real",
+    "s": 2.76,
+    "e": 3.12
+   },
+   {
+    "w": "product",
+    "s": 3.12,
+    "e": 3.44
+   },
+   {
+    "w": "pages",
+    "s": 3.44,
+    "e": 3.76
+   }
+  ]
+ },
+ "l2-categorize-1": {
+  "hash": "be028e2b3e46",
+  "take": "91a675daa876",
+  "seconds": 13.618,
+  "heard": "Categorize files, every product, into a category. Switch on Use My Store Categories, and it uses the collections you just imported in your platform's format. Choose how many categories each product may get, and add an instruction if you need one.",
+  "words": [
+   {
+    "w": "Categorize",
+    "s": 0,
+    "e": 0.76
+   },
+   {
+    "w": "files",
+    "s": 0.76,
+    "e": 1.18
+   },
+   {
+    "w": "every",
+    "s": 1.32,
+    "e": 1.74
+   },
+   {
+    "w": "product",
+    "s": 1.74,
+    "e": 2.1
+   },
+   {
+    "w": "into",
+    "s": 2.34,
+    "e": 2.42
+   },
+   {
+    "w": "a",
+    "s": 2.42,
+    "e": 3
+   },
+   {
+    "w": "category",
+    "s": 3,
+    "e": 3
+   },
+   {
+    "w": "Switch",
+    "s": 3.84,
+    "e": 3.88
+   },
+   {
+    "w": "on",
+    "s": 3.88,
+    "e": 4.2
+   },
+   {
+    "w": "Use",
+    "s": 4.2,
+    "e": 4.46
+   },
+   {
+    "w": "My",
+    "s": 4.46,
+    "e": 4.7
+   },
+   {
+    "w": "Store",
+    "s": 4.7,
+    "e": 4.86
+   },
+   {
+    "w": "Categories",
+    "s": 4.86,
+    "e": 5.32
+   },
+   {
+    "w": "and",
+    "s": 5.74,
+    "e": 5.8
+   },
+   {
+    "w": "it",
+    "s": 5.8,
+    "e": 6
+   },
+   {
+    "w": "uses",
+    "s": 6,
+    "e": 6.24
+   },
+   {
+    "w": "the",
+    "s": 6.24,
+    "e": 6.5
+   },
+   {
+    "w": "collections",
+    "s": 6.5,
+    "e": 6.8
+   },
+   {
+    "w": "you",
+    "s": 6.8,
+    "e": 7
+   },
+   {
+    "w": "just",
+    "s": 7,
+    "e": 7.32
+   },
+   {
+    "w": "imported",
+    "s": 7.32,
+    "e": 7.58
+   },
+   {
+    "w": "in",
+    "s": 7.62,
+    "e": 8.1
+   },
+   {
+    "w": "your",
+    "s": 8.1,
+    "e": 8.24
+   },
+   {
+    "w": "platform's",
+    "s": 8.24,
+    "e": 9.2
+   },
+   {
+    "w": "format",
+    "s": 9.2,
+    "e": 9.36
+   },
+   {
+    "w": "Choose",
+    "s": 10,
+    "e": 10
+   },
+   {
+    "w": "how",
+    "s": 10,
+    "e": 10.22
+   },
+   {
+    "w": "many",
+    "s": 10.22,
+    "e": 10.44
+   },
+   {
+    "w": "categories",
+    "s": 10.44,
+    "e": 10.74
+   },
+   {
+    "w": "each",
+    "s": 10.74,
+    "e": 11.08
+   },
+   {
+    "w": "product",
+    "s": 11.08,
+    "e": 11.28
+   },
+   {
+    "w": "may",
+    "s": 11.28,
+    "e": 11.5
+   },
+   {
+    "w": "get",
+    "s": 11.5,
+    "e": 11.7
+   },
+   {
+    "w": "and",
+    "s": 12.04,
+    "e": 12.22
+   },
+   {
+    "w": "add",
+    "s": 12.22,
+    "e": 12.32
+   },
+   {
+    "w": "an",
+    "s": 12.32,
+    "e": 12.54
+   },
+   {
+    "w": "instruction",
+    "s": 12.54,
+    "e": 12.74
+   },
+   {
+    "w": "if",
+    "s": 12.74,
+    "e": 13.12
+   },
+   {
+    "w": "you",
+    "s": 13.12,
+    "e": 13.28
+   },
+   {
+    "w": "need",
+    "s": 13.28,
+    "e": 13.38
+   },
+   {
+    "w": "one",
+    "s": 13.38,
+    "e": 13.58
+   }
+  ]
+ },
+ "l2-sources-1": {
+  "hash": "79bd5836dc46",
+  "take": "49236de7bae1",
+  "seconds": 9.464,
+  "heard": "SourceFinder finds the pages that sell the exact product. Tell it how to search if you like, which code to trust first, and which websites to prefer, and set the market you sell in.",
+  "words": [
+   {
+    "w": "SourceFinder",
+    "s": 0,
+    "e": 0.68
+   },
+   {
+    "w": "finds",
+    "s": 0.68,
+    "e": 1.32
+   },
+   {
+    "w": "the",
+    "s": 1.32,
+    "e": 1.52
+   },
+   {
+    "w": "pages",
+    "s": 1.52,
+    "e": 1.78
+   },
+   {
+    "w": "that",
+    "s": 1.78,
+    "e": 2.1
+   },
+   {
+    "w": "sell",
+    "s": 2.1,
+    "e": 2.26
+   },
+   {
+    "w": "the",
+    "s": 2.26,
+    "e": 2.48
+   },
+   {
+    "w": "exact",
+    "s": 2.48,
+    "e": 2.84
+   },
+   {
+    "w": "product",
+    "s": 2.84,
+    "e": 3.16
+   },
+   {
+    "w": "Tell",
+    "s": 3.74,
+    "e": 3.78
+   },
+   {
+    "w": "it",
+    "s": 3.78,
+    "e": 3.9
+   },
+   {
+    "w": "how",
+    "s": 3.9,
+    "e": 4
+   },
+   {
+    "w": "to",
+    "s": 4,
+    "e": 4.2
+   },
+   {
+    "w": "search",
+    "s": 4.2,
+    "e": 4.32
+   },
+   {
+    "w": "if",
+    "s": 4.32,
+    "e": 4.46
+   },
+   {
+    "w": "you",
+    "s": 4.46,
+    "e": 4.62
+   },
+   {
+    "w": "like",
+    "s": 4.62,
+    "e": 4.78
+   },
+   {
+    "w": "which",
+    "s": 5.32,
+    "e": 5.42
+   },
+   {
+    "w": "code",
+    "s": 5.42,
+    "e": 5.58
+   },
+   {
+    "w": "to",
+    "s": 5.58,
+    "e": 5.76
+   },
+   {
+    "w": "trust",
+    "s": 5.76,
+    "e": 5.94
+   },
+   {
+    "w": "first",
+    "s": 5.94,
+    "e": 6.3
+   },
+   {
+    "w": "and",
+    "s": 6.72,
+    "e": 6.86
+   },
+   {
+    "w": "which",
+    "s": 6.86,
+    "e": 7
+   },
+   {
+    "w": "websites",
+    "s": 7,
+    "e": 7.3
+   },
+   {
+    "w": "to",
+    "s": 7.3,
+    "e": 7.56
+   },
+   {
+    "w": "prefer",
+    "s": 7.56,
+    "e": 7.8
+   },
+   {
+    "w": "and",
+    "s": 8.06,
+    "e": 8.46
+   },
+   {
+    "w": "set",
+    "s": 8.46,
+    "e": 8.56
+   },
+   {
+    "w": "the",
+    "s": 8.56,
+    "e": 8.8
+   },
+   {
+    "w": "market",
+    "s": 8.8,
+    "e": 8.9
+   },
+   {
+    "w": "you",
+    "s": 8.9,
+    "e": 9.12
+   },
+   {
+    "w": "sell",
+    "s": 9.12,
+    "e": 9.32
+   },
+   {
+    "w": "in",
+    "s": 9.32,
+    "e": 9.44
+   }
+  ]
+ },
+ "l2-categorize-2": {
+  "hash": "cc09907ad618",
+  "take": "08777adb7d1e",
+  "seconds": 6.751,
+  "heard": "Pick the source columns, select the rows, and categorize. Each product lands on its path in your own taxonomy.",
+  "words": [
+   {
+    "w": "Pick",
+    "s": 0,
+    "e": 0.26
+   },
+   {
+    "w": "the",
+    "s": 0.26,
+    "e": 0.56
+   },
+   {
+    "w": "source",
+    "s": 0.56,
+    "e": 0.8
+   },
+   {
+    "w": "columns",
+    "s": 0.8,
+    "e": 1.16
+   },
+   {
+    "w": "select",
+    "s": 1.86,
+    "e": 1.86
+   },
+   {
+    "w": "the",
+    "s": 1.86,
+    "e": 2.34
+   },
+   {
+    "w": "rows",
+    "s": 2.34,
+    "e": 2.34
+   },
+   {
+    "w": "and",
+    "s": 2.78,
+    "e": 3
+   },
+   {
+    "w": "categorize",
+    "s": 3,
+    "e": 3.68
+   },
+   {
+    "w": "Each",
+    "s": 4.18,
+    "e": 4.26
+   },
+   {
+    "w": "product",
+    "s": 4.26,
+    "e": 4.64
+   },
+   {
+    "w": "lands",
+    "s": 4.64,
+    "e": 4.92
+   },
+   {
+    "w": "on",
+    "s": 4.92,
+    "e": 5.08
+   },
+   {
+    "w": "its",
+    "s": 5.08,
+    "e": 5.24
+   },
+   {
+    "w": "path",
+    "s": 5.24,
+    "e": 5.5
+   },
+   {
+    "w": "in",
+    "s": 5.5,
+    "e": 5.74
+   },
+   {
+    "w": "your",
+    "s": 5.74,
+    "e": 5.9
+   },
+   {
+    "w": "own",
+    "s": 5.9,
+    "e": 6.38
+   },
+   {
+    "w": "taxonomy",
+    "s": 6.38,
+    "e": 6.64
+   }
+  ]
+ },
+ "l2-images": {
+  "hash": "ee5d705b97e2",
+  "take": "fb91d3c7e63e",
+  "seconds": 12.046,
+  "heard": "Image Finder does the same for pictures. Give it an instruction, like white background, front view first, and choose which websites it may use or never use. Then every row gets its real product images.",
+  "words": [
+   {
+    "w": "Image",
+    "s": 0,
+    "e": 0.38
+   },
+   {
+    "w": "Finder",
+    "s": 0.38,
+    "e": 0.64
+   },
+   {
+    "w": "does",
+    "s": 0.64,
+    "e": 0.96
+   },
+   {
+    "w": "the",
+    "s": 0.96,
+    "e": 1.2
+   },
+   {
+    "w": "same",
+    "s": 1.2,
+    "e": 1.46
+   },
+   {
+    "w": "for",
+    "s": 1.46,
+    "e": 1.72
+   },
+   {
+    "w": "pictures",
+    "s": 1.72,
+    "e": 2.06
+   },
+   {
+    "w": "Give",
+    "s": 2.78,
+    "e": 2.8
+   },
+   {
+    "w": "it",
+    "s": 2.8,
+    "e": 2.88
+   },
+   {
+    "w": "an",
+    "s": 2.88,
+    "e": 3.1
+   },
+   {
+    "w": "instruction",
+    "s": 3.1,
+    "e": 3.4
+   },
+   {
+    "w": "like",
+    "s": 4,
+    "e": 4.22
+   },
+   {
+    "w": "white",
+    "s": 4.22,
+    "e": 4.5
+   },
+   {
+    "w": "background",
+    "s": 4.5,
+    "e": 4.88
+   },
+   {
+    "w": "front",
+    "s": 5.32,
+    "e": 5.5
+   },
+   {
+    "w": "view",
+    "s": 5.5,
+    "e": 5.64
+   },
+   {
+    "w": "first",
+    "s": 5.64,
+    "e": 6
+   },
+   {
+    "w": "and",
+    "s": 6.06,
+    "e": 6.62
+   },
+   {
+    "w": "choose",
+    "s": 6.62,
+    "e": 6.84
+   },
+   {
+    "w": "which",
+    "s": 6.84,
+    "e": 7.14
+   },
+   {
+    "w": "websites",
+    "s": 7.14,
+    "e": 7.48
+   },
+   {
+    "w": "it",
+    "s": 7.48,
+    "e": 7.64
+   },
+   {
+    "w": "may",
+    "s": 7.64,
+    "e": 7.82
+   },
+   {
+    "w": "use",
+    "s": 7.82,
+    "e": 8.14
+   },
+   {
+    "w": "or",
+    "s": 8.14,
+    "e": 8.58
+   },
+   {
+    "w": "never",
+    "s": 8.58,
+    "e": 8.84
+   },
+   {
+    "w": "use",
+    "s": 8.84,
+    "e": 9.14
+   },
+   {
+    "w": "Then",
+    "s": 9.64,
+    "e": 9.94
+   },
+   {
+    "w": "every",
+    "s": 9.94,
+    "e": 10.34
+   },
+   {
+    "w": "row",
+    "s": 10.34,
+    "e": 10.56
+   },
+   {
+    "w": "gets",
+    "s": 10.56,
+    "e": 10.78
+   },
+   {
+    "w": "its",
+    "s": 10.78,
+    "e": 10.98
+   },
+   {
+    "w": "real",
+    "s": 10.98,
+    "e": 11.3
+   },
+   {
+    "w": "product",
+    "s": 11.3,
+    "e": 11.64
+   },
+   {
+    "w": "images",
+    "s": 11.64,
+    "e": 11.9
+   }
+  ]
+ },
+ "l2-export": {
+  "hash": "65cea8f269c8",
+  "take": "3f3a7568f31d",
+  "seconds": 14.287,
+  "heard": "When the sheet is ready, export it. Choose the rows, then the platform, as is, or a ready product file for Shopify, WooCommerce, or Magento. Pick the format, Excel, CSV, or JSON, and the columns, then import the file into your store.",
+  "words": [
+   {
+    "w": "When",
+    "s": 0,
+    "e": 0.16
+   },
+   {
+    "w": "the",
+    "s": 0.16,
+    "e": 0.36
+   },
+   {
+    "w": "sheet",
+    "s": 0.36,
+    "e": 0.44
+   },
+   {
+    "w": "is",
+    "s": 0.44,
+    "e": 0.58
+   },
+   {
+    "w": "ready",
+    "s": 0.58,
+    "e": 0.88
+   },
+   {
+    "w": "export",
+    "s": 1.28,
+    "e": 1.48
+   },
+   {
+    "w": "it",
+    "s": 1.48,
+    "e": 1.96
+   },
+   {
+    "w": "Choose",
+    "s": 2.44,
+    "e": 2.46
+   },
+   {
+    "w": "the",
+    "s": 2.46,
+    "e": 2.76
+   },
+   {
+    "w": "rows",
+    "s": 2.76,
+    "e": 2.9
+   },
+   {
+    "w": "then",
+    "s": 3.04,
+    "e": 3.1
+   },
+   {
+    "w": "the",
+    "s": 3.1,
+    "e": 3.24
+   },
+   {
+    "w": "platform",
+    "s": 3.24,
+    "e": 3.6
+   },
+   {
+    "w": "as",
+    "s": 3.96,
+    "e": 4.26
+   },
+   {
+    "w": "is",
+    "s": 4.26,
+    "e": 4.42
+   },
+   {
+    "w": "or",
+    "s": 4.68,
+    "e": 4.84
+   },
+   {
+    "w": "a",
+    "s": 4.84,
+    "e": 4.96
+   },
+   {
+    "w": "ready",
+    "s": 4.96,
+    "e": 5.16
+   },
+   {
+    "w": "product",
+    "s": 5.16,
+    "e": 5.42
+   },
+   {
+    "w": "file",
+    "s": 5.42,
+    "e": 5.66
+   },
+   {
+    "w": "for",
+    "s": 5.66,
+    "e": 5.88
+   },
+   {
+    "w": "Shopify",
+    "s": 5.88,
+    "e": 6.32
+   },
+   {
+    "w": "WooCommerce",
+    "s": 6.8,
+    "e": 7.16
+   },
+   {
+    "w": "or",
+    "s": 7.36,
+    "e": 7.98
+   },
+   {
+    "w": "Magento",
+    "s": 7.98,
+    "e": 8.3
+   },
+   {
+    "w": "Pick",
+    "s": 8.62,
+    "e": 8.7
+   },
+   {
+    "w": "the",
+    "s": 8.7,
+    "e": 8.96
+   },
+   {
+    "w": "format",
+    "s": 8.96,
+    "e": 9.16
+   },
+   {
+    "w": "Excel",
+    "s": 9.68,
+    "e": 9.94
+   },
+   {
+    "w": "CSV",
+    "s": 10.24,
+    "e": 10.58
+   },
+   {
+    "w": "or",
+    "s": 10.82,
+    "e": 10.96
+   },
+   {
+    "w": "JSON",
+    "s": 10.96,
+    "e": 11.28
+   },
+   {
+    "w": "and",
+    "s": 11.6,
+    "e": 12
+   },
+   {
+    "w": "the",
+    "s": 12,
+    "e": 12.42
+   },
+   {
+    "w": "columns",
+    "s": 12.42,
+    "e": 12.42
+   },
+   {
+    "w": "then",
+    "s": 12.6,
+    "e": 12.98
+   },
+   {
+    "w": "import",
+    "s": 12.98,
+    "e": 13.22
+   },
+   {
+    "w": "the",
+    "s": 13.22,
+    "e": 13.46
+   },
+   {
+    "w": "file",
+    "s": 13.46,
+    "e": 13.62
+   },
+   {
+    "w": "into",
+    "s": 13.62,
+    "e": 13.82
+   },
+   {
+    "w": "your",
+    "s": 13.82,
+    "e": 14.04
+   },
+   {
+    "w": "store",
+    "s": 14.04,
+    "e": 14.2
+   }
+  ]
+ },
+ "l2-lens": {
+  "hash": "b617ec53b377",
+  "take": "b412d1cfe98f",
+  "seconds": 14.166,
+  "heard": "Lens Source Checker searches by picture. Pick the image column, ask for exact matches, set the market, keep only product pages, and choose how many pages to keep. It finds the pages that show the very same item and writes them into the Lens Founds column.",
+  "words": [
+   {
+    "w": "Lens",
+    "s": 0,
+    "e": 0.46
+   },
+   {
+    "w": "Source",
+    "s": 0.46,
+    "e": 0.82
+   },
+   {
+    "w": "Checker",
+    "s": 0.82,
+    "e": 1.34
+   },
+   {
+    "w": "searches",
+    "s": 1.34,
+    "e": 1.7
+   },
+   {
+    "w": "by",
+    "s": 1.7,
+    "e": 1.98
+   },
+   {
+    "w": "picture",
+    "s": 1.98,
+    "e": 2.26
+   },
+   {
+    "w": "Pick",
+    "s": 2.78,
+    "e": 2.78
+   },
+   {
+    "w": "the",
+    "s": 2.78,
+    "e": 2.98
+   },
+   {
+    "w": "image",
+    "s": 2.98,
+    "e": 3.2
+   },
+   {
+    "w": "column",
+    "s": 3.2,
+    "e": 3.44
+   },
+   {
+    "w": "ask",
+    "s": 4.12,
+    "e": 4.12
+   },
+   {
+    "w": "for",
+    "s": 4.12,
+    "e": 4.4
+   },
+   {
+    "w": "exact",
+    "s": 4.4,
+    "e": 4.7
+   },
+   {
+    "w": "matches",
+    "s": 4.7,
+    "e": 5.02
+   },
+   {
+    "w": "set",
+    "s": 5.5,
+    "e": 5.7
+   },
+   {
+    "w": "the",
+    "s": 5.7,
+    "e": 5.84
+   },
+   {
+    "w": "market",
+    "s": 5.84,
+    "e": 6.1
+   },
+   {
+    "w": "keep",
+    "s": 6.6,
+    "e": 6.74
+   },
+   {
+    "w": "only",
+    "s": 6.74,
+    "e": 7.04
+   },
+   {
+    "w": "product",
+    "s": 7.04,
+    "e": 7.26
+   },
+   {
+    "w": "pages",
+    "s": 7.26,
+    "e": 7.6
+   },
+   {
+    "w": "and",
+    "s": 7.8,
+    "e": 8.28
+   },
+   {
+    "w": "choose",
+    "s": 8.28,
+    "e": 8.38
+   },
+   {
+    "w": "how",
+    "s": 8.38,
+    "e": 8.58
+   },
+   {
+    "w": "many",
+    "s": 8.58,
+    "e": 8.76
+   },
+   {
+    "w": "pages",
+    "s": 8.76,
+    "e": 8.96
+   },
+   {
+    "w": "to",
+    "s": 8.96,
+    "e": 9.2
+   },
+   {
+    "w": "keep",
+    "s": 9.2,
+    "e": 9.38
+   },
+   {
+    "w": "It",
+    "s": 10,
+    "e": 10.24
+   },
+   {
+    "w": "finds",
+    "s": 10.24,
+    "e": 10.44
+   },
+   {
+    "w": "the",
+    "s": 10.44,
+    "e": 10.82
+   },
+   {
+    "w": "pages",
+    "s": 10.82,
+    "e": 10.82
+   },
+   {
+    "w": "that",
+    "s": 10.82,
+    "e": 11.08
+   },
+   {
+    "w": "show",
+    "s": 11.08,
+    "e": 11.2
+   },
+   {
+    "w": "the",
+    "s": 11.2,
+    "e": 11.32
+   },
+   {
+    "w": "very",
+    "s": 11.32,
+    "e": 11.66
+   },
+   {
+    "w": "same",
+    "s": 11.66,
+    "e": 11.88
+   },
+   {
+    "w": "item",
+    "s": 11.88,
+    "e": 12
+   },
+   {
+    "w": "and",
+    "s": 12.12,
+    "e": 12.6
+   },
+   {
+    "w": "writes",
+    "s": 12.6,
+    "e": 12.82
+   },
+   {
+    "w": "them",
+    "s": 12.82,
+    "e": 13
+   },
+   {
+    "w": "into",
+    "s": 13,
+    "e": 13.16
+   },
+   {
+    "w": "the",
+    "s": 13.16,
+    "e": 13.34
+   },
+   {
+    "w": "Lens",
+    "s": 13.34,
+    "e": 13.58
+   },
+   {
+    "w": "Founds",
+    "s": 13.58,
+    "e": 13.96
+   },
+   {
+    "w": "column",
+    "s": 13.96,
+    "e": 14.14
+   }
+  ]
+ },
+ "l2-gallery-3": {
+  "hash": "fdc91507dc2e",
+  "take": "ff1db1247a6f",
+  "seconds": 2.733,
+  "heard": "Run it on a few products, and here's the gallery.",
+  "words": [
+   {
+    "w": "Run",
+    "s": 0,
+    "e": 0.22
+   },
+   {
+    "w": "it",
+    "s": 0.22,
+    "e": 0.4
+   },
+   {
+    "w": "on",
+    "s": 0.4,
+    "e": 0.76
+   },
+   {
+    "w": "a",
+    "s": 0.76,
+    "e": 0.84
+   },
+   {
+    "w": "few",
+    "s": 0.84,
+    "e": 1.02
+   },
+   {
+    "w": "products",
+    "s": 1.02,
+    "e": 1.42
+   },
+   {
+    "w": "and",
+    "s": 1.76,
+    "e": 2.02
+   },
+   {
+    "w": "here's",
+    "s": 2.02,
+    "e": 2.26
+   },
+   {
+    "w": "the",
+    "s": 2.26,
+    "e": 2.44
+   },
+   {
+    "w": "gallery",
+    "s": 2.44,
+    "e": 2.6
+   }
+  ]
+ },
+ "l2-protip": {
+  "hash": "02f09bd3af46",
+  "take": "2050a3a265b2",
+  "seconds": 16.248,
+  "heard": "Here's the tip that makes the difference. Feed what you found back in. Add source URLs, lens founds, and the images as source columns in Enrichment. And the AI writes from real evidence, the exact model, and its real specifications, so your data is accurate.",
+  "words": [
+   {
+    "w": "Here's",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "the",
+    "s": 0.4,
+    "e": 0.56
+   },
+   {
+    "w": "tip",
+    "s": 0.56,
+    "e": 0.78
+   },
+   {
+    "w": "that",
+    "s": 0.78,
+    "e": 1
+   },
+   {
+    "w": "makes",
+    "s": 1,
+    "e": 1.2
+   },
+   {
+    "w": "the",
+    "s": 1.2,
+    "e": 1.4
+   },
+   {
+    "w": "difference",
+    "s": 1.4,
+    "e": 1.72
+   },
+   {
+    "w": "Feed",
+    "s": 2.66,
+    "e": 2.66
+   },
+   {
+    "w": "what",
+    "s": 2.66,
+    "e": 2.86
+   },
+   {
+    "w": "you",
+    "s": 2.86,
+    "e": 3
+   },
+   {
+    "w": "found",
+    "s": 3,
+    "e": 3.26
+   },
+   {
+    "w": "back",
+    "s": 3.26,
+    "e": 3.62
+   },
+   {
+    "w": "in",
+    "s": 3.62,
+    "e": 3.94
+   },
+   {
+    "w": "Add",
+    "s": 4.76,
+    "e": 4.8
+   },
+   {
+    "w": "source",
+    "s": 4.8,
+    "e": 5.1
+   },
+   {
+    "w": "URLs",
+    "s": 5.1,
+    "e": 5.54
+   },
+   {
+    "w": "lens",
+    "s": 5.98,
+    "e": 6.2
+   },
+   {
+    "w": "founds",
+    "s": 6.2,
+    "e": 6.74
+   },
+   {
+    "w": "and",
+    "s": 6.9,
+    "e": 6.98
+   },
+   {
+    "w": "the",
+    "s": 6.98,
+    "e": 7.14
+   },
+   {
+    "w": "images",
+    "s": 7.14,
+    "e": 7.36
+   },
+   {
+    "w": "as",
+    "s": 7.36,
+    "e": 7.68
+   },
+   {
+    "w": "source",
+    "s": 7.68,
+    "e": 7.92
+   },
+   {
+    "w": "columns",
+    "s": 7.92,
+    "e": 8.22
+   },
+   {
+    "w": "in",
+    "s": 8.22,
+    "e": 8.52
+   },
+   {
+    "w": "Enrichment",
+    "s": 8.52,
+    "e": 8.9
+   },
+   {
+    "w": "And",
+    "s": 9.24,
+    "e": 9.6
+   },
+   {
+    "w": "the",
+    "s": 9.6,
+    "e": 9.74
+   },
+   {
+    "w": "AI",
+    "s": 9.74,
+    "e": 10.02
+   },
+   {
+    "w": "writes",
+    "s": 10.02,
+    "e": 10.34
+   },
+   {
+    "w": "from",
+    "s": 10.34,
+    "e": 10.6
+   },
+   {
+    "w": "real",
+    "s": 10.6,
+    "e": 10.9
+   },
+   {
+    "w": "evidence",
+    "s": 10.9,
+    "e": 11.24
+   },
+   {
+    "w": "the",
+    "s": 11.86,
+    "e": 12.06
+   },
+   {
+    "w": "exact",
+    "s": 12.06,
+    "e": 12.32
+   },
+   {
+    "w": "model",
+    "s": 12.32,
+    "e": 12.64
+   },
+   {
+    "w": "and",
+    "s": 12.86,
+    "e": 13.16
+   },
+   {
+    "w": "its",
+    "s": 13.16,
+    "e": 13.32
+   },
+   {
+    "w": "real",
+    "s": 13.32,
+    "e": 13.64
+   },
+   {
+    "w": "specifications",
+    "s": 13.64,
+    "e": 14.2
+   },
+   {
+    "w": "so",
+    "s": 14.58,
+    "e": 15
+   },
+   {
+    "w": "your",
+    "s": 15,
+    "e": 15.24
+   },
+   {
+    "w": "data",
+    "s": 15.24,
+    "e": 15.46
+   },
+   {
+    "w": "is",
+    "s": 15.46,
+    "e": 15.86
+   },
+   {
+    "w": "accurate",
+    "s": 15.86,
+    "e": 16.12
+   }
+  ]
+ },
+ "l2-gallery-2": {
+  "hash": "da4a63de0e88",
+  "take": "ed4be93c170f",
+  "seconds": 16.496,
+  "heard": "Generate creates new shots from the product photo. Choose standard for speed or premium for studio quality. The number of images, the shape, and the style, from clean studio to lifestyle. Upload a scene or a model and your logo and brand guide so every image fits your brand.",
+  "words": [
+   {
+    "w": "Generate",
+    "s": 0,
+    "e": 0.54
+   },
+   {
+    "w": "creates",
+    "s": 0.54,
+    "e": 1
+   },
+   {
+    "w": "new",
+    "s": 1,
+    "e": 1.34
+   },
+   {
+    "w": "shots",
+    "s": 1.34,
+    "e": 1.56
+   },
+   {
+    "w": "from",
+    "s": 1.56,
+    "e": 1.76
+   },
+   {
+    "w": "the",
+    "s": 1.76,
+    "e": 1.94
+   },
+   {
+    "w": "product",
+    "s": 1.94,
+    "e": 2.16
+   },
+   {
+    "w": "photo",
+    "s": 2.16,
+    "e": 2.48
+   },
+   {
+    "w": "Choose",
+    "s": 3.3,
+    "e": 3.3
+   },
+   {
+    "w": "standard",
+    "s": 3.3,
+    "e": 3.64
+   },
+   {
+    "w": "for",
+    "s": 3.64,
+    "e": 3.9
+   },
+   {
+    "w": "speed",
+    "s": 3.9,
+    "e": 4.18
+   },
+   {
+    "w": "or",
+    "s": 4.18,
+    "e": 4.82
+   },
+   {
+    "w": "premium",
+    "s": 4.82,
+    "e": 5.1
+   },
+   {
+    "w": "for",
+    "s": 5.1,
+    "e": 5.48
+   },
+   {
+    "w": "studio",
+    "s": 5.48,
+    "e": 5.72
+   },
+   {
+    "w": "quality",
+    "s": 5.72,
+    "e": 6.14
+   },
+   {
+    "w": "The",
+    "s": 6.7,
+    "e": 6.8
+   },
+   {
+    "w": "number",
+    "s": 6.8,
+    "e": 6.96
+   },
+   {
+    "w": "of",
+    "s": 6.96,
+    "e": 7.42
+   },
+   {
+    "w": "images",
+    "s": 7.42,
+    "e": 7.42
+   },
+   {
+    "w": "the",
+    "s": 7.98,
+    "e": 8.3
+   },
+   {
+    "w": "shape",
+    "s": 8.3,
+    "e": 8.3
+   },
+   {
+    "w": "and",
+    "s": 8.32,
+    "e": 8.64
+   },
+   {
+    "w": "the",
+    "s": 8.64,
+    "e": 9.02
+   },
+   {
+    "w": "style",
+    "s": 9.02,
+    "e": 9.02
+   },
+   {
+    "w": "from",
+    "s": 9.56,
+    "e": 9.66
+   },
+   {
+    "w": "clean",
+    "s": 9.66,
+    "e": 9.94
+   },
+   {
+    "w": "studio",
+    "s": 9.94,
+    "e": 10.26
+   },
+   {
+    "w": "to",
+    "s": 10.26,
+    "e": 10.68
+   },
+   {
+    "w": "lifestyle",
+    "s": 10.68,
+    "e": 11.06
+   },
+   {
+    "w": "Upload",
+    "s": 12,
+    "e": 12.08
+   },
+   {
+    "w": "a",
+    "s": 12.08,
+    "e": 12.28
+   },
+   {
+    "w": "scene",
+    "s": 12.28,
+    "e": 12.42
+   },
+   {
+    "w": "or",
+    "s": 12.42,
+    "e": 12.6
+   },
+   {
+    "w": "a",
+    "s": 12.6,
+    "e": 12.9
+   },
+   {
+    "w": "model",
+    "s": 12.9,
+    "e": 12.9
+   },
+   {
+    "w": "and",
+    "s": 12.9,
+    "e": 13.42
+   },
+   {
+    "w": "your",
+    "s": 13.42,
+    "e": 13.66
+   },
+   {
+    "w": "logo",
+    "s": 13.66,
+    "e": 13.82
+   },
+   {
+    "w": "and",
+    "s": 13.82,
+    "e": 14.14
+   },
+   {
+    "w": "brand",
+    "s": 14.14,
+    "e": 14.3
+   },
+   {
+    "w": "guide",
+    "s": 14.3,
+    "e": 14.58
+   },
+   {
+    "w": "so",
+    "s": 14.58,
+    "e": 15.12
+   },
+   {
+    "w": "every",
+    "s": 15.12,
+    "e": 15.48
+   },
+   {
+    "w": "image",
+    "s": 15.48,
+    "e": 15.74
+   },
+   {
+    "w": "fits",
+    "s": 15.74,
+    "e": 16
+   },
+   {
+    "w": "your",
+    "s": 16,
+    "e": 16.2
+   },
+   {
+    "w": "brand",
+    "s": 16.2,
+    "e": 16.46
+   }
+  ]
+ },
+ "l2-gallery-1": {
+  "hash": "7cb633ef9cad",
+  "take": "f7b5c3559dcd",
+  "seconds": 19.04,
+  "heard": "Products Gallery builds the full set of images for each product, right on this sheet. It has two modes. Scraping finds the real gallery that already exists online. Pick the original image column, how many new images you want, and your instructions. Advanced settings control how deep it searches, which sources it prefers, and the minimum resolution.",
+  "words": [
+   {
+    "w": "Products",
+    "s": 0,
+    "e": 0.5
+   },
+   {
+    "w": "Gallery",
+    "s": 0.5,
+    "e": 0.86
+   },
+   {
+    "w": "builds",
+    "s": 0.86,
+    "e": 1.4
+   },
+   {
+    "w": "the",
+    "s": 1.4,
+    "e": 1.62
+   },
+   {
+    "w": "full",
+    "s": 1.62,
+    "e": 1.9
+   },
+   {
+    "w": "set",
+    "s": 1.9,
+    "e": 2.04
+   },
+   {
+    "w": "of",
+    "s": 2.04,
+    "e": 2.46
+   },
+   {
+    "w": "images",
+    "s": 2.46,
+    "e": 2.46
+   },
+   {
+    "w": "for",
+    "s": 2.46,
+    "e": 2.66
+   },
+   {
+    "w": "each",
+    "s": 2.66,
+    "e": 2.88
+   },
+   {
+    "w": "product",
+    "s": 2.88,
+    "e": 3.2
+   },
+   {
+    "w": "right",
+    "s": 3.5,
+    "e": 3.7
+   },
+   {
+    "w": "on",
+    "s": 3.7,
+    "e": 3.86
+   },
+   {
+    "w": "this",
+    "s": 3.86,
+    "e": 4.02
+   },
+   {
+    "w": "sheet",
+    "s": 4.02,
+    "e": 4.24
+   },
+   {
+    "w": "It",
+    "s": 4.88,
+    "e": 4.92
+   },
+   {
+    "w": "has",
+    "s": 4.92,
+    "e": 5.08
+   },
+   {
+    "w": "two",
+    "s": 5.08,
+    "e": 5.3
+   },
+   {
+    "w": "modes",
+    "s": 5.3,
+    "e": 5.6
+   },
+   {
+    "w": "Scraping",
+    "s": 6.28,
+    "e": 6.36
+   },
+   {
+    "w": "finds",
+    "s": 6.36,
+    "e": 6.68
+   },
+   {
+    "w": "the",
+    "s": 6.68,
+    "e": 6.86
+   },
+   {
+    "w": "real",
+    "s": 6.86,
+    "e": 7.18
+   },
+   {
+    "w": "gallery",
+    "s": 7.18,
+    "e": 7.32
+   },
+   {
+    "w": "that",
+    "s": 7.32,
+    "e": 7.6
+   },
+   {
+    "w": "already",
+    "s": 7.6,
+    "e": 7.96
+   },
+   {
+    "w": "exists",
+    "s": 7.96,
+    "e": 8.28
+   },
+   {
+    "w": "online",
+    "s": 8.28,
+    "e": 8.68
+   },
+   {
+    "w": "Pick",
+    "s": 9.56,
+    "e": 9.58
+   },
+   {
+    "w": "the",
+    "s": 9.58,
+    "e": 9.78
+   },
+   {
+    "w": "original",
+    "s": 9.78,
+    "e": 10.1
+   },
+   {
+    "w": "image",
+    "s": 10.1,
+    "e": 10.38
+   },
+   {
+    "w": "column",
+    "s": 10.38,
+    "e": 10.62
+   },
+   {
+    "w": "how",
+    "s": 11.02,
+    "e": 11.18
+   },
+   {
+    "w": "many",
+    "s": 11.18,
+    "e": 11.36
+   },
+   {
+    "w": "new",
+    "s": 11.36,
+    "e": 11.62
+   },
+   {
+    "w": "images",
+    "s": 11.62,
+    "e": 11.82
+   },
+   {
+    "w": "you",
+    "s": 11.82,
+    "e": 12.04
+   },
+   {
+    "w": "want",
+    "s": 12.04,
+    "e": 12.22
+   },
+   {
+    "w": "and",
+    "s": 12.52,
+    "e": 12.72
+   },
+   {
+    "w": "your",
+    "s": 12.72,
+    "e": 12.94
+   },
+   {
+    "w": "instructions",
+    "s": 12.94,
+    "e": 13.34
+   },
+   {
+    "w": "Advanced",
+    "s": 14.14,
+    "e": 14.4
+   },
+   {
+    "w": "settings",
+    "s": 14.4,
+    "e": 14.7
+   },
+   {
+    "w": "control",
+    "s": 14.7,
+    "e": 15.12
+   },
+   {
+    "w": "how",
+    "s": 15.12,
+    "e": 15.46
+   },
+   {
+    "w": "deep",
+    "s": 15.46,
+    "e": 15.62
+   },
+   {
+    "w": "it",
+    "s": 15.62,
+    "e": 16.1
+   },
+   {
+    "w": "searches",
+    "s": 16.1,
+    "e": 16.1
+   },
+   {
+    "w": "which",
+    "s": 16.54,
+    "e": 16.7
+   },
+   {
+    "w": "sources",
+    "s": 16.7,
+    "e": 16.92
+   },
+   {
+    "w": "it",
+    "s": 16.92,
+    "e": 17.24
+   },
+   {
+    "w": "prefers",
+    "s": 17.24,
+    "e": 17.46
+   },
+   {
+    "w": "and",
+    "s": 17.68,
+    "e": 18.04
+   },
+   {
+    "w": "the",
+    "s": 18.04,
+    "e": 18.46
+   },
+   {
+    "w": "minimum",
+    "s": 18.46,
+    "e": 18.46
+   },
+   {
+    "w": "resolution",
+    "s": 18.46,
+    "e": 18.88
+   }
+  ]
+ },
+ "l2-agent-1": {
+  "hash": "c641c9fed218",
+  "take": "82e39062ed53",
+  "seconds": 8.377,
+  "heard": "Finally, you don't have to click through all of this yourself. Inside every project, open Agent Mode. The chat opens on the left, your sheet stays on the right.",
+  "words": [
+   {
+    "w": "Finally",
+    "s": 0,
+    "e": 0.46
+   },
+   {
+    "w": "you",
+    "s": 0.8,
+    "e": 0.88
+   },
+   {
+    "w": "don't",
+    "s": 0.88,
+    "e": 1.04
+   },
+   {
+    "w": "have",
+    "s": 1.04,
+    "e": 1.2
+   },
+   {
+    "w": "to",
+    "s": 1.2,
+    "e": 1.36
+   },
+   {
+    "w": "click",
+    "s": 1.36,
+    "e": 1.52
+   },
+   {
+    "w": "through",
+    "s": 1.52,
+    "e": 1.7
+   },
+   {
+    "w": "all",
+    "s": 1.7,
+    "e": 1.86
+   },
+   {
+    "w": "of",
+    "s": 1.86,
+    "e": 1.98
+   },
+   {
+    "w": "this",
+    "s": 1.98,
+    "e": 2.08
+   },
+   {
+    "w": "yourself",
+    "s": 2.08,
+    "e": 2.46
+   },
+   {
+    "w": "Inside",
+    "s": 3.32,
+    "e": 3.34
+   },
+   {
+    "w": "every",
+    "s": 3.34,
+    "e": 3.68
+   },
+   {
+    "w": "project",
+    "s": 3.68,
+    "e": 4.04
+   },
+   {
+    "w": "open",
+    "s": 4.52,
+    "e": 4.72
+   },
+   {
+    "w": "Agent",
+    "s": 4.72,
+    "e": 5.02
+   },
+   {
+    "w": "Mode",
+    "s": 5.02,
+    "e": 5.56
+   },
+   {
+    "w": "The",
+    "s": 5.72,
+    "e": 5.8
+   },
+   {
+    "w": "chat",
+    "s": 5.8,
+    "e": 6
+   },
+   {
+    "w": "opens",
+    "s": 6,
+    "e": 6.26
+   },
+   {
+    "w": "on",
+    "s": 6.26,
+    "e": 6.4
+   },
+   {
+    "w": "the",
+    "s": 6.4,
+    "e": 6.5
+   },
+   {
+    "w": "left",
+    "s": 6.5,
+    "e": 6.72
+   },
+   {
+    "w": "your",
+    "s": 7.04,
+    "e": 7.3
+   },
+   {
+    "w": "sheet",
+    "s": 7.3,
+    "e": 7.5
+   },
+   {
+    "w": "stays",
+    "s": 7.5,
+    "e": 7.92
+   },
+   {
+    "w": "on",
+    "s": 7.92,
+    "e": 8.06
+   },
+   {
+    "w": "the",
+    "s": 8.06,
+    "e": 8.2
+   },
+   {
+    "w": "right",
+    "s": 8.2,
+    "e": 8.34
+   }
+  ]
+ },
+ "l2-visualizer": {
+  "hash": "fa1814755d73",
+  "take": "5af65dfb171f",
+  "seconds": 11.972,
+  "heard": "Products Visualizer turns a long description into visual storytelling, a laid-out description with lifestyle images. Pick the image column, the quality, your instructions and branding, and run it on a product.",
+  "words": [
+   {
+    "w": "Products",
+    "s": 0,
+    "e": 0.5
+   },
+   {
+    "w": "Visualizer",
+    "s": 0.5,
+    "e": 1.18
+   },
+   {
+    "w": "turns",
+    "s": 1.18,
+    "e": 1.72
+   },
+   {
+    "w": "a",
+    "s": 1.72,
+    "e": 1.94
+   },
+   {
+    "w": "long",
+    "s": 1.94,
+    "e": 2.22
+   },
+   {
+    "w": "description",
+    "s": 2.22,
+    "e": 2.5
+   },
+   {
+    "w": "into",
+    "s": 2.5,
+    "e": 3.06
+   },
+   {
+    "w": "visual",
+    "s": 3.06,
+    "e": 3.58
+   },
+   {
+    "w": "storytelling",
+    "s": 3.58,
+    "e": 4.08
+   },
+   {
+    "w": "a",
+    "s": 4.58,
+    "e": 4.8
+   },
+   {
+    "w": "laid",
+    "s": 4.8,
+    "e": 4.86
+   },
+   {
+    "w": "out",
+    "s": 4.86,
+    "e": 5.08
+   },
+   {
+    "w": "description",
+    "s": 5.08,
+    "e": 5.34
+   },
+   {
+    "w": "with",
+    "s": 5.34,
+    "e": 5.6
+   },
+   {
+    "w": "lifestyle",
+    "s": 5.6,
+    "e": 6.1
+   },
+   {
+    "w": "images",
+    "s": 6.1,
+    "e": 6.48
+   },
+   {
+    "w": "Pick",
+    "s": 7.36,
+    "e": 7.4
+   },
+   {
+    "w": "the",
+    "s": 7.4,
+    "e": 7.6
+   },
+   {
+    "w": "image",
+    "s": 7.6,
+    "e": 7.82
+   },
+   {
+    "w": "column",
+    "s": 7.82,
+    "e": 8.06
+   },
+   {
+    "w": "the",
+    "s": 8.44,
+    "e": 8.72
+   },
+   {
+    "w": "quality",
+    "s": 8.72,
+    "e": 8.86
+   },
+   {
+    "w": "your",
+    "s": 9.26,
+    "e": 9.46
+   },
+   {
+    "w": "instructions",
+    "s": 9.46,
+    "e": 9.76
+   },
+   {
+    "w": "and",
+    "s": 9.76,
+    "e": 10.04
+   },
+   {
+    "w": "branding",
+    "s": 10.04,
+    "e": 10.26
+   },
+   {
+    "w": "and",
+    "s": 10.38,
+    "e": 10.96
+   },
+   {
+    "w": "run",
+    "s": 10.96,
+    "e": 11.06
+   },
+   {
+    "w": "it",
+    "s": 11.06,
+    "e": 11.24
+   },
+   {
+    "w": "on",
+    "s": 11.24,
+    "e": 11.56
+   },
+   {
+    "w": "a",
+    "s": 11.56,
+    "e": 11.88
+   },
+   {
+    "w": "product",
+    "s": 11.88,
+    "e": 11.88
+   }
+  ]
+ },
+ "l2-agent-2": {
+  "hash": "9deb39fd5c32",
+  "take": "bc62625e87ac",
+  "seconds": 10.968,
+  "heard": "Ask it for the work in plain words. Here we ask it to finish the last three products like the first five, with the cost first. It tells you what it will do and what it will cost and waits for your go-ahead.",
+  "words": [
+   {
+    "w": "Ask",
+    "s": 0,
+    "e": 0.32
+   },
+   {
+    "w": "it",
+    "s": 0.32,
+    "e": 0.4
+   },
+   {
+    "w": "for",
+    "s": 0.4,
+    "e": 0.66
+   },
+   {
+    "w": "the",
+    "s": 0.66,
+    "e": 0.94
+   },
+   {
+    "w": "work",
+    "s": 0.94,
+    "e": 1.02
+   },
+   {
+    "w": "in",
+    "s": 1.02,
+    "e": 1.34
+   },
+   {
+    "w": "plain",
+    "s": 1.34,
+    "e": 1.62
+   },
+   {
+    "w": "words",
+    "s": 1.62,
+    "e": 1.96
+   },
+   {
+    "w": "Here",
+    "s": 2.68,
+    "e": 2.74
+   },
+   {
+    "w": "we",
+    "s": 2.74,
+    "e": 2.9
+   },
+   {
+    "w": "ask",
+    "s": 2.9,
+    "e": 3.06
+   },
+   {
+    "w": "it",
+    "s": 3.06,
+    "e": 3.22
+   },
+   {
+    "w": "to",
+    "s": 3.22,
+    "e": 3.4
+   },
+   {
+    "w": "finish",
+    "s": 3.4,
+    "e": 3.54
+   },
+   {
+    "w": "the",
+    "s": 3.54,
+    "e": 3.7
+   },
+   {
+    "w": "last",
+    "s": 3.7,
+    "e": 3.98
+   },
+   {
+    "w": "three",
+    "s": 3.98,
+    "e": 4.26
+   },
+   {
+    "w": "products",
+    "s": 4.26,
+    "e": 4.48
+   },
+   {
+    "w": "like",
+    "s": 4.48,
+    "e": 4.68
+   },
+   {
+    "w": "the",
+    "s": 4.68,
+    "e": 4.84
+   },
+   {
+    "w": "first",
+    "s": 4.84,
+    "e": 5.06
+   },
+   {
+    "w": "five",
+    "s": 5.06,
+    "e": 5.42
+   },
+   {
+    "w": "with",
+    "s": 5.8,
+    "e": 6
+   },
+   {
+    "w": "the",
+    "s": 6,
+    "e": 6.16
+   },
+   {
+    "w": "cost",
+    "s": 6.16,
+    "e": 6.38
+   },
+   {
+    "w": "first",
+    "s": 6.38,
+    "e": 6.78
+   },
+   {
+    "w": "It",
+    "s": 7.4,
+    "e": 7.52
+   },
+   {
+    "w": "tells",
+    "s": 7.52,
+    "e": 7.64
+   },
+   {
+    "w": "you",
+    "s": 7.64,
+    "e": 7.78
+   },
+   {
+    "w": "what",
+    "s": 7.78,
+    "e": 7.9
+   },
+   {
+    "w": "it",
+    "s": 7.9,
+    "e": 7.98
+   },
+   {
+    "w": "will",
+    "s": 7.98,
+    "e": 8.1
+   },
+   {
+    "w": "do",
+    "s": 8.1,
+    "e": 8.42
+   },
+   {
+    "w": "and",
+    "s": 8.42,
+    "e": 8.86
+   },
+   {
+    "w": "what",
+    "s": 8.86,
+    "e": 8.98
+   },
+   {
+    "w": "it",
+    "s": 8.98,
+    "e": 9.06
+   },
+   {
+    "w": "will",
+    "s": 9.06,
+    "e": 9.24
+   },
+   {
+    "w": "cost",
+    "s": 9.24,
+    "e": 9.52
+   },
+   {
+    "w": "and",
+    "s": 9.72,
+    "e": 10.08
+   },
+   {
+    "w": "waits",
+    "s": 10.08,
+    "e": 10.24
+   },
+   {
+    "w": "for",
+    "s": 10.24,
+    "e": 10.42
+   },
+   {
+    "w": "your",
+    "s": 10.42,
+    "e": 10.54
+   },
+   {
+    "w": "go",
+    "s": 10.54,
+    "e": 10.84
+   },
+   {
+    "w": "ahead",
+    "s": 10.84,
+    "e": 10.94
+   }
+  ]
+ },
+ "l2-outro": {
+  "hash": "61f3fe355f85",
+  "take": "bc33336d1165",
+  "seconds": 5.008,
+  "heard": "That's catalog intelligence. Next, the agents that work across your store and your ads.",
+  "words": [
+   {
+    "w": "That's",
+    "s": 0,
+    "e": 0.48
+   },
+   {
+    "w": "catalog",
+    "s": 0.48,
+    "e": 0.86
+   },
+   {
+    "w": "intelligence",
+    "s": 0.86,
+    "e": 1.52
+   },
+   {
+    "w": "Next",
+    "s": 2.34,
+    "e": 2.52
+   },
+   {
+    "w": "the",
+    "s": 2.82,
+    "e": 2.96
+   },
+   {
+    "w": "agents",
+    "s": 2.96,
+    "e": 3.16
+   },
+   {
+    "w": "that",
+    "s": 3.16,
+    "e": 3.44
+   },
+   {
+    "w": "work",
+    "s": 3.44,
+    "e": 3.56
+   },
+   {
+    "w": "across",
+    "s": 3.56,
+    "e": 3.88
+   },
+   {
+    "w": "your",
+    "s": 3.88,
+    "e": 4.08
+   },
+   {
+    "w": "store",
+    "s": 4.08,
+    "e": 4.32
+   },
+   {
+    "w": "and",
+    "s": 4.32,
+    "e": 4.5
+   },
+   {
+    "w": "your",
+    "s": 4.5,
+    "e": 4.88
+   },
+   {
+    "w": "ads",
+    "s": 4.88,
+    "e": 4.9
+   }
+  ]
+ },
+ "l2-agent-3": {
+  "hash": "0fd70c9e1ba3",
+  "take": "2a05989e439b",
+  "seconds": 11.876,
+  "heard": "Then, it works on its own. You can watch its pointer pick the mode, set the columns and run them, just as you would. Take control at any time and it stops. Leave the project and it keeps working.",
+  "words": [
+   {
+    "w": "Then",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "it",
+    "s": 0.48,
+    "e": 0.94
+   },
+   {
+    "w": "works",
+    "s": 0.94,
+    "e": 1.16
+   },
+   {
+    "w": "on",
+    "s": 1.16,
+    "e": 1.38
+   },
+   {
+    "w": "its",
+    "s": 1.38,
+    "e": 1.5
+   },
+   {
+    "w": "own",
+    "s": 1.5,
+    "e": 1.7
+   },
+   {
+    "w": "You",
+    "s": 2.18,
+    "e": 2.26
+   },
+   {
+    "w": "can",
+    "s": 2.26,
+    "e": 2.46
+   },
+   {
+    "w": "watch",
+    "s": 2.46,
+    "e": 2.72
+   },
+   {
+    "w": "its",
+    "s": 2.72,
+    "e": 2.92
+   },
+   {
+    "w": "pointer",
+    "s": 2.92,
+    "e": 3.14
+   },
+   {
+    "w": "pick",
+    "s": 3.14,
+    "e": 3.46
+   },
+   {
+    "w": "the",
+    "s": 3.46,
+    "e": 3.76
+   },
+   {
+    "w": "mode",
+    "s": 3.76,
+    "e": 3.82
+   },
+   {
+    "w": "set",
+    "s": 4.3,
+    "e": 4.4
+   },
+   {
+    "w": "the",
+    "s": 4.4,
+    "e": 4.86
+   },
+   {
+    "w": "columns",
+    "s": 4.86,
+    "e": 4.86
+   },
+   {
+    "w": "and",
+    "s": 4.86,
+    "e": 5.06
+   },
+   {
+    "w": "run",
+    "s": 5.06,
+    "e": 5.2
+   },
+   {
+    "w": "them",
+    "s": 5.2,
+    "e": 5.42
+   },
+   {
+    "w": "just",
+    "s": 5.84,
+    "e": 6.06
+   },
+   {
+    "w": "as",
+    "s": 6.06,
+    "e": 6.2
+   },
+   {
+    "w": "you",
+    "s": 6.2,
+    "e": 6.36
+   },
+   {
+    "w": "would",
+    "s": 6.36,
+    "e": 6.54
+   },
+   {
+    "w": "Take",
+    "s": 7.34,
+    "e": 7.38
+   },
+   {
+    "w": "control",
+    "s": 7.38,
+    "e": 7.74
+   },
+   {
+    "w": "at",
+    "s": 7.74,
+    "e": 7.96
+   },
+   {
+    "w": "any",
+    "s": 7.96,
+    "e": 8.2
+   },
+   {
+    "w": "time",
+    "s": 8.2,
+    "e": 8.46
+   },
+   {
+    "w": "and",
+    "s": 8.46,
+    "e": 8.84
+   },
+   {
+    "w": "it",
+    "s": 8.84,
+    "e": 9.1
+   },
+   {
+    "w": "stops",
+    "s": 9.1,
+    "e": 9.32
+   },
+   {
+    "w": "Leave",
+    "s": 10.08,
+    "e": 10.1
+   },
+   {
+    "w": "the",
+    "s": 10.1,
+    "e": 10.28
+   },
+   {
+    "w": "project",
+    "s": 10.28,
+    "e": 10.62
+   },
+   {
+    "w": "and",
+    "s": 10.62,
+    "e": 11.16
+   },
+   {
+    "w": "it",
+    "s": 11.16,
+    "e": 11.34
+   },
+   {
+    "w": "keeps",
+    "s": 11.34,
+    "e": 11.5
+   },
+   {
+    "w": "working",
+    "s": 11.5,
+    "e": 11.78
+   }
+  ]
+ }
+}

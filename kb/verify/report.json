@@ -1,0 +1,552 @@
+{
+  "rows": [
+    {
+      "collection": "Getting started",
+      "id": "9609544",
+      "slug": "9609544-what-is-autommerce-os",
+      "imgs": 1,
+      "external": 0,
+      "videos": 1,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "5833569",
+      "slug": "5833569-create-a-workspace",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "7738342",
+      "slug": "7738342-connect-shopify-or-woocommerce",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "9601770",
+      "slug": "9601770-explaining-the-sidebar",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4139255",
+      "slug": "4139255-plans-growth-pro-enterprise",
+      "imgs": 2,
+      "external": 0,
+      "videos": 1,
+      "stale": [
+        "keep going. Starter is no longer sold The old Starter plan ($800 / month) is retired. If you are on Starter, your subscripti"
+      ]
+    },
+    {
+      "collection": "Getting started",
+      "id": "8405519",
+      "slug": "8405519-what-uses-credits",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": [
+        "al images) or Generate mode (create new images, Standard or Premium). Products Visualizer : the story copy plus the visuals for",
+        "product's real images) or Generate mode (create new images, Standard or Premium). Products Visualizer : the story copy plus the"
+      ]
+    },
+    {
+      "collection": "Getting started",
+      "id": "6174624",
+      "slug": "6174624-buy-extra-credits",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "0704007",
+      "slug": "0704007-growth-wallet-dollar6-1000-keywords-dollar5-collection",
+      "imgs": 4,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "6867136",
+      "slug": "6867136-usage-page-and-transaction-log",
+      "imgs": 2,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "5735695",
+      "slug": "5735695-manage-billing",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "5933310",
+      "slug": "5933310-what-is-products-and-categories",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4651764",
+      "slug": "4651764-products-tab",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "3747277",
+      "slug": "3747277-categories-tab",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4430736",
+      "slug": "4430736-what-is-catalog-intelligence",
+      "imgs": 1,
+      "external": 0,
+      "videos": 1,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "6349098",
+      "slug": "6349098-start-a-catalog-intelligence-project",
+      "imgs": 4,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "9617116",
+      "slug": "9617116-match-the-sheet-then-review",
+      "imgs": 3,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "9337496",
+      "slug": "9337496-the-enrichment-workspace-five-tools",
+      "imgs": 2,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "1251628",
+      "slug": "1251628-enrichment",
+      "imgs": 10,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "9290223",
+      "slug": "9290223-sheet-tools",
+      "imgs": 5,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "6802820",
+      "slug": "6802820-export-or-write-back",
+      "imgs": 2,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "6485734",
+      "slug": "6485734-categorize",
+      "imgs": 5,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "6280978",
+      "slug": "6280978-source-image-finder",
+      "imgs": 7,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "0799963",
+      "slug": "0799963-lens-source-checker",
+      "imgs": 4,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4291904",
+      "slug": "4291904-what-is-visual-intelligence",
+      "imgs": 1,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "0546360",
+      "slug": "0546360-products-gallery",
+      "imgs": 6,
+      "external": 0,
+      "videos": 1,
+      "stale": [
+        "ects Main and distinct gallery angles together. Standard or Premium . Same job. Premium is the deeper search — harder matches,",
+        "ct, then selects Main and distinct gallery angles together. Standard or Premium . Same job. Premium is the deeper search — harde"
+      ]
+    },
+    {
+      "collection": "Getting started",
+      "id": "2876547",
+      "slug": "2876547-products-visualizer",
+      "imgs": 9,
+      "external": 0,
+      "videos": 1,
+      "stale": [
+        "Description agent This is the writer. Credits. Standard or Premium . Same job: write the page. Premium is the deeper pass. Lay",
+        "n off noise. Description agent This is the writer. Credits. Standard or Premium . Same job: write the page. Premium is the deepe",
+        "nual colors — primary, secondary, accent. Those go into the image pass so the lifestyle set stays on-brand. Generate, then the eye"
+      ]
+    },
+    {
+      "collection": "Getting started",
+      "id": "0914986",
+      "slug": "0914986-image-classification",
+      "imgs": 4,
+      "external": 0,
+      "videos": 1,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "9713212",
+      "slug": "9713212-what-is-store-assistant",
+      "imgs": 1,
+      "external": 0,
+      "videos": 1,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4443370",
+      "slug": "4443370-how-it-works",
+      "imgs": 5,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "6936496",
+      "slug": "6936496-what-is-website-restructure",
+      "imgs": 3,
+      "external": 0,
+      "videos": 1,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "5889697",
+      "slug": "5889697-how-website-restructure-works",
+      "imgs": 7,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "3289525",
+      "slug": "3289525-what-is-growth-engine",
+      "imgs": 3,
+      "external": 0,
+      "videos": 1,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "2020963",
+      "slug": "2020963-start-a-market-research-project",
+      "imgs": 4,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4792610",
+      "slug": "4792610-seed-terms",
+      "imgs": 5,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "9815125",
+      "slug": "9815125-extract",
+      "imgs": 3,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "0854966",
+      "slug": "0854966-collections",
+      "imgs": 3,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "7119534",
+      "slug": "7119534-on-page",
+      "imgs": 5,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "0582851",
+      "slug": "0582851-content-strategy",
+      "imgs": 3,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "0198899",
+      "slug": "0198899-customize",
+      "imgs": 3,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "3648512",
+      "slug": "3648512-sync",
+      "imgs": 2,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "2036370",
+      "slug": "2036370-wallet",
+      "imgs": 2,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "6468638",
+      "slug": "6468638-team-and-roles",
+      "imgs": 3,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4505519",
+      "slug": "4505519-workspace-settings",
+      "imgs": 2,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "9266263",
+      "slug": "9266263-why-products-and-categories-matter",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "7456895",
+      "slug": "7456895-get-accurate-data-use-finder-results-as-source-columns-advanced",
+      "imgs": 5,
+      "external": 0,
+      "videos": 0,
+      "stale": [
+        ": Keep your identifiers: product name, brand, model, codes. Under AI Generated , tick Source URLs , Lens founds and Image URLs ."
+      ]
+    },
+    {
+      "collection": "Getting started",
+      "id": "8342868",
+      "slug": "8342868-dominate-a-niche-you-can-actually-stock",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4538460",
+      "slug": "4538460-which-tool-should-i-use",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "3063147",
+      "slug": "3063147-enrich-a-supplier-sheet",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4339079",
+      "slug": "4339079-seo-optimize-new-products-before-they-go-live",
+      "imgs": 4,
+      "external": 0,
+      "videos": 0,
+      "stale": [
+        "rn Primary keyword off as an output (the cells are filled). Under AI Generated sources, tick Primary keyword . Keep the original"
+      ]
+    },
+    {
+      "collection": "Getting started",
+      "id": "0317697",
+      "slug": "0317697-fix-seo-on-existing-products-and-plps",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "9846341",
+      "slug": "9846341-fill-missing-attributes-in-bulk",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "8884700",
+      "slug": "8884700-finish-bulk-edits-with-store-assistant",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "8258623",
+      "slug": "8258623-build-a-product-image-set",
+      "imgs": 2,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "7432263",
+      "slug": "7432263-turn-product-copy-into-visual-storytelling",
+      "imgs": 2,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "8311558",
+      "slug": "8311558-sort-a-folder-of-images-onto-skus",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "8176583",
+      "slug": "8176583-rebuild-your-header-and-navigation",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "3922027",
+      "slug": "3922027-catalog-intelligence-vs-store-assistant",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "2601479",
+      "slug": "2601479-product-images-gallery-vs-store-assistant",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    },
+    {
+      "collection": "Getting started",
+      "id": "4047484",
+      "slug": "4047484-credits-vs-wallet",
+      "imgs": 0,
+      "external": 0,
+      "videos": 0,
+      "stale": []
+    }
+  ],
+  "brokenLinks": []
+}

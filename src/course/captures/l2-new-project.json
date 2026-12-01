@@ -1,0 +1,347 @@
+{
+ "stage": "l2-new-project",
+ "video": "captures/course/l2-new-project/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 47.912,
+ "frames": 1558,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 1.348,
+   "type": "move",
+   "name": "new",
+   "box": {
+    "x": 1437,
+    "y": 215,
+    "w": 123,
+    "h": 36
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 2.166,
+   "type": "click",
+   "name": "new",
+   "box": {
+    "x": 1437,
+    "y": 215,
+    "w": 123,
+    "h": 36
+   },
+   "x": 1498.5,
+   "y": 233
+  },
+  {
+   "t": 4.262,
+   "type": "mark",
+   "name": "form"
+  },
+  {
+   "t": 4.263,
+   "type": "spot",
+   "name": "modes",
+   "box": {
+    "x": 313,
+    "y": 321,
+    "w": 791,
+    "h": 81
+   }
+  },
+  {
+   "t": 4.292,
+   "type": "move",
+   "name": "parent",
+   "box": {
+    "x": 313,
+    "y": 321,
+    "w": 392,
+    "h": 81
+   },
+   "from": {
+    "x": 1498.5,
+    "y": 233
+   },
+   "ms": 650
+  },
+  {
+   "t": 6.599,
+   "type": "move",
+   "name": "variable",
+   "box": {
+    "x": 713,
+    "y": 321,
+    "w": 392,
+    "h": 81
+   },
+   "from": {
+    "x": 509,
+    "y": 361.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 9.109,
+   "type": "move",
+   "name": "parent-pick",
+   "box": {
+    "x": 313,
+    "y": 321,
+    "w": 392,
+    "h": 81
+   },
+   "from": {
+    "x": 909,
+    "y": 361.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 9.904,
+   "type": "click",
+   "name": "parent-pick",
+   "box": {
+    "x": 313,
+    "y": 321,
+    "w": 392,
+    "h": 81
+   },
+   "x": 509,
+   "y": 361.5
+  },
+  {
+   "t": 10.304,
+   "type": "move",
+   "name": "name",
+   "box": {
+    "x": 313,
+    "y": 446,
+    "w": 791,
+    "h": 40
+   },
+   "from": {
+    "x": 509,
+    "y": 361.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 11.087,
+   "type": "click",
+   "name": "name",
+   "box": {
+    "x": 313,
+    "y": 446,
+    "w": 791,
+    "h": 40
+   },
+   "x": 708.5,
+   "y": 466
+  },
+  {
+   "t": 11.471,
+   "type": "type",
+   "name": "name",
+   "box": {
+    "x": 313,
+    "y": 446,
+    "w": 791,
+    "h": 40
+   },
+   "chars": "Acme Electronics Q4"
+  },
+  {
+   "t": 12.872,
+   "type": "typed",
+   "name": "name"
+  },
+  {
+   "t": 12.887,
+   "type": "move",
+   "name": "supplier",
+   "box": {
+    "x": 313,
+    "y": 530,
+    "w": 791,
+    "h": 40
+   },
+   "from": {
+    "x": 708.5,
+    "y": 466
+   },
+   "ms": 650
+  },
+  {
+   "t": 13.568,
+   "type": "click",
+   "name": "supplier",
+   "box": {
+    "x": 313,
+    "y": 530,
+    "w": 791,
+    "h": 40
+   },
+   "x": 708.5,
+   "y": 550
+  },
+  {
+   "t": 14.007,
+   "type": "move",
+   "name": "supplier-name",
+   "box": {
+    "x": 313,
+    "y": 586,
+    "w": 791,
+    "h": 36
+   },
+   "from": {
+    "x": 708.5,
+    "y": 550
+   },
+   "ms": 650
+  },
+  {
+   "t": 14.802,
+   "type": "click",
+   "name": "supplier-name",
+   "box": {
+    "x": 313,
+    "y": 586,
+    "w": 791,
+    "h": 36
+   },
+   "x": 708.5,
+   "y": 604
+  },
+  {
+   "t": 15.177,
+   "type": "type",
+   "name": "supplier-name",
+   "box": {
+    "x": 313,
+    "y": 586,
+    "w": 791,
+    "h": 36
+   },
+   "chars": "Acme Distribution"
+  },
+  {
+   "t": 16.428,
+   "type": "typed",
+   "name": "supplier-name"
+  },
+  {
+   "t": 16.459,
+   "type": "move",
+   "name": "file",
+   "box": {
+    "x": 613,
+    "y": 868,
+    "w": 191,
+    "h": 20
+   },
+   "from": {
+    "x": 708.5,
+    "y": 604
+   },
+   "ms": 650
+  },
+  {
+   "t": 17.259,
+   "type": "click",
+   "name": "file",
+   "box": {
+    "x": 613,
+    "y": 868,
+    "w": 191,
+    "h": 20
+   },
+   "x": 708.5,
+   "y": 878
+  },
+  {
+   "t": 25.103,
+   "type": "mark",
+   "name": "preview"
+  },
+  {
+   "t": 26.023,
+   "type": "mark",
+   "name": "to-preview"
+  },
+  {
+   "t": 26.744,
+   "type": "spot",
+   "name": "stats",
+   "box": {
+    "x": 313,
+    "y": 559,
+    "w": 791,
+    "h": 56
+   }
+  },
+  {
+   "t": 26.749,
+   "type": "spot",
+   "name": "preview",
+   "box": {
+    "x": 314,
+    "y": 659,
+    "w": 789,
+    "h": 111
+   }
+  },
+  {
+   "t": 29.276,
+   "type": "move",
+   "name": "continue",
+   "box": {
+    "x": 313,
+    "y": 791,
+    "w": 791,
+    "h": 44
+   },
+   "from": {
+    "x": 700,
+    "y": 600
+   },
+   "ms": 650
+  },
+  {
+   "t": 30.181,
+   "type": "click",
+   "name": "continue",
+   "box": {
+    "x": 313,
+    "y": 791,
+    "w": 791,
+    "h": 44
+   },
+   "x": 708.5,
+   "y": 813
+  },
+  {
+   "t": 41.595,
+   "type": "mark",
+   "name": "opened"
+  },
+  {
+   "t": 44.606,
+   "type": "mark",
+   "name": "project"
+  },
+  {
+   "t": 47.912,
+   "type": "end"
+  }
+ ]
+}

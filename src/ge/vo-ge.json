@@ -1,0 +1,18 @@
+{
+  "voice": "cedar",
+  "instructions": "You are a world-class commercial voice-over artist recording a premium tech launch ad, in the style of Apple and Stripe product films. Confident, warm and energetic, with crisp consonants and a clear, modern American delivery. Short, punchy phrases with natural micro-pauses between them. Never rushed, never sing-song, never salesy.",
+  "cues": [
+    { "id": "ge-hook", "text": "Want to dominate your niche?", "instructions": "Open with a bold, intriguing question. Lift on 'dominate'." },
+    { "id": "ge-traffic", "text": "Capture massive new traffic?", "instructions": "A second, bigger question. Energy rising into a drop." },
+    { "id": "ge-meet", "text": "Meet the Growth Engine.", "instructions": "The reveal: proud, confident, landing firmly on 'Growth Engine'." },
+    { "id": "ge-tag", "text": "The AI that turns every search into revenue.", "instructions": "Clear and assured, slight emphasis on 'every search' and 'revenue'." },
+    { "id": "ge-research", "text": "It researches your market, and finds the categories you can own.", "instructions": "Smart and brisk, like a strategist." },
+    { "id": "ge-extract", "text": "Extracts every term your buyers type, and classifies each one by intent.", "instructions": "Brisk, precise and confident. Keep the pace up." },
+    { "id": "ge-match", "text": "Matches the right products to every search,", "instructions": "Flowing, continuing into the next line." },
+    { "id": "ge-build", "text": "and builds a page for each one. Live on your store.", "instructions": "Brisk and satisfied. Keep the pace up, confident finish on 'Live on your store'." },
+    { "id": "ge-content", "text": "SEO titles, FAQs, internal links and articles. Written for you.", "instructions": "A brisk, rhythmic list at a quick pace, then a warm 'Written for you'." },
+    { "id": "ge-rank", "text": "Rank number one on S-E-O. A-E-O. And G-E-O.", "instructions": "Triumphant and punchy. Spell each acronym clearly and quickly, with a short beat between them." },
+    { "id": "ge-money", "text": "Massive new traffic. More revenue. Forecast before you publish.", "instructions": "Building excitement, talking about money with confidence. Keep the pace up." },
+    { "id": "ge-end", "text": "Growth Engine, by Autommerce. Every search. You're number one.", "instructions": "Proud sign-off, slow down slightly on 'You're number one'." }
+  ]
+}

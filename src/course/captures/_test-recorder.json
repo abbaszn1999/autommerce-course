@@ -1,0 +1,91 @@
+{
+ "stage": "_test-recorder",
+ "video": "captures/course/_test-recorder/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 5.76,
+ "frames": 34,
+ "events": [
+  {
+   "t": 0.002,
+   "type": "start"
+  },
+  {
+   "t": 0.834,
+   "type": "move",
+   "name": "email",
+   "box": {
+    "x": 601,
+    "y": 498,
+    "w": 398,
+    "h": 40
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   }
+  },
+  {
+   "t": 1.258,
+   "type": "click",
+   "name": "email",
+   "box": {
+    "x": 601,
+    "y": 498,
+    "w": 398,
+    "h": 40
+   },
+   "x": 800,
+   "y": 518
+  },
+  {
+   "t": 1.66,
+   "type": "type",
+   "name": "email",
+   "box": {
+    "x": 601,
+    "y": 498,
+    "w": 398,
+    "h": 40
+   },
+   "chars": "demo@acme-electronics.com"
+  },
+  {
+   "t": 3.814,
+   "type": "typed",
+   "name": "email"
+  },
+  {
+   "t": 3.815,
+   "type": "spot",
+   "name": "forgot",
+   "box": {
+    "x": 905,
+    "y": 554,
+    "w": 94,
+    "h": 16
+   }
+  },
+  {
+   "t": 3.873,
+   "type": "move",
+   "name": "forgot",
+   "box": {
+    "x": 905,
+    "y": 554,
+    "w": 94,
+    "h": 16
+   },
+   "from": {
+    "x": 800,
+    "y": 518
+   }
+  },
+  {
+   "t": 5.76,
+   "type": "end"
+  }
+ ]
+}

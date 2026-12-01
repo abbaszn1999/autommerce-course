@@ -1,0 +1,99 @@
+{
+  "stage": "kb-billing",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "subscription-plans",
+      "file": "captures/kb-billing/01-subscription-plans.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/waha-lifestyle/subscription",
+      "boxes": {
+        "toggle": {
+          "x": 865,
+          "y": 387,
+          "w": 40,
+          "h": 20
+        },
+        "growth": {
+          "x": 449,
+          "y": 433,
+          "w": 83,
+          "h": 21
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "subscription-yearly",
+      "file": "captures/kb-billing/02-subscription-yearly.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/waha-lifestyle/subscription",
+      "boxes": {
+        "toggle": {
+          "x": 865,
+          "y": 387,
+          "w": 40,
+          "h": 20
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "extra-credits",
+      "file": "captures/kb-billing/03-extra-credits.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/waha-lifestyle/subscription",
+      "boxes": {
+        "panel": {
+          "x": 372,
+          "y": 563,
+          "w": 179,
+          "h": 23
+        },
+        "buy": {
+          "x": 829,
+          "y": 706,
+          "w": 640,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "usage-top",
+      "file": "captures/kb-billing/04-usage-top.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/usage",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "usage-log",
+      "file": "captures/kb-billing/05-usage-log.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/usage",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "wallet",
+      "file": "captures/kb-billing/06-wallet.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/wallet",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "wallet-add-funds",
+      "file": "captures/kb-billing/07-wallet-add-funds.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/wallet",
+      "boxes": {
+        "dialog": {
+          "x": 580,
+          "y": 230,
+          "w": 440,
+          "h": 441
+        }
+      },
+      "note": ""
+    }
+  ]
+}

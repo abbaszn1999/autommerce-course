@@ -1,0 +1,114 @@
+{
+  "stage": "g4b-links",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "links-image-tiles",
+      "file": "captures/g4b-links/01-links-image-tiles.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/customize",
+      "boxes": {
+        "widget": {
+          "x": 637,
+          "y": -303,
+          "w": 902,
+          "h": 979
+        },
+        "heading": {
+          "x": 668,
+          "y": 460,
+          "w": 840,
+          "h": 27
+        },
+        "template": {
+          "x": 273,
+          "y": 251,
+          "w": 306,
+          "h": 76
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "links-pills",
+      "file": "captures/g4b-links/02-links-pills.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/customize",
+      "boxes": {
+        "widget": {
+          "x": 637,
+          "y": -303,
+          "w": 902,
+          "h": 862
+        },
+        "heading": {
+          "x": 668,
+          "y": 460,
+          "w": 840,
+          "h": 27
+        },
+        "template": {
+          "x": 273,
+          "y": 61,
+          "w": 306,
+          "h": 76
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "links-circles",
+      "file": "captures/g4b-links/03-links-circles.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/customize",
+      "boxes": {
+        "widget": {
+          "x": 637,
+          "y": -303,
+          "w": 902,
+          "h": 929
+        },
+        "heading": {
+          "x": 668,
+          "y": 460,
+          "w": 840,
+          "h": 27
+        },
+        "template": {
+          "x": 273,
+          "y": 296,
+          "w": 306,
+          "h": 58
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "links-editorial",
+      "file": "captures/g4b-links/04-links-editorial.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/customize",
+      "boxes": {
+        "widget": {
+          "x": 637,
+          "y": -303,
+          "w": 902,
+          "h": 975
+        },
+        "heading": {
+          "x": 668,
+          "y": 460,
+          "w": 840,
+          "h": 27
+        },
+        "template": {
+          "x": 273,
+          "y": 466,
+          "w": 306,
+          "h": 76
+        }
+      },
+      "note": ""
+    }
+  ]
+}

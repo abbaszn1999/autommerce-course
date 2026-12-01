@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "sony-xm5",
+    "main": "https://i.ebayimg.com/images/g/JTEAAOSw~fFmkaqL/s-l1600.webp",
+    "gallery": [
+      "https://dmau.imgix.net/media/catalog/product/7/_/7_wh-1000xm5_b_button-large.jpg",
+      "https://content.abt.com/image.php/215b9458376b031b5d43275d86814351?canvas=&height=750&image=%2Fmedia%2Fimages%2Fproducts%2FBDP_Images%2FSony-Black-WH-1000XM5-Noise-Canceling-Headphones-WH1000XM5B-Side-View.jpg&width=750",
+      "https://content.abt.com/image.php/a3e663e663752c14b184419024f65617?canvas=&ck=2&height=600&image=%2Fimages%2Fproducts%2FBDP_Images%2FSony-Black-WH-1000XM5-Noise-Canceling-Headphones-WH1000XM5B-Front-View.jpg&width=650"
+    ]
+  },
+  {
+    "slug": "airpods-pro",
+    "main": "https://mojocameras.com/cdn/shop/files/1694690800_1787391_1_1920x.jpg?v=1721758742",
+    "gallery": [
+      "https://ecommerce.datablitz.com.ph/cdn/shop/files/as-images.apple_705c970b-3519-46e2-8e76-954d1b9ae1ff.jpg?v=1721270681&width=2000",
+      "https://ecommerce.datablitz.com.ph/cdn/shop/files/gjk.jpg?v=1721270681&width=2000",
+      "https://ecommerce.datablitz.com.ph/cdn/shop/files/zdfngsfgn.jpg?v=1721270681&width=2000"
+    ]
+  },
+  {
+    "slug": "galaxy-watch",
+    "main": "https://i5.walmartimages.com/seo/Samsung-Galaxy-Watch6-Classic-Smart-Watch-47mm-Large-Bluetooth-Black_53925617-c97c-4eae-add0-ccfb0a92322b.c532ff3d7b8c11e422151daa903fb108.jpeg?odnBg=FFFFFF&odnHeight=900&odnWidth=900",
+    "gallery": [
+      "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6546/6546701cv13d.jpg",
+      "https://media.binglee.com.au/cdn-cgi/image/fit%3Dscale-down%2Cf%3Dauto%2Cw%3D1079/e/1/f/5/e1f5593c5ea467c6de9beffc7c684bed513db51c_Samsung_SM_R960NZKAXSA_Smart_Watch_Hero_5.jpg"
+    ]
+  },
+  {
+    "slug": "canon-r50",
+    "main": "https://ssephotovideo.com/cdn/shop/files/937842.jpg?v=1780490014&width=1445",
+    "gallery": [
+      "https://i1.adis.ws/i/canon/5811C030_EOS-R50_08?aspect=1%3A1&bg=rgb%28245%2C246%2C246%29&fmt=webp&qlt=80&sm=aspect&w=940",
+      "https://www.canon.com.au/-/media/images/canon/products/mirrorless-cameras/eos-r50/carousel-3-eosr50-1400x960px.jpg"
+    ]
+  },
+  {
+    "slug": "anker-737",
+    "main": "https://m.media-amazon.com/images/I/61EUVVvuk1L._AC_SL1500_.jpg",
+    "gallery": [
+      "https://cdn.shopify.com/s/files/1/0493/9834/9974/products/A1289011-Anker_737_Power_Bank_PowerCore_24K_1.png?v=1775967275&width=1600"
+    ]
+  },
+  {
+    "slug": "mx-master",
+    "main": "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/61283e78-0104-4812-8749-782ed42b272f/main-6e27d2b2-d6a1-4c4f-8328-d9c4041ac87d.webp",
+    "gallery": [
+      "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/61283e78-0104-4812-8749-782ed42b272f/gallery/b75ca2d6-20ca-446c-9894-2a569bdc5d91.jpg",
+      "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/61283e78-0104-4812-8749-782ed42b272f/gallery/8cd8edd7-0fac-470a-9247-254951617a9a.jpg",
+      "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/61283e78-0104-4812-8749-782ed42b272f/gallery/c81f8c06-f17c-41e7-990c-4014d2358956.jpg",
+      "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/61283e78-0104-4812-8749-782ed42b272f/gallery/cfa80304-9f13-416d-942f-2fe7895751dd.jpg"
+    ]
+  },
+  {
+    "slug": "dualsense",
+    "main": "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/11ea5885-7cb4-41be-9112-7261e2cef06e/main-4cd29b3d-8712-4d8b-a393-44bacddd1613.webp",
+    "gallery": [
+      "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/11ea5885-7cb4-41be-9112-7261e2cef06e/gallery/eb922092-6b19-4081-be04-2b6524ca42af.jpg",
+      "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/11ea5885-7cb4-41be-9112-7261e2cef06e/gallery/f1b3b6d2-63ee-4376-a1cb-1e06dcf296d4.jpg",
+      "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/11ea5885-7cb4-41be-9112-7261e2cef06e/gallery/b8614d46-624e-4d23-b912-f227f051fc9c.jpg",
+      "164c4c00-74b5-46fb-ae98-4265d6d40120/gallery/dfbbecb0-caef-489b-9d78-c58f4ad121b8/rows/11ea5885-7cb4-41be-9112-7261e2cef06e/gallery/40ad4ab4-7c6c-4ee3-8d9a-28ddbf92a423.jpg"
+    ]
+  }
+]

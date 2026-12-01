@@ -1,0 +1,11 @@
+[
+  {"out": "bill-plans", "src": "kb-billing/01-subscription-plans.png", "crop": [270, 372, 1300, 528], "marks": [{"box": "toggle", "n": 1}]},
+  {"out": "bill-yearly", "src": "kb-billing/02-subscription-yearly.png", "crop": [270, 372, 1300, 528], "marks": [{"box": "toggle", "n": 1}, {"box": [305, 512, 185, 62], "n": 2}]},
+  {"out": "bill-extra", "src": "kb-billing/03-extra-credits.png", "crop": [280, 520, 1260, 330], "marks": [{"box": [828, 585, 378, 30], "n": 1}, {"box": [1350, 630, 126, 56], "n": 2}, {"box": "buy", "n": 3}]},
+  {"out": "bill-usage", "src": "kb-billing/04-usage-top.png", "marks": [{"box": [293, 287, 815, 228], "n": 1}, {"box": [1125, 287, 398, 228], "n": 2}, {"box": [293, 634, 1230, 206], "n": 3}]},
+  {"out": "bill-usage-log", "src": "kb-billing/05-usage-log.png", "marks": [{"box": [765, 403, 252, 32], "n": 1}, {"box": [1026, 403, 84, 32], "n": 2}, {"box": [1370, 403, 138, 32], "n": 3}]},
+  {"out": "bill-wallet", "src": "kb-billing/06-wallet.png", "marks": [{"box": [1370, 197, 92, 36], "n": 1}, {"box": [358, 286, 353, 250], "n": 2}, {"box": [1105, 286, 354, 250], "n": 3}, {"box": [381, 684, 204, 30], "n": 4}]},
+  {"out": "bill-addfunds", "src": "kb-billing/07-wallet-add-funds.png", "crop": [560, 212, 480, 478]},
+  {"out": "bill-seeds", "src": "g1-discover/10-seeds-sample.png", "crop": [728, 58, 800, 834], "width": 1400, "marks": [{"box": "totals", "n": 1}]},
+  {"out": "bill-proposal", "src": "g2-build/09-proposal.png", "crop": [416, 8, 770, 884], "width": 1400, "marks": [{"box": [442, 331, 716, 78], "n": 1}]}
+]

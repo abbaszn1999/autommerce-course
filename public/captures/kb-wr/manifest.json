@@ -1,0 +1,24 @@
+{
+  "stage": "kb-wr",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "landing",
+      "file": "captures/kb-wr/01-landing.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/website-restructure",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "built",
+      "file": "captures/kb-wr/02-built.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/website-restructure",
+      "boxes": {},
+      "note": ""
+    }
+  ]
+}

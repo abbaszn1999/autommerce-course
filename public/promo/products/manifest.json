@@ -1,0 +1,184 @@
+[
+  {
+    "slug": "sony-xm5",
+    "i": 0,
+    "kind": "scraped-main",
+    "file": "promo/products/sony-xm5-0.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "sony-xm5",
+    "i": 1,
+    "kind": "scraped",
+    "file": "promo/products/sony-xm5-1.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "sony-xm5",
+    "i": 2,
+    "kind": "scraped",
+    "file": "promo/products/sony-xm5-2.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "sony-xm5",
+    "i": 3,
+    "kind": "scraped",
+    "file": "promo/products/sony-xm5-3.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "airpods-pro",
+    "i": 0,
+    "kind": "scraped-main",
+    "file": "promo/products/airpods-pro-0.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "airpods-pro",
+    "i": 1,
+    "kind": "scraped",
+    "file": "promo/products/airpods-pro-1.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "airpods-pro",
+    "i": 2,
+    "kind": "scraped",
+    "file": "promo/products/airpods-pro-2.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "airpods-pro",
+    "i": 3,
+    "kind": "scraped",
+    "file": "promo/products/airpods-pro-3.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "galaxy-watch",
+    "i": 0,
+    "kind": "scraped-main",
+    "file": "promo/products/galaxy-watch-0.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "galaxy-watch",
+    "i": 1,
+    "kind": "scraped",
+    "file": "promo/products/galaxy-watch-1.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "galaxy-watch",
+    "i": 2,
+    "kind": "scraped",
+    "file": "promo/products/galaxy-watch-2.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "canon-r50",
+    "i": 0,
+    "kind": "scraped-main",
+    "file": "promo/products/canon-r50-0.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "canon-r50",
+    "i": 1,
+    "kind": "scraped",
+    "file": "promo/products/canon-r50-1.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "canon-r50",
+    "i": 2,
+    "kind": "scraped",
+    "file": "promo/products/canon-r50-2.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "anker-737",
+    "i": 0,
+    "kind": "scraped-main",
+    "file": "promo/products/anker-737-0.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "anker-737",
+    "i": 1,
+    "kind": "scraped",
+    "file": "promo/products/anker-737-1.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "mx-master",
+    "i": 0,
+    "kind": "generated-main",
+    "file": "promo/products/mx-master-0.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "mx-master",
+    "i": 1,
+    "kind": "generated",
+    "file": "promo/products/mx-master-1.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "mx-master",
+    "i": 2,
+    "kind": "generated",
+    "file": "promo/products/mx-master-2.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "mx-master",
+    "i": 3,
+    "kind": "generated",
+    "file": "promo/products/mx-master-3.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "mx-master",
+    "i": 4,
+    "kind": "generated",
+    "file": "promo/products/mx-master-4.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "dualsense",
+    "i": 0,
+    "kind": "generated-main",
+    "file": "promo/products/dualsense-0.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "dualsense",
+    "i": 1,
+    "kind": "generated",
+    "file": "promo/products/dualsense-1.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "dualsense",
+    "i": 2,
+    "kind": "generated",
+    "file": "promo/products/dualsense-2.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "dualsense",
+    "i": 3,
+    "kind": "generated",
+    "file": "promo/products/dualsense-3.jpg",
+    "status": "ok"
+  },
+  {
+    "slug": "dualsense",
+    "i": 4,
+    "kind": "generated",
+    "file": "promo/products/dualsense-4.jpg",
+    "status": "ok"
+  }
+]

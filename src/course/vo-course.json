@@ -1,0 +1,231 @@
+{
+ "source": "out/course/Autommerce OS Course - Narration Script v1.md",
+ "tempo": 1.06,
+ "instructions": "Voice: a warm, confident, premium product-demo narrator for a B2B SaaS training course. Pace: calm, clear and steady, slightly upbeat, with natural short pauses at commas and full stops. Tone: trustworthy, helpful and modern; never salesy, never exaggerated. Say the brand name Autommerce as 'AW-toh-murss'. Say 'Vera' as 'VEER-uh'. Say 'SKU' as 'S-K-U', 'URL' as 'U-R-L', 'FAQ' as 'F-A-Q'.",
+ "cues": [
+  {
+   "id": "l1-intro",
+   "text": "Welcome to Autommerce OS. This short course shows you the platform from the inside, in three lessons. First, getting started: your account, your workspace and the screens you'll use every day. Then Catalog Intelligence, where your product data gets done. And finally, the agents that work on your store and your ads."
+  },
+  {
+   "id": "l1-signin",
+   "text": "Autommerce OS lives at platform dot autommerce dot com. Sign in with Google, or with your email and password. Forgot your password? Reset it right here."
+  },
+  {
+   "id": "l1-workspace-what",
+   "text": "Everything in Autommerce happens inside a workspace. Think of it as one store: its catalog projects, its categories, its team and its agents, all in one place."
+  },
+  {
+   "id": "l1-workspace-create",
+   "text": "Your workspaces live here. Let's create a new one for our store. Give the workspace a name, choose your platform, Shopify or WooCommerce, and the web address fills in by itself. Add a short description if you like, then create the workspace."
+  },
+  {
+   "id": "l1-switch",
+   "text": "Running more than one store? Each one gets its own workspace. Click the name at the top to see your workspaces and switch, or open All workspaces to see them side by side, and pick one. The same list is in your user menu, under Switch Workspace."
+  },
+  {
+   "id": "l1-header",
+   "text": "The header stays with you on every page. The logo takes you home to the dashboard. Next to it, the workspace you're in. On the right, Messages, where a long run tells you when it has finished, paused or needs a look. Then light or dark mode, and your user menu, with your profile and Sign out."
+  },
+  {
+   "id": "l1-sidebar-1",
+   "text": "The sidebar is your map. At the top, Search: press Control K and jump anywhere. Then your Dashboard. Under Catalog: Catalog Intelligence, for supplier sheets, and Categories, your store's taxonomy."
+  },
+  {
+   "id": "l1-sidebar-2",
+   "text": "Under Agents: Vera, your store agent, plus the Google Ads and Meta Ads agents. And under Workspace: Team, Settings, Usage and Subscription. If your store's permissions don't cover a tool, it shows a lock; click it to see what's missing."
+  },
+  {
+   "id": "l1-dash-1",
+   "text": "The dashboard is your morning briefing. Needs your attention lists what is waiting for you: a store to connect, a run that failed, or credits running low, each with a button that takes you straight there."
+  },
+  {
+   "id": "l1-dash-2",
+   "text": "Below that, your numbers: credits available, credits used this week, catalogs started and categories. Then your agents and their status, your latest catalog runs, and a shortcut to the one category tree every agent shares. Two buttons at the top start the work: New import, and Ask Vera."
+  },
+  {
+   "id": "l1-settings-1",
+   "text": "Settings is where the workspace is set up. Under General, the name and the platform. Under Integrations, you connect your store."
+  },
+  {
+   "id": "l1-settings-2",
+   "text": "For Shopify, paste your store address and an Admin API access token. You create the token in your Shopify admin, with the permissions listed right here, and you can copy them all in one click."
+  },
+  {
+   "id": "l1-settings-3",
+   "text": "For WooCommerce, it's your site address, your WordPress username and an application password, never your normal login password. Test the connection, create the integration, and your store is connected."
+  },
+  {
+   "id": "l1-team",
+   "text": "Bring your team in. Type an email, pick a role and send the invite. There are four roles. The owner has full control, billing included. Admins run the workspace, except billing and roles. Editors run the tools and edit the catalog. Viewers open the pages and look, without changing anything. The table below spells out every action."
+  },
+  {
+   "id": "l1-usage",
+   "text": "Usage shows where your AI credits go: what uses credits, and a log of every transaction, so you always know which tool used what."
+  },
+  {
+   "id": "l1-subscription",
+   "text": "And Subscription is where the owner compares plans, switches between monthly and yearly billing, and manages billing."
+  },
+  {
+   "id": "l1-outro",
+   "text": "That's the platform around you. Next, the heart of it: Catalog Intelligence."
+  },
+  {
+   "id": "l2-intro",
+   "text": "Catalog Intelligence takes any supplier sheet and gives you back a store-ready catalog. It has five modes: Enrichment, Categorize, Source Finder, Image Finder and Lens Source Checker. Products Gallery and Products Visualizer work on the same sheet. Let's use every one of them, as you would."
+  },
+  {
+   "id": "l2-cat-1",
+   "text": "Start with your categories. This is your store's taxonomy, and every agent classifies against it, so it's worth setting up first. On Shopify, they're your collections, one flat list. On WooCommerce, they form a category tree."
+  },
+  {
+   "id": "l2-cat-2",
+   "text": "Add one by hand, with a name and an optional description. Or import them all from a sheet. Merge adds and updates, Replace All starts over. In a few seconds, they're all here."
+  },
+  {
+   "id": "l2-new-1",
+   "text": "Now open Catalog Intelligence and start a new project. First, what are you enriching? Parent products, where every row is its own product, or Variable products, where rows that share a parent key are variations of one product."
+  },
+  {
+   "id": "l2-new-2",
+   "text": "Name the project, pick the supplier, or add a new one, and drop in the supplier file. Excel or CSV, any columns. You get a preview of the rows and columns before anything runs. Then open the project."
+  },
+  {
+   "id": "l2-variants-1",
+   "text": "What's the difference? A parent product is the product itself. A variant is one version of it: a size, a colour. In a Variable sheet, rows with the same Handle or Parent SKU belong together."
+  },
+  {
+   "id": "l2-variants-2",
+   "text": "So you enrich the parent once, and expand it whenever you want to see its variations."
+  },
+  {
+   "id": "l2-tour",
+   "text": "This is where the work happens. Your sheet is on the right. The modes sit at the top. The settings for the open mode are on the left, and you can resize or hide them. Tick the rows you want to work on. The count up here tells you how many will run."
+  },
+  {
+   "id": "l2-enrich-1",
+   "text": "Enrichment writes any column you can imagine. Under AI Output Columns, switch on the ones you need: a title, a description, specifications, F-A-Qs. Drag to set the order."
+  },
+  {
+   "id": "l2-enrich-2",
+   "text": "Every column takes its own custom instruction: the angle, the structure, the tone, what to include and what to avoid. Here we ask for the specifications as an H-T-M-L table, ready for your store."
+  },
+  {
+   "id": "l2-enrich-3",
+   "text": "Need something that isn't there? Add a new column, name it, say Key selling points, and instruct it. That's the idea: add any column, instruct it, and it's done."
+  },
+  {
+   "id": "l2-enrich-4",
+   "text": "Source Columns are what the AI reads: the identifiers already in your sheet, like the product name, brand, model and S-K-U. Clear them with None, then tick exactly the ones you trust."
+  },
+  {
+   "id": "l2-enrich-5",
+   "text": "Under Settings, choose the output language and add one instruction for all columns, such as your brand voice. When the setup is right, save it as a setting, and pick it again for the next supplier sheet instead of starting over."
+  },
+  {
+   "id": "l2-enrich-6",
+   "text": "Select your rows, and Enrich."
+  },
+  {
+   "id": "l2-enrich-7",
+   "text": "Here's the result. Open the specifications and they're a clean table, ready to import. Open the F-A-Q, and every question has its answer."
+  },
+  {
+   "id": "l2-categorize-1",
+   "text": "Categorize files every product into a category. Switch on Use my store categories and it uses the collections you just imported, in your platform's format. Choose how many categories each product may get, and add an instruction if you need one."
+  },
+  {
+   "id": "l2-categorize-2",
+   "text": "Pick the source columns, select the rows, and Categorize. Each product lands on its path in your own taxonomy."
+  },
+  {
+   "id": "l2-sources-1",
+   "text": "Source Finder finds the pages that sell the exact product. Tell it how to search if you like, which code to trust first and which websites to prefer, and set the market you sell in."
+  },
+  {
+   "id": "l2-sources-2",
+   "text": "Run it, and every row gets the links to its real product pages."
+  },
+  {
+   "id": "l2-images",
+   "text": "Image Finder does the same for pictures. Give it an instruction, like white background, front view first, and choose which websites it may use, or never use. Then every row gets its real product images."
+  },
+  {
+   "id": "l2-lens",
+   "text": "Lens Source Checker searches by picture. Pick the image column, ask for exact matches, set the market, keep only product pages, and choose how many pages to keep. It finds the pages that show the very same item, and writes them into the Lens founds column."
+  },
+  {
+   "id": "l2-protip",
+   "text": "Here's the tip that makes the difference. Feed what you found back in. Add Source URLs, Lens founds and the images as source columns in Enrichment, and the AI writes from real evidence, the exact model and its real specifications, so your data is accurate."
+  },
+  {
+   "id": "l2-export",
+   "text": "When the sheet is ready, export it. Choose the rows, then the platform: as is, or a ready product file for Shopify, WooCommerce or Magento. Pick the format, Excel, C-S-V or J-S-O-N, and the columns, then import the file into your store."
+  },
+  {
+   "id": "l2-gallery-1",
+   "text": "Products Gallery builds the full set of images for each product, right on this sheet. It has two modes. Scraping finds the real gallery that already exists online. Pick the original image column, how many new images you want, and your instructions. Advanced settings control how deep it searches, which sources it prefers, and the minimum resolution."
+  },
+  {
+   "id": "l2-gallery-2",
+   "text": "Generate creates new shots from the product photo. Choose Standard for speed or Premium for studio quality, the number of images, the shape and the style, from clean studio to lifestyle. Upload a scene or a model, and your logo and brand guide, so every image fits your brand."
+  },
+  {
+   "id": "l2-gallery-3",
+   "text": "Run it on a few products, and here's the gallery."
+  },
+  {
+   "id": "l2-visualizer",
+   "text": "Products Visualizer turns a long description into visual storytelling: a laid-out description with lifestyle images. Pick the image column, the quality, your instructions and branding, and run it on a product."
+  },
+  {
+   "id": "l2-agent-1",
+   "text": "Finally, you don't have to click through all of this yourself. Inside every project, open Agent Mode. The chat opens on the left, your sheet stays on the right."
+  },
+  {
+   "id": "l2-agent-2",
+   "text": "Ask it for the work in plain words. Here we ask it to finish the last three products like the first five, with the cost first. It tells you what it will do and what it will cost, and waits for your go-ahead."
+  },
+  {
+   "id": "l2-agent-3",
+   "text": "Then it works on its own. You can watch its pointer pick the mode, set the columns and run them, just as you would. Take control at any time, and it stops. Leave the project, and it keeps working."
+  },
+  {
+   "id": "l2-outro",
+   "text": "That's Catalog Intelligence. Next, the agents that work across your store and your ads."
+  },
+  {
+   "id": "l3-intro",
+   "text": "Autommerce has agents for your store and your ads. They all work the same way: you talk on the left, and the work happens on the right, where you can check it before anything changes."
+  },
+  {
+   "id": "l3-vera-1",
+   "text": "Vera is your store agent. She lives under Agents in the sidebar and works on your connected store: products and their data, collections, S-E-O and content."
+  },
+  {
+   "id": "l3-vera-2",
+   "text": "Start from a suggestion, or just ask. An S-E-O audit. Products without images. Better descriptions. Organizing collections. Publishing drafts. Even a new header and menu for your website, or growth research that maps your catalog into the searches people make and takes you to new collections, step by step."
+  },
+  {
+   "id": "l3-vera-3",
+   "text": "Here we ask for an overview of the catalog. Vera reads the store and writes the answer into the work area on the right."
+  },
+  {
+   "id": "l3-vera-4",
+   "text": "When Vera changes something, you review it first, and you can undo it. Tell her once what she should always know about your store, like your brand voice and naming rules, and every chat starts from there."
+  },
+  {
+   "id": "l3-google",
+   "text": "The Google Ads agent sits right under Vera. It works on your campaigns and your Merchant Center product feed: plans, budgets, keyword research, ad copy, audits and performance reports. Same pattern, the chat on the left and the work on the right."
+  },
+  {
+   "id": "l3-meta",
+   "text": "And the Meta Ads agent does the same for Facebook and Instagram: campaigns, audiences, budgets and creative, planned and reviewed with you before anything goes live."
+  },
+  {
+   "id": "l3-recap",
+   "text": "That's Autommerce OS. Your workspace and settings, Catalog Intelligence for your product data, and agents for your store and your ads, all sharing one catalog and one category tree. Welcome aboard."
+  }
+ ]
+}

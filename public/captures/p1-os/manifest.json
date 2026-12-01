@@ -1,0 +1,87 @@
+{
+  "stage": "p1-os",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "home",
+      "file": "captures/p1-os/01-home.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "home-tools",
+      "file": "captures/p1-os/02-home-tools.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "home-tools-2",
+      "file": "captures/p1-os/03-home-tools-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "assistant",
+      "file": "captures/p1-os/04-assistant.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/store-assistant",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "restructure",
+      "file": "captures/p1-os/05-restructure.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/website-restructure",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "analytics",
+      "file": "captures/p1-os/06-analytics.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "analytics-fruits",
+      "file": "captures/p1-os/07-analytics-fruits.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "products",
+      "file": "captures/p1-os/08-products.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "categories",
+      "file": "captures/p1-os/09-categories.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/categories",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "catalog-intelligence",
+      "file": "captures/p1-os/10-catalog-intelligence.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "market-research",
+      "file": "captures/p1-os/11-market-research.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/market-research",
+      "boxes": {},
+      "note": ""
+    }
+  ]
+}

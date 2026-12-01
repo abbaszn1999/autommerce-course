@@ -1,0 +1,134 @@
+{
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "slug": "abc",
+  "screens": [
+    {
+      "id": "dashboard",
+      "file": "captures/ci-intro/dashboard.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc",
+      "nav": {
+        "dashboard": {
+          "x": 8,
+          "y": 91,
+          "width": 199,
+          "height": 32
+        },
+        "products": {
+          "x": 8,
+          "y": 125,
+          "width": 199,
+          "height": 32
+        },
+        "categories": {
+          "x": 8,
+          "y": 159,
+          "width": 199,
+          "height": 32
+        },
+        "catalog": {
+          "x": 8,
+          "y": 193,
+          "width": 199,
+          "height": 32
+        }
+      }
+    },
+    {
+      "id": "products",
+      "file": "captures/ci-intro/products.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products",
+      "nav": {
+        "dashboard": {
+          "x": 8,
+          "y": 91,
+          "width": 199,
+          "height": 32
+        },
+        "products": {
+          "x": 8,
+          "y": 125,
+          "width": 199,
+          "height": 32
+        },
+        "categories": {
+          "x": 8,
+          "y": 159,
+          "width": 199,
+          "height": 32
+        },
+        "catalog": {
+          "x": 8,
+          "y": 193,
+          "width": 199,
+          "height": 32
+        }
+      }
+    },
+    {
+      "id": "categories",
+      "file": "captures/ci-intro/categories.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/categories",
+      "nav": {
+        "dashboard": {
+          "x": 8,
+          "y": 91,
+          "width": 199,
+          "height": 32
+        },
+        "products": {
+          "x": 8,
+          "y": 125,
+          "width": 199,
+          "height": 32
+        },
+        "categories": {
+          "x": 8,
+          "y": 159,
+          "width": 199,
+          "height": 32
+        },
+        "catalog": {
+          "x": 8,
+          "y": 193,
+          "width": 199,
+          "height": 32
+        }
+      }
+    },
+    {
+      "id": "catalog",
+      "file": "captures/ci-intro/catalog.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence",
+      "nav": {
+        "dashboard": {
+          "x": 8,
+          "y": 91,
+          "width": 199,
+          "height": 32
+        },
+        "products": {
+          "x": 8,
+          "y": 125,
+          "width": 199,
+          "height": 32
+        },
+        "categories": {
+          "x": 8,
+          "y": 159,
+          "width": 199,
+          "height": 32
+        },
+        "catalog": {
+          "x": 8,
+          "y": 193,
+          "width": 199,
+          "height": 32
+        }
+      }
+    }
+  ]
+}

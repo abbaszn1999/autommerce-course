@@ -1,0 +1,57 @@
+[
+  {
+    "id": "os-hook",
+    "instructions": "Bold, punchy Apple-keynote commercial opening. Crisp pause after 'online store', then land 'six different teams' with sharp conviction.",
+    "text": "Running an online store shouldn't take six different teams."
+  },
+  {
+    "id": "os-burn",
+    "instructions": "High-voltage commercial pacing. Hit each role cleanly on a beat, emphasize 'twenty-five thousand dollars a month, gone', then deliver 'Say goodbye to all of them' with decisive power.",
+    "text": "Data entry. SEO agencies. Content writers. Photo studios. Scrapers and PIM tools. Over twenty-five thousand dollars a month, gone. Say goodbye to all of them."
+  },
+  {
+    "id": "os-reveal",
+    "instructions": "Triumphant flagship product reveal. Let 'Welcome to Autommerce OS' ring out with authority and excitement.",
+    "text": "Welcome to Autommerce OS. The all-in-one AI e-commerce operating system. Five specialized intelligence engines sharing one catalog, one store, and one memory."
+  },
+  {
+    "id": "os-ci-intro",
+    "instructions": "Energetic, fast-moving product showcase.",
+    "text": "First: Catalog Intelligence. Drop in any messy supplier spreadsheet, and auto-match every product in seconds."
+  },
+  {
+    "id": "os-ci-magic",
+    "instructions": "Confident, rhythmic delivery. Punch 'Ask for any column. Instruct any column', then build momentum through the capabilities and land 'one hundred percent data accuracy' with weight.",
+    "text": "Ask for any column. Instruct any column in plain English. It finds official sources, pulls product images, runs Google Lens, categorizes your taxonomy, and writes specs and FAQs with one hundred percent data accuracy."
+  },
+  {
+    "id": "os-vi-studio",
+    "instructions": "Crisp, sleek creative-studio energy.",
+    "text": "Second: Visual Intelligence. Drop raw supplier photos to match every SKU, then scrape or generate full studio and lifestyle galleries automatically."
+  },
+  {
+    "id": "os-vi-story",
+    "instructions": "Polished, showcase tone.",
+    "text": "And with Products Visualizer, turn any row into rich A-plus visual storytelling sections, ready to embed on your storefront."
+  },
+  {
+    "id": "os-ge-discover",
+    "instructions": "Driving, momentum-filled SaaS promo voice.",
+    "text": "Third: the Growth Engine. It reads your niches and catalog, extracts tens of thousands of real buyer searches, and builds vector-matched collections with an instant revenue forecast."
+  },
+  {
+    "id": "os-ge-rank",
+    "instructions": "High-impact crescendo. Emphasize 'number one for every long-tail query' and hit 'Google SEO, AEO, and GEO' distinctly.",
+    "text": "Every page gets SEO copy, FAQs, internal links, and authority articles—ranking you number one for every long-tail query on Google SEO, AEO, and GEO."
+  },
+  {
+    "id": "os-agents",
+    "instructions": "Fast, articulate, commanding.",
+    "text": "Plus Store Assistant to audit, transform, and sync your catalog by chat, Website Restructure to rebuild your header and mega-menu live, and Growth Sync running every twenty-four hours."
+  },
+  {
+    "id": "os-outro",
+    "instructions": "Grand finale commercial close. Confident, memorable, leaving a brief pause before 'Welcome to Autommerce OS'.",
+    "text": "One operating system. Twenty-five thousand dollars saved every month. Say goodbye to busywork. Welcome to Autommerce OS."
+  }
+]

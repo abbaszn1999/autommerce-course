@@ -1,0 +1,455 @@
+{
+ "stage": "l2-images",
+ "video": "captures/course/l2-images/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 162.253,
+ "frames": 9349,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 0.951,
+   "type": "move",
+   "name": "mode-images",
+   "box": {
+    "x": 654,
+    "y": 61,
+    "w": 76,
+    "h": 29
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 1.738,
+   "type": "click",
+   "name": "mode-images",
+   "box": {
+    "x": 654,
+    "y": 61,
+    "w": 76,
+    "h": 29
+   },
+   "x": 692,
+   "y": 75.5
+  },
+  {
+   "t": 3.928,
+   "type": "move",
+   "name": "img-instruction-open",
+   "box": {
+    "x": 77,
+    "y": 443,
+    "w": 269,
+    "h": 54
+   },
+   "from": {
+    "x": 692,
+    "y": 75.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 4.71,
+   "type": "click",
+   "name": "img-instruction-open",
+   "box": {
+    "x": 77,
+    "y": 443,
+    "w": 269,
+    "h": 54
+   },
+   "x": 211.5,
+   "y": 470
+  },
+  {
+   "t": 5.231,
+   "type": "spot",
+   "name": "img-instruction-dialog",
+   "box": {
+    "x": 544,
+    "y": 256,
+    "w": 512,
+    "h": 389
+   }
+  },
+  {
+   "t": 6.041,
+   "type": "type",
+   "name": "img-instruction",
+   "box": {
+    "x": 569,
+    "y": 383,
+    "w": 462,
+    "h": 158
+   },
+   "chars": "White background, front view first."
+  },
+  {
+   "t": 7.28,
+   "type": "typed",
+   "name": "img-instruction"
+  },
+  {
+   "t": 7.842,
+   "type": "move",
+   "name": "img-instruction-save",
+   "box": {
+    "x": 970,
+    "y": 584,
+    "w": 61,
+    "h": 36
+   },
+   "from": {
+    "x": 211.5,
+    "y": 470
+   },
+   "ms": 650
+  },
+  {
+   "t": 8.645,
+   "type": "click",
+   "name": "img-instruction-save",
+   "box": {
+    "x": 970,
+    "y": 584,
+    "w": 61,
+    "h": 36
+   },
+   "x": 1000.5,
+   "y": 602
+  },
+  {
+   "t": 9.654,
+   "type": "move",
+   "name": "rules",
+   "box": {
+    "x": 77,
+    "y": 531,
+    "w": 269,
+    "h": 35
+   },
+   "from": {
+    "x": 1000.5,
+    "y": 602
+   },
+   "ms": 650
+  },
+  {
+   "t": 10.472,
+   "type": "click",
+   "name": "rules",
+   "box": {
+    "x": 77,
+    "y": 531,
+    "w": 269,
+    "h": 35
+   },
+   "x": 211.5,
+   "y": 548.5
+  },
+  {
+   "t": 10.93,
+   "type": "spot",
+   "name": "rules-dialog",
+   "box": {
+    "x": 544,
+    "y": 202,
+    "w": 512,
+    "h": 497
+   }
+  },
+  {
+   "t": 11.042,
+   "type": "move",
+   "name": "never",
+   "box": {
+    "x": 569,
+    "y": 518,
+    "w": 462,
+    "h": 98
+   },
+   "from": {
+    "x": 211.5,
+    "y": 548.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 11.834,
+   "type": "click",
+   "name": "never",
+   "box": {
+    "x": 569,
+    "y": 518,
+    "w": 462,
+    "h": 98
+   },
+   "x": 800,
+   "y": 567
+  },
+  {
+   "t": 12.224,
+   "type": "type",
+   "name": "never",
+   "box": {
+    "x": 569,
+    "y": 518,
+    "w": 462,
+    "h": 98
+   },
+   "chars": "pinterest.com\naliexpress.com"
+  },
+  {
+   "t": 14.072,
+   "type": "typed",
+   "name": "never"
+  },
+  {
+   "t": 14.185,
+   "type": "move",
+   "name": "rules-save",
+   "box": {
+    "x": 970,
+    "y": 638,
+    "w": 61,
+    "h": 36
+   },
+   "from": {
+    "x": 800,
+    "y": 567
+   },
+   "ms": 650
+  },
+  {
+   "t": 14.993,
+   "type": "click",
+   "name": "rules-save",
+   "box": {
+    "x": 970,
+    "y": 638,
+    "w": 61,
+    "h": 36
+   },
+   "x": 1000.5,
+   "y": 656
+  },
+  {
+   "t": 16.391,
+   "type": "move",
+   "name": "row-1",
+   "box": {
+    "x": 386,
+    "y": 186,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 1000.5,
+    "y": 656
+   },
+   "ms": 650
+  },
+  {
+   "t": 17.2,
+   "type": "click",
+   "name": "row-1",
+   "box": {
+    "x": 386,
+    "y": 186,
+    "w": 14,
+    "h": 14
+   },
+   "x": 393,
+   "y": 193
+  },
+  {
+   "t": 17.661,
+   "type": "move",
+   "name": "row-2",
+   "box": {
+    "x": 386,
+    "y": 250,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 393,
+    "y": 193
+   },
+   "ms": 650
+  },
+  {
+   "t": 18.461,
+   "type": "click",
+   "name": "row-2",
+   "box": {
+    "x": 386,
+    "y": 250,
+    "w": 14,
+    "h": 14
+   },
+   "x": 393,
+   "y": 257
+  },
+  {
+   "t": 18.872,
+   "type": "move",
+   "name": "row-3",
+   "box": {
+    "x": 386,
+    "y": 314,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 393,
+    "y": 257
+   },
+   "ms": 650
+  },
+  {
+   "t": 19.67,
+   "type": "click",
+   "name": "row-3",
+   "box": {
+    "x": 386,
+    "y": 314,
+    "w": 14,
+    "h": 14
+   },
+   "x": 393,
+   "y": 321
+  },
+  {
+   "t": 20.246,
+   "type": "move",
+   "name": "row-4",
+   "box": {
+    "x": 386,
+    "y": 378,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 393,
+    "y": 321
+   },
+   "ms": 650
+  },
+  {
+   "t": 21.058,
+   "type": "click",
+   "name": "row-4",
+   "box": {
+    "x": 386,
+    "y": 378,
+    "w": 14,
+    "h": 14
+   },
+   "x": 393,
+   "y": 385
+  },
+  {
+   "t": 21.434,
+   "type": "move",
+   "name": "row-5",
+   "box": {
+    "x": 386,
+    "y": 442,
+    "w": 14,
+    "h": 14
+   },
+   "from": {
+    "x": 393,
+    "y": 385
+   },
+   "ms": 650
+  },
+  {
+   "t": 22.228,
+   "type": "click",
+   "name": "row-5",
+   "box": {
+    "x": 386,
+    "y": 442,
+    "w": 14,
+    "h": 14
+   },
+   "x": 393,
+   "y": 449
+  },
+  {
+   "t": 23.039,
+   "type": "move",
+   "name": "images",
+   "box": {
+    "x": 68,
+    "y": 800,
+    "w": 287,
+    "h": 40
+   },
+   "from": {
+    "x": 393,
+    "y": 449
+   },
+   "ms": 650
+  },
+  {
+   "t": 23.838,
+   "type": "click",
+   "name": "images",
+   "box": {
+    "x": 68,
+    "y": 800,
+    "w": 287,
+    "h": 40
+   },
+   "x": 211.5,
+   "y": 820
+  },
+  {
+   "t": 25.103,
+   "type": "mark",
+   "name": "images-start"
+  },
+  {
+   "t": 149.588,
+   "type": "mark",
+   "name": "images-done"
+  },
+  {
+   "t": 153.717,
+   "type": "mark",
+   "name": "show:enrich:imageUrls"
+  },
+  {
+   "t": 157.921,
+   "type": "mark",
+   "name": "shown:enrich:imageUrls"
+  },
+  {
+   "t": 157.921,
+   "type": "spot",
+   "name": "col:enrich:imageUrls",
+   "box": {
+    "x": 1000,
+    "y": 141,
+    "w": 200,
+    "h": 36
+   }
+  },
+  {
+   "t": 162.253,
+   "type": "end"
+  }
+ ]
+}

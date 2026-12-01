@@ -1,0 +1,724 @@
+{
+ "l1-workspace-what": {
+  "hash": "4b4d39f798ec",
+  "take": "1dcf8e5b09d7",
+  "seconds": 10.837,
+  "heard": "Everything in Automerse happens inside a workspace. Think of it as one store. Its catalog projects, its categories, its team, and its agents, all in one place.",
+  "words": [
+   {
+    "w": "Everything",
+    "s": 0,
+    "e": 0.58
+   },
+   {
+    "w": "in",
+    "s": 0.58,
+    "e": 0.86
+   },
+   {
+    "w": "Automerse",
+    "s": 0.86,
+    "e": 1.28
+   },
+   {
+    "w": "happens",
+    "s": 1.28,
+    "e": 1.84
+   },
+   {
+    "w": "inside",
+    "s": 1.84,
+    "e": 2.26
+   },
+   {
+    "w": "a",
+    "s": 2.26,
+    "e": 2.52
+   },
+   {
+    "w": "workspace",
+    "s": 2.52,
+    "e": 2.94
+   },
+   {
+    "w": "Think",
+    "s": 3.78,
+    "e": 3.78
+   },
+   {
+    "w": "of",
+    "s": 3.78,
+    "e": 3.94
+   },
+   {
+    "w": "it",
+    "s": 3.94,
+    "e": 4.04
+   },
+   {
+    "w": "as",
+    "s": 4.04,
+    "e": 4.3
+   },
+   {
+    "w": "one",
+    "s": 4.3,
+    "e": 4.58
+   },
+   {
+    "w": "store",
+    "s": 4.58,
+    "e": 4.86
+   },
+   {
+    "w": "Its",
+    "s": 5.54,
+    "e": 5.68
+   },
+   {
+    "w": "catalog",
+    "s": 5.68,
+    "e": 6
+   },
+   {
+    "w": "projects",
+    "s": 6,
+    "e": 6.54
+   },
+   {
+    "w": "its",
+    "s": 6.88,
+    "e": 7.18
+   },
+   {
+    "w": "categories",
+    "s": 7.18,
+    "e": 7.5
+   },
+   {
+    "w": "its",
+    "s": 7.96,
+    "e": 8.12
+   },
+   {
+    "w": "team",
+    "s": 8.12,
+    "e": 8.44
+   },
+   {
+    "w": "and",
+    "s": 8.6,
+    "e": 8.78
+   },
+   {
+    "w": "its",
+    "s": 8.78,
+    "e": 9.08
+   },
+   {
+    "w": "agents",
+    "s": 9.08,
+    "e": 9.28
+   },
+   {
+    "w": "all",
+    "s": 9.82,
+    "e": 9.96
+   },
+   {
+    "w": "in",
+    "s": 9.96,
+    "e": 10.24
+   },
+   {
+    "w": "one",
+    "s": 10.24,
+    "e": 10.42
+   },
+   {
+    "w": "place",
+    "s": 10.42,
+    "e": 10.72
+   }
+  ]
+ },
+ "l1-signin": {
+  "hash": "e62cbe03db0d",
+  "take": "211ea801682f",
+  "seconds": 9.691,
+  "heard": "Automerse OS lives at platform.automerse.com. Sign in with Google or with your email and password. Forgot your password? Reset it right here.",
+  "words": [
+   {
+    "w": "Automerse",
+    "s": 0,
+    "e": 0.56
+   },
+   {
+    "w": "OS",
+    "s": 0.56,
+    "e": 1.02
+   },
+   {
+    "w": "lives",
+    "s": 1.02,
+    "e": 1.56
+   },
+   {
+    "w": "at",
+    "s": 1.56,
+    "e": 1.76
+   },
+   {
+    "w": "platform",
+    "s": 1.76,
+    "e": 2.24
+   },
+   {
+    "w": "automerse",
+    "s": 2.24,
+    "e": 3.28
+   },
+   {
+    "w": "com",
+    "s": 3.28,
+    "e": 3.98
+   },
+   {
+    "w": "Sign",
+    "s": 4.6,
+    "e": 4.6
+   },
+   {
+    "w": "in",
+    "s": 4.6,
+    "e": 4.74
+   },
+   {
+    "w": "with",
+    "s": 4.74,
+    "e": 4.96
+   },
+   {
+    "w": "Google",
+    "s": 4.96,
+    "e": 5.14
+   },
+   {
+    "w": "or",
+    "s": 5.14,
+    "e": 5.62
+   },
+   {
+    "w": "with",
+    "s": 5.62,
+    "e": 5.78
+   },
+   {
+    "w": "your",
+    "s": 5.78,
+    "e": 5.96
+   },
+   {
+    "w": "email",
+    "s": 5.96,
+    "e": 6.22
+   },
+   {
+    "w": "and",
+    "s": 6.22,
+    "e": 6.56
+   },
+   {
+    "w": "password",
+    "s": 6.56,
+    "e": 6.84
+   },
+   {
+    "w": "Forgot",
+    "s": 7.52,
+    "e": 7.64
+   },
+   {
+    "w": "your",
+    "s": 7.64,
+    "e": 7.96
+   },
+   {
+    "w": "password",
+    "s": 7.96,
+    "e": 8.14
+   },
+   {
+    "w": "Reset",
+    "s": 8.82,
+    "e": 8.9
+   },
+   {
+    "w": "it",
+    "s": 8.9,
+    "e": 9.1
+   },
+   {
+    "w": "right",
+    "s": 9.1,
+    "e": 9.46
+   },
+   {
+    "w": "here",
+    "s": 9.46,
+    "e": 9.66
+   }
+  ]
+ },
+ "l1-workspace-create": {
+  "hash": "f9157e5821b5",
+  "take": "00154c099cef",
+  "seconds": 12.236,
+  "heard": "A new account starts here. Give the workspace a name. Choose your platform, Shopify or WooCommerce, and the web address fills in by itself. Add a short description if you like. Then create the workspace.",
+  "words": [
+   {
+    "w": "A",
+    "s": 0,
+    "e": 0.18
+   },
+   {
+    "w": "new",
+    "s": 0.18,
+    "e": 0.4
+   },
+   {
+    "w": "account",
+    "s": 0.4,
+    "e": 0.68
+   },
+   {
+    "w": "starts",
+    "s": 0.68,
+    "e": 1
+   },
+   {
+    "w": "here",
+    "s": 1,
+    "e": 1.46
+   },
+   {
+    "w": "Give",
+    "s": 1.98,
+    "e": 2.02
+   },
+   {
+    "w": "the",
+    "s": 2.02,
+    "e": 2.26
+   },
+   {
+    "w": "workspace",
+    "s": 2.26,
+    "e": 2.5
+   },
+   {
+    "w": "a",
+    "s": 2.5,
+    "e": 2.8
+   },
+   {
+    "w": "name",
+    "s": 2.8,
+    "e": 2.94
+   },
+   {
+    "w": "Choose",
+    "s": 3.56,
+    "e": 3.56
+   },
+   {
+    "w": "your",
+    "s": 3.56,
+    "e": 3.74
+   },
+   {
+    "w": "platform",
+    "s": 3.74,
+    "e": 4.1
+   },
+   {
+    "w": "Shopify",
+    "s": 4.72,
+    "e": 4.9
+   },
+   {
+    "w": "or",
+    "s": 4.9,
+    "e": 5.32
+   },
+   {
+    "w": "WooCommerce",
+    "s": 5.32,
+    "e": 5.84
+   },
+   {
+    "w": "and",
+    "s": 6.2,
+    "e": 6.48
+   },
+   {
+    "w": "the",
+    "s": 6.48,
+    "e": 6.66
+   },
+   {
+    "w": "web",
+    "s": 6.66,
+    "e": 6.82
+   },
+   {
+    "w": "address",
+    "s": 6.82,
+    "e": 7.08
+   },
+   {
+    "w": "fills",
+    "s": 7.08,
+    "e": 7.4
+   },
+   {
+    "w": "in",
+    "s": 7.4,
+    "e": 7.62
+   },
+   {
+    "w": "by",
+    "s": 7.62,
+    "e": 7.86
+   },
+   {
+    "w": "itself",
+    "s": 7.86,
+    "e": 8.2
+   },
+   {
+    "w": "Add",
+    "s": 9.04,
+    "e": 9.08
+   },
+   {
+    "w": "a",
+    "s": 9.08,
+    "e": 9.26
+   },
+   {
+    "w": "short",
+    "s": 9.26,
+    "e": 9.44
+   },
+   {
+    "w": "description",
+    "s": 9.44,
+    "e": 9.74
+   },
+   {
+    "w": "if",
+    "s": 9.74,
+    "e": 9.96
+   },
+   {
+    "w": "you",
+    "s": 9.96,
+    "e": 10.1
+   },
+   {
+    "w": "like",
+    "s": 10.1,
+    "e": 10.3
+   },
+   {
+    "w": "Then",
+    "s": 10.78,
+    "e": 11.04
+   },
+   {
+    "w": "create",
+    "s": 11.04,
+    "e": 11.48
+   },
+   {
+    "w": "the",
+    "s": 11.48,
+    "e": 11.68
+   },
+   {
+    "w": "workspace",
+    "s": 11.68,
+    "e": 11.9
+   }
+  ]
+ },
+ "l1-intro": {
+  "hash": "d373c3389664",
+  "take": "b35d47a97519",
+  "seconds": 19.009,
+  "heard": "Welcome to Automerse OS. This short course shows you the platform from the inside in three lessons. First, getting started, your account, your workspace, and the screens you'll use every day. Then catalog intelligence, where your product data gets done. And finally, the agents that work on your store and your ads.",
+  "words": [
+   {
+    "w": "Welcome",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "to",
+    "s": 0.4,
+    "e": 0.86
+   },
+   {
+    "w": "Automerse",
+    "s": 0.86,
+    "e": 1.2
+   },
+   {
+    "w": "OS",
+    "s": 1.2,
+    "e": 1.64
+   },
+   {
+    "w": "This",
+    "s": 2.38,
+    "e": 2.68
+   },
+   {
+    "w": "short",
+    "s": 2.68,
+    "e": 2.98
+   },
+   {
+    "w": "course",
+    "s": 2.98,
+    "e": 3.26
+   },
+   {
+    "w": "shows",
+    "s": 3.26,
+    "e": 3.54
+   },
+   {
+    "w": "you",
+    "s": 3.54,
+    "e": 3.72
+   },
+   {
+    "w": "the",
+    "s": 3.72,
+    "e": 3.84
+   },
+   {
+    "w": "platform",
+    "s": 3.84,
+    "e": 4.08
+   },
+   {
+    "w": "from",
+    "s": 4.08,
+    "e": 4.36
+   },
+   {
+    "w": "the",
+    "s": 4.36,
+    "e": 4.92
+   },
+   {
+    "w": "inside",
+    "s": 4.92,
+    "e": 4.92
+   },
+   {
+    "w": "in",
+    "s": 4.92,
+    "e": 5.38
+   },
+   {
+    "w": "three",
+    "s": 5.38,
+    "e": 5.7
+   },
+   {
+    "w": "lessons",
+    "s": 5.7,
+    "e": 6.1
+   },
+   {
+    "w": "First",
+    "s": 6.72,
+    "e": 7.08
+   },
+   {
+    "w": "getting",
+    "s": 7.3,
+    "e": 7.52
+   },
+   {
+    "w": "started",
+    "s": 7.52,
+    "e": 7.88
+   },
+   {
+    "w": "your",
+    "s": 8.26,
+    "e": 8.42
+   },
+   {
+    "w": "account",
+    "s": 8.42,
+    "e": 8.7
+   },
+   {
+    "w": "your",
+    "s": 9.18,
+    "e": 9.4
+   },
+   {
+    "w": "workspace",
+    "s": 9.4,
+    "e": 9.68
+   },
+   {
+    "w": "and",
+    "s": 9.96,
+    "e": 10.06
+   },
+   {
+    "w": "the",
+    "s": 10.06,
+    "e": 10.42
+   },
+   {
+    "w": "screens",
+    "s": 10.42,
+    "e": 10.42
+   },
+   {
+    "w": "you'll",
+    "s": 10.42,
+    "e": 10.66
+   },
+   {
+    "w": "use",
+    "s": 10.66,
+    "e": 10.84
+   },
+   {
+    "w": "every",
+    "s": 10.84,
+    "e": 11.14
+   },
+   {
+    "w": "day",
+    "s": 11.14,
+    "e": 11.38
+   },
+   {
+    "w": "Then",
+    "s": 11.86,
+    "e": 12.42
+   },
+   {
+    "w": "catalog",
+    "s": 12.42,
+    "e": 12.84
+   },
+   {
+    "w": "intelligence",
+    "s": 12.84,
+    "e": 13.44
+   },
+   {
+    "w": "where",
+    "s": 13.68,
+    "e": 13.92
+   },
+   {
+    "w": "your",
+    "s": 13.92,
+    "e": 14.12
+   },
+   {
+    "w": "product",
+    "s": 14.12,
+    "e": 14.36
+   },
+   {
+    "w": "data",
+    "s": 14.36,
+    "e": 14.62
+   },
+   {
+    "w": "gets",
+    "s": 14.62,
+    "e": 14.96
+   },
+   {
+    "w": "done",
+    "s": 14.96,
+    "e": 15.22
+   },
+   {
+    "w": "And",
+    "s": 15.72,
+    "e": 16.04
+   },
+   {
+    "w": "finally",
+    "s": 16.04,
+    "e": 16.34
+   },
+   {
+    "w": "the",
+    "s": 16.38,
+    "e": 16.94
+   },
+   {
+    "w": "agents",
+    "s": 16.94,
+    "e": 17.1
+   },
+   {
+    "w": "that",
+    "s": 17.1,
+    "e": 17.38
+   },
+   {
+    "w": "work",
+    "s": 17.38,
+    "e": 17.52
+   },
+   {
+    "w": "on",
+    "s": 17.52,
+    "e": 17.64
+   },
+   {
+    "w": "your",
+    "s": 17.64,
+    "e": 17.92
+   },
+   {
+    "w": "store",
+    "s": 17.92,
+    "e": 18.1
+   },
+   {
+    "w": "and",
+    "s": 18.1,
+    "e": 18.48
+   },
+   {
+    "w": "your",
+    "s": 18.48,
+    "e": 18.88
+   },
+   {
+    "w": "ads",
+    "s": 18.88,
+    "e": 18.9
+   }
+  ]
+ }
+}

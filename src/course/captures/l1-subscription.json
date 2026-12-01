@@ -1,0 +1,120 @@
+{
+ "stage": "l1-subscription",
+ "video": "captures/course/l1-subscription/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 16.673,
+ "frames": 205,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 1.551,
+   "type": "move",
+   "name": "yearly",
+   "box": {
+    "x": 881,
+    "y": 387,
+    "w": 40,
+    "h": 20
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 2.352,
+   "type": "click",
+   "name": "yearly",
+   "box": {
+    "x": 881,
+    "y": 387,
+    "w": 40,
+    "h": 20
+   },
+   "x": 901,
+   "y": 397
+  },
+  {
+   "t": 4.938,
+   "type": "move",
+   "name": "monthly",
+   "box": {
+    "x": 881,
+    "y": 387,
+    "w": 40,
+    "h": 20
+   },
+   "from": {
+    "x": 901,
+    "y": 397
+   },
+   "ms": 650
+  },
+  {
+   "t": 5.717,
+   "type": "click",
+   "name": "monthly",
+   "box": {
+    "x": 881,
+    "y": 387,
+    "w": 40,
+    "h": 20
+   },
+   "x": 901,
+   "y": 397
+  },
+  {
+   "t": 7.32,
+   "type": "move",
+   "name": "pro",
+   "box": {
+    "x": 956,
+    "y": 639,
+    "w": 249,
+    "h": 32
+   },
+   "from": {
+    "x": 901,
+    "y": 397
+   },
+   "ms": 650
+  },
+  {
+   "t": 9.98,
+   "type": "mark",
+   "name": "down"
+  },
+  {
+   "t": 11.174,
+   "type": "mark",
+   "name": "top"
+  },
+  {
+   "t": 12.939,
+   "type": "move",
+   "name": "billing",
+   "box": {
+    "x": 1399,
+    "y": 306,
+    "w": 124,
+    "h": 28
+   },
+   "from": {
+    "x": 900,
+    "y": 500
+   },
+   "ms": 650
+  },
+  {
+   "t": 16.673,
+   "type": "end"
+  }
+ ]
+}

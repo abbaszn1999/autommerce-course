@@ -1,0 +1,943 @@
+{
+ "os2-meet": {
+  "hash": "d617a7be5024",
+  "seconds": 2.132,
+  "heard": "Meet Automerse OS.",
+  "words": [
+   {
+    "w": "Meet",
+    "s": 0,
+    "e": 0.6
+   },
+   {
+    "w": "Automerse",
+    "s": 0.6,
+    "e": 1.36
+   },
+   {
+    "w": "OS",
+    "s": 1.36,
+    "e": 2.02
+   }
+  ]
+ },
+ "os2-bye": {
+  "hash": "8f0a7440a77c",
+  "seconds": 0.823,
+  "heard": "Say goodbye.",
+  "words": [
+   {
+    "w": "Say",
+    "s": 0,
+    "e": 0.32
+   },
+   {
+    "w": "goodbye",
+    "s": 0.32,
+    "e": 0.7
+   }
+  ]
+ },
+ "os2-cost": {
+  "hash": "4fc7abf1604d",
+  "seconds": 2.375,
+  "heard": "or $25,000 a month.",
+  "words": [
+   {
+    "w": "or",
+    "s": 0,
+    "e": 0.52
+   },
+   {
+    "w": "25",
+    "s": 0.52,
+    "e": 1.3
+   },
+   {
+    "w": "000",
+    "s": 1.3,
+    "e": 1.7
+   },
+   {
+    "w": "a",
+    "s": 1.7,
+    "e": 2.18
+   },
+   {
+    "w": "month",
+    "s": 2.18,
+    "e": 2.34
+   }
+  ]
+ },
+ "os2-hook": {
+  "hash": "44aaf8ce7101",
+  "seconds": 2.906,
+  "heard": "Running an online store shouldn't take six teams.",
+  "words": [
+   {
+    "w": "Running",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "an",
+    "s": 0.4,
+    "e": 0.64
+   },
+   {
+    "w": "online",
+    "s": 0.64,
+    "e": 0.94
+   },
+   {
+    "w": "store",
+    "s": 0.94,
+    "e": 1.34
+   },
+   {
+    "w": "shouldn't",
+    "s": 1.34,
+    "e": 1.88
+   },
+   {
+    "w": "take",
+    "s": 1.88,
+    "e": 2.14
+   },
+   {
+    "w": "six",
+    "s": 2.14,
+    "e": 2.42
+   },
+   {
+    "w": "teams",
+    "s": 2.42,
+    "e": 2.76
+   }
+  ]
+ },
+ "os2-tag": {
+  "hash": "f6059feeda13",
+  "seconds": 3.687,
+  "heard": "the all-in-one AI operating system for e-commerce.",
+  "words": [
+   {
+    "w": "the",
+    "s": 0,
+    "e": 0.26
+   },
+   {
+    "w": "all",
+    "s": 0.26,
+    "e": 0.52
+   },
+   {
+    "w": "in",
+    "s": 0.52,
+    "e": 0.66
+   },
+   {
+    "w": "one",
+    "s": 0.66,
+    "e": 1.2
+   },
+   {
+    "w": "AI",
+    "s": 1.2,
+    "e": 1.7
+   },
+   {
+    "w": "operating",
+    "s": 1.7,
+    "e": 2.14
+   },
+   {
+    "w": "system",
+    "s": 2.14,
+    "e": 2.52
+   },
+   {
+    "w": "for",
+    "s": 2.52,
+    "e": 3.04
+   },
+   {
+    "w": "e",
+    "s": 3.04,
+    "e": 3.24
+   },
+   {
+    "w": "commerce",
+    "s": 3.24,
+    "e": 3.42
+   }
+  ]
+ },
+ "os2-ci": {
+  "hash": "3b1d153826f2",
+  "seconds": 4.017,
+  "heard": "Catalog Intelligence, drop in a product with missing data.",
+  "words": [
+   {
+    "w": "Catalog",
+    "s": 0,
+    "e": 0.58
+   },
+   {
+    "w": "Intelligence",
+    "s": 0.58,
+    "e": 1.28
+   },
+   {
+    "w": "drop",
+    "s": 2.1,
+    "e": 2.16
+   },
+   {
+    "w": "in",
+    "s": 2.16,
+    "e": 2.3
+   },
+   {
+    "w": "a",
+    "s": 2.3,
+    "e": 2.72
+   },
+   {
+    "w": "product",
+    "s": 2.72,
+    "e": 2.72
+   },
+   {
+    "w": "with",
+    "s": 2.72,
+    "e": 3.32
+   },
+   {
+    "w": "missing",
+    "s": 3.32,
+    "e": 3.64
+   },
+   {
+    "w": "data",
+    "s": 3.64,
+    "e": 3.92
+   }
+  ]
+ },
+ "os2-ci2": {
+  "hash": "2491802173e6",
+  "seconds": 7.351,
+  "heard": "It scans the web, finds the exact sources, and fills every column you ask for in your brand's voice.",
+  "words": [
+   {
+    "w": "It",
+    "s": 0,
+    "e": 0.36
+   },
+   {
+    "w": "scans",
+    "s": 0.36,
+    "e": 0.74
+   },
+   {
+    "w": "the",
+    "s": 0.74,
+    "e": 1.22
+   },
+   {
+    "w": "web",
+    "s": 1.22,
+    "e": 1.28
+   },
+   {
+    "w": "finds",
+    "s": 2.18,
+    "e": 2.18
+   },
+   {
+    "w": "the",
+    "s": 2.18,
+    "e": 2.52
+   },
+   {
+    "w": "exact",
+    "s": 2.52,
+    "e": 2.86
+   },
+   {
+    "w": "sources",
+    "s": 2.86,
+    "e": 3.22
+   },
+   {
+    "w": "and",
+    "s": 3.78,
+    "e": 4
+   },
+   {
+    "w": "fills",
+    "s": 4,
+    "e": 4.2
+   },
+   {
+    "w": "every",
+    "s": 4.2,
+    "e": 4.72
+   },
+   {
+    "w": "column",
+    "s": 4.72,
+    "e": 4.92
+   },
+   {
+    "w": "you",
+    "s": 4.92,
+    "e": 5.12
+   },
+   {
+    "w": "ask",
+    "s": 5.12,
+    "e": 5.36
+   },
+   {
+    "w": "for",
+    "s": 5.36,
+    "e": 5.76
+   },
+   {
+    "w": "in",
+    "s": 5.76,
+    "e": 6.32
+   },
+   {
+    "w": "your",
+    "s": 6.32,
+    "e": 6.6
+   },
+   {
+    "w": "brand's",
+    "s": 6.6,
+    "e": 7.06
+   },
+   {
+    "w": "voice",
+    "s": 7.06,
+    "e": 7.26
+   }
+  ]
+ },
+ "os2-vi": {
+  "hash": "aafa508a5f3b",
+  "seconds": 7.504,
+  "heard": "Visual Intelligence. One poor photo? It searches official brand pages, picks every angle, and cleans every watermark.",
+  "words": [
+   {
+    "w": "Visual",
+    "s": 0,
+    "e": 0.52
+   },
+   {
+    "w": "Intelligence",
+    "s": 0.52,
+    "e": 1.16
+   },
+   {
+    "w": "One",
+    "s": 1.6,
+    "e": 1.76
+   },
+   {
+    "w": "poor",
+    "s": 1.76,
+    "e": 2
+   },
+   {
+    "w": "photo",
+    "s": 2,
+    "e": 2.24
+   },
+   {
+    "w": "It",
+    "s": 2.84,
+    "e": 3.02
+   },
+   {
+    "w": "searches",
+    "s": 3.02,
+    "e": 3.26
+   },
+   {
+    "w": "official",
+    "s": 3.26,
+    "e": 3.78
+   },
+   {
+    "w": "brand",
+    "s": 3.78,
+    "e": 4.08
+   },
+   {
+    "w": "pages",
+    "s": 4.08,
+    "e": 4.42
+   },
+   {
+    "w": "picks",
+    "s": 4.98,
+    "e": 5.02
+   },
+   {
+    "w": "every",
+    "s": 5.02,
+    "e": 5.42
+   },
+   {
+    "w": "angle",
+    "s": 5.42,
+    "e": 5.72
+   },
+   {
+    "w": "and",
+    "s": 6.1,
+    "e": 6.54
+   },
+   {
+    "w": "cleans",
+    "s": 6.54,
+    "e": 6.54
+   },
+   {
+    "w": "every",
+    "s": 6.54,
+    "e": 7.06
+   },
+   {
+    "w": "watermark",
+    "s": 7.06,
+    "e": 7.48
+   }
+  ]
+ },
+ "os2-vi2": {
+  "hash": "9576e860591b",
+  "seconds": 3.15,
+  "heard": "or generates studio and lifestyle shots.",
+  "words": [
+   {
+    "w": "or",
+    "s": 0,
+    "e": 0.48
+   },
+   {
+    "w": "generates",
+    "s": 0.48,
+    "e": 1.04
+   },
+   {
+    "w": "studio",
+    "s": 1.04,
+    "e": 1.76
+   },
+   {
+    "w": "and",
+    "s": 1.76,
+    "e": 2.04
+   },
+   {
+    "w": "lifestyle",
+    "s": 2.04,
+    "e": 2.36
+   },
+   {
+    "w": "shots",
+    "s": 2.36,
+    "e": 2.74
+   }
+  ]
+ },
+ "os2-ge2": {
+  "hash": "a2b41d4b3231",
+  "seconds": 2.026,
+  "heard": "Builds a page for every one of them.",
+  "words": [
+   {
+    "w": "Builds",
+    "s": 0.26,
+    "e": 0.5
+   },
+   {
+    "w": "a",
+    "s": 0.5,
+    "e": 0.54
+   },
+   {
+    "w": "page",
+    "s": 0.54,
+    "e": 0.88
+   },
+   {
+    "w": "for",
+    "s": 0.88,
+    "e": 1.16
+   },
+   {
+    "w": "every",
+    "s": 1.16,
+    "e": 1.58
+   },
+   {
+    "w": "one",
+    "s": 1.58,
+    "e": 1.7
+   },
+   {
+    "w": "of",
+    "s": 1.7,
+    "e": 1.82
+   },
+   {
+    "w": "them",
+    "s": 1.82,
+    "e": 1.92
+   }
+  ]
+ },
+ "os2-ge3": {
+  "hash": "6fcd5df984e5",
+  "seconds": 7.935,
+  "heard": "and ranks you number one on Google SEO, AEO, and GEO.",
+  "words": [
+   {
+    "w": "and",
+    "s": 0,
+    "e": 0.38
+   },
+   {
+    "w": "ranks",
+    "s": 0.38,
+    "e": 0.98
+   },
+   {
+    "w": "you",
+    "s": 0.98,
+    "e": 1.32
+   },
+   {
+    "w": "number",
+    "s": 1.32,
+    "e": 1.66
+   },
+   {
+    "w": "one",
+    "s": 1.66,
+    "e": 2
+   },
+   {
+    "w": "on",
+    "s": 2,
+    "e": 2.86
+   },
+   {
+    "w": "Google",
+    "s": 2.86,
+    "e": 3.28
+   },
+   {
+    "w": "SEO",
+    "s": 3.28,
+    "e": 4.5
+   },
+   {
+    "w": "AEO",
+    "s": 5.36,
+    "e": 6.1
+   },
+   {
+    "w": "and",
+    "s": 6.9,
+    "e": 7.26
+   },
+   {
+    "w": "GEO",
+    "s": 7.26,
+    "e": 7.86
+   }
+  ]
+ },
+ "os2-ag": {
+  "hash": "85e540fc78cd",
+  "seconds": 8.925,
+  "heard": "Store Assistant edits your store by chat. Website Restructure rebuilds your navigation. And GrowthSync keeps it growing every day.",
+  "words": [
+   {
+    "w": "Store",
+    "s": 0,
+    "e": 0.48
+   },
+   {
+    "w": "Assistant",
+    "s": 0.48,
+    "e": 0.98
+   },
+   {
+    "w": "edits",
+    "s": 0.98,
+    "e": 1.36
+   },
+   {
+    "w": "your",
+    "s": 1.36,
+    "e": 1.68
+   },
+   {
+    "w": "store",
+    "s": 1.68,
+    "e": 1.9
+   },
+   {
+    "w": "by",
+    "s": 1.9,
+    "e": 2.12
+   },
+   {
+    "w": "chat",
+    "s": 2.12,
+    "e": 2.48
+   },
+   {
+    "w": "Website",
+    "s": 3.34,
+    "e": 3.66
+   },
+   {
+    "w": "Restructure",
+    "s": 3.66,
+    "e": 4.18
+   },
+   {
+    "w": "rebuilds",
+    "s": 4.18,
+    "e": 4.98
+   },
+   {
+    "w": "your",
+    "s": 4.98,
+    "e": 5.12
+   },
+   {
+    "w": "navigation",
+    "s": 5.12,
+    "e": 5.56
+   },
+   {
+    "w": "And",
+    "s": 6.36,
+    "e": 6.64
+   },
+   {
+    "w": "GrowthSync",
+    "s": 6.64,
+    "e": 7.14
+   },
+   {
+    "w": "keeps",
+    "s": 7.14,
+    "e": 7.6
+   },
+   {
+    "w": "it",
+    "s": 7.6,
+    "e": 7.82
+   },
+   {
+    "w": "growing",
+    "s": 7.82,
+    "e": 8.06
+   },
+   {
+    "w": "every",
+    "s": 8.06,
+    "e": 8.64
+   },
+   {
+    "w": "day",
+    "s": 8.64,
+    "e": 8.9
+   }
+  ]
+ },
+ "os2-end2": {
+  "hash": "a78eb73911e6",
+  "seconds": 4.727,
+  "heard": "Say goodbye to busy work. Welcome to Automerse OS.",
+  "words": [
+   {
+    "w": "Say",
+    "s": 0,
+    "e": 0.34
+   },
+   {
+    "w": "goodbye",
+    "s": 0.34,
+    "e": 0.84
+   },
+   {
+    "w": "to",
+    "s": 0.84,
+    "e": 1.44
+   },
+   {
+    "w": "busy",
+    "s": 1.44,
+    "e": 1.62
+   },
+   {
+    "w": "work",
+    "s": 1.62,
+    "e": 1.96
+   },
+   {
+    "w": "Welcome",
+    "s": 3.24,
+    "e": 3.3
+   },
+   {
+    "w": "to",
+    "s": 3.3,
+    "e": 3.66
+   },
+   {
+    "w": "Automerse",
+    "s": 3.66,
+    "e": 4.1
+   },
+   {
+    "w": "OS",
+    "s": 4.1,
+    "e": 4.58
+   }
+  ]
+ },
+ "os2-hub": {
+  "hash": "1cafaa6b4365",
+  "seconds": 4.287,
+  "heard": "Five AI engines. One catalog. One memory.",
+  "words": [
+   {
+    "w": "Five",
+    "s": 0,
+    "e": 0.52
+   },
+   {
+    "w": "AI",
+    "s": 0.52,
+    "e": 1.02
+   },
+   {
+    "w": "engines",
+    "s": 1.02,
+    "e": 1.44
+   },
+   {
+    "w": "One",
+    "s": 2.2,
+    "e": 2.42
+   },
+   {
+    "w": "catalog",
+    "s": 2.42,
+    "e": 2.84
+   },
+   {
+    "w": "One",
+    "s": 3.56,
+    "e": 3.88
+   },
+   {
+    "w": "memory",
+    "s": 3.88,
+    "e": 4.1
+   }
+  ]
+ },
+ "os2-ge": {
+  "hash": "d78dc8e84d21",
+  "seconds": 3.725,
+  "heard": "The Growth Engine finds every search your buyers make.",
+  "words": [
+   {
+    "w": "The",
+    "s": 0,
+    "e": 0.32
+   },
+   {
+    "w": "Growth",
+    "s": 0.32,
+    "e": 0.54
+   },
+   {
+    "w": "Engine",
+    "s": 0.54,
+    "e": 0.92
+   },
+   {
+    "w": "finds",
+    "s": 0.92,
+    "e": 1.8
+   },
+   {
+    "w": "every",
+    "s": 1.8,
+    "e": 2.34
+   },
+   {
+    "w": "search",
+    "s": 2.34,
+    "e": 2.62
+   },
+   {
+    "w": "your",
+    "s": 2.62,
+    "e": 3.1
+   },
+   {
+    "w": "buyers",
+    "s": 3.1,
+    "e": 3.34
+   },
+   {
+    "w": "make",
+    "s": 3.34,
+    "e": 3.7
+   }
+  ]
+ },
+ "os2-end1": {
+  "hash": "9b23b35cd4a1",
+  "seconds": 4.457,
+  "heard": "One operating system, $25,000 a month, saved.",
+  "words": [
+   {
+    "w": "One",
+    "s": 0,
+    "e": 0.42
+   },
+   {
+    "w": "operating",
+    "s": 0.42,
+    "e": 0.98
+   },
+   {
+    "w": "system",
+    "s": 0.98,
+    "e": 1.34
+   },
+   {
+    "w": "25",
+    "s": 2.08,
+    "e": 2.48
+   },
+   {
+    "w": "000",
+    "s": 2.48,
+    "e": 2.78
+   },
+   {
+    "w": "a",
+    "s": 2.78,
+    "e": 3.2
+   },
+   {
+    "w": "month",
+    "s": 3.2,
+    "e": 3.36
+   },
+   {
+    "w": "saved",
+    "s": 4.06,
+    "e": 4.38
+   }
+  ]
+ },
+ "os2-ci3": {
+  "hash": "cdf2e89b6599",
+  "seconds": 2.15,
+  "heard": "100% data accuracy.",
+  "words": [
+   {
+    "w": "100",
+    "s": 0,
+    "e": 0.58
+   },
+   {
+    "w": "",
+    "s": 0.58,
+    "e": 1.12
+   },
+   {
+    "w": "data",
+    "s": 1.12,
+    "e": 1.58
+   },
+   {
+    "w": "accuracy",
+    "s": 1.58,
+    "e": 2
+   }
+  ]
+ },
+ "os2-vi3": {
+  "hash": "563711bcbddb",
+  "seconds": 3.989,
+  "heard": "and turns long descriptions into visual stories that sell.",
+  "words": [
+   {
+    "w": "and",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "turns",
+    "s": 0.4,
+    "e": 0.84
+   },
+   {
+    "w": "long",
+    "s": 0.84,
+    "e": 1.28
+   },
+   {
+    "w": "descriptions",
+    "s": 1.28,
+    "e": 1.84
+   },
+   {
+    "w": "into",
+    "s": 1.84,
+    "e": 2.46
+   },
+   {
+    "w": "visual",
+    "s": 2.46,
+    "e": 2.92
+   },
+   {
+    "w": "stories",
+    "s": 2.92,
+    "e": 3.28
+   },
+   {
+    "w": "that",
+    "s": 3.28,
+    "e": 3.58
+   },
+   {
+    "w": "sell",
+    "s": 3.58,
+    "e": 3.9
+   }
+  ]
+ }
+}

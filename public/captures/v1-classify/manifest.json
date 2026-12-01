@@ -1,0 +1,282 @@
+{
+  "stage": "v1-classify",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "list",
+      "file": "captures/v1-classify/01-list.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify",
+      "boxes": {
+        "navItem": {
+          "x": 8,
+          "y": 296,
+          "w": 199,
+          "h": 28
+        },
+        "newProject": {
+          "x": 1437,
+          "y": 196,
+          "w": 123,
+          "h": 36
+        },
+        "navGroup": {
+          "x": 8,
+          "y": 227,
+          "w": 199,
+          "h": 33
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "new-empty",
+      "file": "captures/v1-classify/02-new-empty.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "nameInput": {
+          "x": 277,
+          "y": 385,
+          "w": 902,
+          "h": 40
+        },
+        "instruction": {
+          "x": 277,
+          "y": 463,
+          "w": 902,
+          "h": 78
+        },
+        "thinking": {
+          "x": 277,
+          "y": 585,
+          "w": 902,
+          "h": 40
+        },
+        "dropzone": {
+          "x": 256,
+          "y": 666,
+          "w": 944,
+          "h": 388
+        },
+        "details": {
+          "x": 256,
+          "y": 268,
+          "w": 944,
+          "h": 378
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "name-1",
+      "file": "captures/v1-classify/03-name-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "nameInput": {
+          "x": 277,
+          "y": 385,
+          "w": 902,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "name-2",
+      "file": "captures/v1-classify/04-name-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "nameInput": {
+          "x": 277,
+          "y": 385,
+          "w": 902,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "name-3",
+      "file": "captures/v1-classify/05-name-3.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "nameInput": {
+          "x": 277,
+          "y": 385,
+          "w": 902,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "instruct-1",
+      "file": "captures/v1-classify/06-instruct-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "instruction": {
+          "x": 277,
+          "y": 463,
+          "w": 902,
+          "h": 78
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "instruct-2",
+      "file": "captures/v1-classify/07-instruct-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "instruction": {
+          "x": 277,
+          "y": 463,
+          "w": 902,
+          "h": 78
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "instruct-3",
+      "file": "captures/v1-classify/08-instruct-3.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "instruction": {
+          "x": 277,
+          "y": 463,
+          "w": 902,
+          "h": 78
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "details-done",
+      "file": "captures/v1-classify/09-details-done.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "details": {
+          "x": 256,
+          "y": 268,
+          "w": 944,
+          "h": 378
+        },
+        "thinking": {
+          "x": 277,
+          "y": 585,
+          "w": 902,
+          "h": 40
+        },
+        "dropzone": {
+          "x": 256,
+          "y": 666,
+          "w": 944,
+          "h": 388
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "dropped",
+      "file": "captures/v1-classify/10-dropped.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "run": {
+          "x": 1404,
+          "y": 1261,
+          "w": 139,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "dropped-end",
+      "file": "captures/v1-classify/11-dropped-end.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "dropzone": {
+          "x": 256,
+          "y": 342,
+          "w": 944,
+          "h": 559
+        },
+        "run": {
+          "x": 1404,
+          "y": 937,
+          "w": 139,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "progress-01",
+      "file": "captures/v1-classify/12-progress-01.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-02",
+      "file": "captures/v1-classify/13-progress-02.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-03",
+      "file": "captures/v1-classify/14-progress-03.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-04",
+      "file": "captures/v1-classify/15-progress-04.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-05",
+      "file": "captures/v1-classify/16-progress-05.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-06",
+      "file": "captures/v1-classify/17-progress-06.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-07",
+      "file": "captures/v1-classify/18-progress-07.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-08",
+      "file": "captures/v1-classify/19-progress-08.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "progress-09",
+      "file": "captures/v1-classify/20-progress-09.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {},
+      "note": ""
+    }
+  ],
+  "runSeconds": 38
+}

@@ -1,0 +1,78 @@
+{
+  "stage": "c1b-finder-results",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "start",
+      "file": "captures/c1b-finder-results/01-start.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "finder-columns",
+      "file": "captures/c1b-finder-results/02-finder-columns.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "sourceUrls": {
+          "x": 1000,
+          "y": 141,
+          "w": 200,
+          "h": 36
+        },
+        "imageUrls": {
+          "x": 1200,
+          "y": 141,
+          "w": 200,
+          "h": 36
+        },
+        "imageSources": {
+          "x": 1400,
+          "y": 141,
+          "w": 200,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "scroll-0",
+      "file": "captures/c1b-finder-results/03-scroll-0.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "scroll-300",
+      "file": "captures/c1b-finder-results/04-scroll-300.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "scroll-600",
+      "file": "captures/c1b-finder-results/05-scroll-600.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "scroll-900",
+      "file": "captures/c1b-finder-results/06-scroll-900.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "scroll-1200",
+      "file": "captures/c1b-finder-results/07-scroll-1200.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    }
+  ]
+}

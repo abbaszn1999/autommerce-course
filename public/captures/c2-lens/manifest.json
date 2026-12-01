@@ -1,0 +1,141 @@
+{
+  "stage": "c2-lens",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "workspace",
+      "file": "captures/c2-lens/01-workspace.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "lensRail": {
+          "x": 8,
+          "y": 286,
+          "w": 159,
+          "h": 39
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "lens-open",
+      "file": "captures/c2-lens/02-lens-open.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "matches": {
+          "x": 203,
+          "y": 402,
+          "w": 265,
+          "h": 32
+        },
+        "productPages": {
+          "x": 235,
+          "y": 453,
+          "w": 222,
+          "h": 17
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "lens-picture-column",
+      "file": "captures/c2-lens/03-lens-picture-column.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "imageUrls": {
+          "x": 216,
+          "y": 677,
+          "w": 263,
+          "h": 28
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "lens-ready",
+      "file": "captures/c2-lens/04-lens-ready.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "header": {
+          "x": 508,
+          "y": 152,
+          "w": 14,
+          "h": 14
+        },
+        "run": {
+          "x": 192,
+          "y": 800,
+          "w": 287,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "lens-progress-01",
+      "file": "captures/c2-lens/05-lens-progress-01.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "lens-progress-02",
+      "file": "captures/c2-lens/06-lens-progress-02.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "lens-progress-03",
+      "file": "captures/c2-lens/07-lens-progress-03.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "lens-progress-04",
+      "file": "captures/c2-lens/08-lens-progress-04.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "lens-progress-05",
+      "file": "captures/c2-lens/09-lens-progress-05.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "lens-progress-06",
+      "file": "captures/c2-lens/10-lens-progress-06.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "lens-progress-07",
+      "file": "captures/c2-lens/11-lens-progress-07.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "lens-done",
+      "file": "captures/c2-lens/12-lens-done.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "lens-results",
+      "file": "captures/c2-lens/13-lens-results.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "stage": "b-matching",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "rules",
+      "file": "captures/b-matching/01-rules.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002/rules",
+      "boxes": {
+        "supplierColumn": {
+          "x": 277,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "masterColumn": {
+          "x": 556,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "preview": {
+          "x": 1139,
+          "y": 295,
+          "w": 421,
+          "h": 40
+        },
+        "confirm": {
+          "x": 1379,
+          "y": 1543,
+          "w": 181,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "supplier-column",
+      "file": "captures/b-matching/02-supplier-column.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002/rules",
+      "boxes": {
+        "supplierColumn": {
+          "x": 277,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "masterColumn": {
+          "x": 556,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "preview": {
+          "x": 1139,
+          "y": 295,
+          "w": 421,
+          "h": 40
+        },
+        "confirm": {
+          "x": 1379,
+          "y": 1543,
+          "w": 181,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "master-column",
+      "file": "captures/b-matching/03-master-column.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002/rules",
+      "boxes": {
+        "supplierColumn": {
+          "x": 277,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "masterColumn": {
+          "x": 556,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "preview": {
+          "x": 1139,
+          "y": 295,
+          "w": 421,
+          "h": 40
+        },
+        "confirm": {
+          "x": 1379,
+          "y": 1543,
+          "w": 181,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "preview",
+      "file": "captures/b-matching/04-preview.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002/rules",
+      "boxes": {
+        "supplierColumn": {
+          "x": 277,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "masterColumn": {
+          "x": 556,
+          "y": 400,
+          "w": 263,
+          "h": 32
+        },
+        "preview": {
+          "x": 1139,
+          "y": 295,
+          "w": 421,
+          "h": 40
+        },
+        "confirm": {
+          "x": 1379,
+          "y": 1543,
+          "w": 181,
+          "h": 36
+        },
+        "score": {
+          "x": 1160,
+          "y": 434,
+          "w": 379,
+          "h": 16
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "preview-scrolled",
+      "file": "captures/b-matching/05-preview-scrolled.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002/rules",
+      "boxes": {
+        "score": {
+          "x": 1160,
+          "y": 434,
+          "w": 379,
+          "h": 16
+        },
+        "confirm": {
+          "x": 1379,
+          "y": 1543,
+          "w": 181,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "review-existing",
+      "file": "captures/b-matching/06-review-existing.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002/review",
+      "boxes": {
+        "continue": {
+          "x": 1363,
+          "y": 604,
+          "w": 197,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "review-new",
+      "file": "captures/b-matching/07-review-new.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002/review",
+      "boxes": {
+        "existingTab": {
+          "x": 273,
+          "y": 312,
+          "w": 84,
+          "h": 28
+        },
+        "newTab": {
+          "x": 361,
+          "y": 312,
+          "w": 67,
+          "h": 28
+        },
+        "continue": {
+          "x": 1363,
+          "y": 810,
+          "w": 197,
+          "h": 36
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "workspace",
+      "file": "captures/b-matching/08-workspace.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "rail": {
+          "x": 8,
+          "y": 157,
+          "w": 159,
+          "h": 39
+        },
+        "newTab": {
+          "x": 751,
+          "y": 109,
+          "w": 78,
+          "h": 23
+        },
+        "existingTab": {
+          "x": 658,
+          "y": 109,
+          "w": 92,
+          "h": 23
+        }
+      },
+      "note": ""
+    }
+  ],
+  "matchPair": [
+    "Product Name",
+    "Title"
+  ],
+  "reviewCounts": "2 existing, 8 new — 10 total"
+}

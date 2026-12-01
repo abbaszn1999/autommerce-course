@@ -1,0 +1,1197 @@
+{
+ "p2-h1": {
+  "hash": "1093a7628aae",
+  "take": "0708b428adae",
+  "seconds": 2.48,
+  "heard": "This product will never sell.",
+  "words": [
+   {
+    "w": "This",
+    "s": 0,
+    "e": 0.4
+   },
+   {
+    "w": "product",
+    "s": 0.4,
+    "e": 1
+   },
+   {
+    "w": "will",
+    "s": 1,
+    "e": 1.5
+   },
+   {
+    "w": "never",
+    "s": 1.5,
+    "e": 2.02
+   },
+   {
+    "w": "sell",
+    "s": 2.02,
+    "e": 2.44
+   }
+  ]
+ },
+ "p2-t1": {
+  "hash": "042971310528",
+  "take": "b65e5af4e384",
+  "seconds": 1.406,
+  "heard": "or one platform.",
+  "words": [
+   {
+    "w": "or",
+    "s": 0,
+    "e": 0.44
+   },
+   {
+    "w": "one",
+    "s": 0.44,
+    "e": 0.86
+   },
+   {
+    "w": "platform",
+    "s": 0.86,
+    "e": 1.22
+   }
+  ]
+ },
+ "p2-p1": {
+  "hash": "c231b24e4c2f",
+  "take": "e01b90cc453b",
+  "seconds": 3.543,
+  "heard": "Fixing that takes four teams and up to $60,000 a month.",
+  "words": [
+   {
+    "w": "Fixing",
+    "s": 0,
+    "e": 0.5
+   },
+   {
+    "w": "that",
+    "s": 0.5,
+    "e": 0.7
+   },
+   {
+    "w": "takes",
+    "s": 0.7,
+    "e": 0.92
+   },
+   {
+    "w": "four",
+    "s": 0.92,
+    "e": 1.26
+   },
+   {
+    "w": "teams",
+    "s": 1.26,
+    "e": 1.62
+   },
+   {
+    "w": "and",
+    "s": 1.62,
+    "e": 2.06
+   },
+   {
+    "w": "up",
+    "s": 2.06,
+    "e": 2.12
+   },
+   {
+    "w": "to",
+    "s": 2.12,
+    "e": 2.36
+   },
+   {
+    "w": "60",
+    "s": 2.36,
+    "e": 2.68
+   },
+   {
+    "w": "000",
+    "s": 2.68,
+    "e": 2.92
+   },
+   {
+    "w": "a",
+    "s": 2.92,
+    "e": 3.32
+   },
+   {
+    "w": "month",
+    "s": 3.32,
+    "e": 3.44
+   }
+  ]
+ },
+ "p2-h2": {
+  "hash": "a51428a26dfa",
+  "take": "8245bf0fdccd",
+  "seconds": 2.515,
+  "heard": "No data, no photos, no traffic.",
+  "words": [
+   {
+    "w": "No",
+    "s": 0,
+    "e": 0.3
+   },
+   {
+    "w": "data",
+    "s": 0.3,
+    "e": 0.56
+   },
+   {
+    "w": "no",
+    "s": 1.06,
+    "e": 1.28
+   },
+   {
+    "w": "photos",
+    "s": 1.28,
+    "e": 1.56
+   },
+   {
+    "w": "no",
+    "s": 1.98,
+    "e": 2.16
+   },
+   {
+    "w": "traffic",
+    "s": 2.16,
+    "e": 2.4
+   }
+  ]
+ },
+ "p2-t2": {
+  "hash": "cb0eb3903af0",
+  "take": "c9869c89d8d1",
+  "seconds": 3.664,
+  "heard": "AutoMerse OS. Four AI agents that run your entire store.",
+  "words": [
+   {
+    "w": "AutoMerse",
+    "s": 0,
+    "e": 0.62
+   },
+   {
+    "w": "OS",
+    "s": 0.62,
+    "e": 1.08
+   },
+   {
+    "w": "Four",
+    "s": 1.56,
+    "e": 1.72
+   },
+   {
+    "w": "AI",
+    "s": 1.72,
+    "e": 2
+   },
+   {
+    "w": "agents",
+    "s": 2,
+    "e": 2.32
+   },
+   {
+    "w": "that",
+    "s": 2.32,
+    "e": 2.56
+   },
+   {
+    "w": "run",
+    "s": 2.56,
+    "e": 2.76
+   },
+   {
+    "w": "your",
+    "s": 2.76,
+    "e": 2.92
+   },
+   {
+    "w": "entire",
+    "s": 2.92,
+    "e": 3.36
+   },
+   {
+    "w": "store",
+    "s": 3.36,
+    "e": 3.58
+   }
+  ]
+ },
+ "p2-c2": {
+  "hash": "643fe311893c",
+  "take": "be803854b7fa",
+  "seconds": 4.158,
+  "heard": "It also builds a stunning, ready-to-publish gallery for every SKU.",
+  "words": [
+   {
+    "w": "It",
+    "s": 0,
+    "e": 0.2
+   },
+   {
+    "w": "also",
+    "s": 0.2,
+    "e": 0.68
+   },
+   {
+    "w": "builds",
+    "s": 0.68,
+    "e": 0.98
+   },
+   {
+    "w": "a",
+    "s": 0.98,
+    "e": 1.24
+   },
+   {
+    "w": "stunning",
+    "s": 1.24,
+    "e": 1.62
+   },
+   {
+    "w": "ready",
+    "s": 1.9,
+    "e": 2.04
+   },
+   {
+    "w": "to",
+    "s": 2.04,
+    "e": 2.12
+   },
+   {
+    "w": "publish",
+    "s": 2.12,
+    "e": 2.46
+   },
+   {
+    "w": "gallery",
+    "s": 2.46,
+    "e": 2.8
+   },
+   {
+    "w": "for",
+    "s": 2.8,
+    "e": 3.3
+   },
+   {
+    "w": "every",
+    "s": 3.3,
+    "e": 3.64
+   },
+   {
+    "w": "SKU",
+    "s": 3.64,
+    "e": 4.12
+   }
+  ]
+ },
+ "p2-c1": {
+  "hash": "2885fbda33f9",
+  "take": "9b6fe01d5d6a",
+  "seconds": 4.095,
+  "heard": "Catalog Intelligence takes any supplier file and enriches any column you need.",
+  "words": [
+   {
+    "w": "Catalog",
+    "s": 0,
+    "e": 0.58
+   },
+   {
+    "w": "Intelligence",
+    "s": 0.58,
+    "e": 1.14
+   },
+   {
+    "w": "takes",
+    "s": 1.14,
+    "e": 1.38
+   },
+   {
+    "w": "any",
+    "s": 1.38,
+    "e": 1.76
+   },
+   {
+    "w": "supplier",
+    "s": 1.76,
+    "e": 2.04
+   },
+   {
+    "w": "file",
+    "s": 2.04,
+    "e": 2.38
+   },
+   {
+    "w": "and",
+    "s": 2.38,
+    "e": 2.82
+   },
+   {
+    "w": "enriches",
+    "s": 2.82,
+    "e": 3.3
+   },
+   {
+    "w": "any",
+    "s": 3.3,
+    "e": 3.52
+   },
+   {
+    "w": "column",
+    "s": 3.52,
+    "e": 3.7
+   },
+   {
+    "w": "you",
+    "s": 3.7,
+    "e": 3.88
+   },
+   {
+    "w": "need",
+    "s": 3.88,
+    "e": 4.06
+   }
+  ]
+ },
+ "p2-c3": {
+  "hash": "eafd1edf3c30",
+  "take": "5c75eca7a168",
+  "seconds": 3.204,
+  "heard": "and turns every product page into a landing page.",
+  "words": [
+   {
+    "w": "and",
+    "s": 0,
+    "e": 0.32
+   },
+   {
+    "w": "turns",
+    "s": 0.32,
+    "e": 0.82
+   },
+   {
+    "w": "every",
+    "s": 0.82,
+    "e": 1.3
+   },
+   {
+    "w": "product",
+    "s": 1.3,
+    "e": 1.56
+   },
+   {
+    "w": "page",
+    "s": 1.56,
+    "e": 1.9
+   },
+   {
+    "w": "into",
+    "s": 1.9,
+    "e": 2.4
+   },
+   {
+    "w": "a",
+    "s": 2.4,
+    "e": 2.64
+   },
+   {
+    "w": "landing",
+    "s": 2.64,
+    "e": 2.8
+   },
+   {
+    "w": "page",
+    "s": 2.8,
+    "e": 3.12
+   }
+  ]
+ },
+ "p2-v1": {
+  "hash": "fdf773283a79",
+  "take": "be8c37c95242",
+  "seconds": 5.411,
+  "heard": "Vera works inside your store. Clean the data, build collections, fix the SEO, write the blog.",
+  "words": [
+   {
+    "w": "Vera",
+    "s": 0,
+    "e": 0.38
+   },
+   {
+    "w": "works",
+    "s": 0.38,
+    "e": 0.88
+   },
+   {
+    "w": "inside",
+    "s": 0.88,
+    "e": 1.3
+   },
+   {
+    "w": "your",
+    "s": 1.3,
+    "e": 1.48
+   },
+   {
+    "w": "store",
+    "s": 1.48,
+    "e": 1.7
+   },
+   {
+    "w": "Clean",
+    "s": 2.2,
+    "e": 2.22
+   },
+   {
+    "w": "the",
+    "s": 2.22,
+    "e": 2.38
+   },
+   {
+    "w": "data",
+    "s": 2.38,
+    "e": 2.56
+   },
+   {
+    "w": "build",
+    "s": 3.06,
+    "e": 3.12
+   },
+   {
+    "w": "collections",
+    "s": 3.12,
+    "e": 3.5
+   },
+   {
+    "w": "fix",
+    "s": 4,
+    "e": 4.04
+   },
+   {
+    "w": "the",
+    "s": 4.04,
+    "e": 4.38
+   },
+   {
+    "w": "SEO",
+    "s": 4.38,
+    "e": 4.5
+   },
+   {
+    "w": "write",
+    "s": 4.94,
+    "e": 5.04
+   },
+   {
+    "w": "the",
+    "s": 5.04,
+    "e": 5.16
+   },
+   {
+    "w": "blog",
+    "s": 5.16,
+    "e": 5.38
+   }
+  ]
+ },
+ "p2-v2": {
+  "hash": "e090165ea47a",
+  "take": "e3519ab0f9e4",
+  "seconds": 4.423,
+  "heard": "And its growth engine finds what shoppers search for and builds the pages to win it.",
+  "words": [
+   {
+    "w": "And",
+    "s": 0,
+    "e": 0.26
+   },
+   {
+    "w": "its",
+    "s": 0.26,
+    "e": 0.5
+   },
+   {
+    "w": "growth",
+    "s": 0.5,
+    "e": 0.84
+   },
+   {
+    "w": "engine",
+    "s": 0.84,
+    "e": 1.2
+   },
+   {
+    "w": "finds",
+    "s": 1.2,
+    "e": 1.8
+   },
+   {
+    "w": "what",
+    "s": 1.8,
+    "e": 2.04
+   },
+   {
+    "w": "shoppers",
+    "s": 2.04,
+    "e": 2.36
+   },
+   {
+    "w": "search",
+    "s": 2.36,
+    "e": 2.58
+   },
+   {
+    "w": "for",
+    "s": 2.58,
+    "e": 2.88
+   },
+   {
+    "w": "and",
+    "s": 2.88,
+    "e": 3.34
+   },
+   {
+    "w": "builds",
+    "s": 3.34,
+    "e": 3.58
+   },
+   {
+    "w": "the",
+    "s": 3.58,
+    "e": 3.74
+   },
+   {
+    "w": "pages",
+    "s": 3.74,
+    "e": 3.98
+   },
+   {
+    "w": "to",
+    "s": 3.98,
+    "e": 4.18
+   },
+   {
+    "w": "win",
+    "s": 4.18,
+    "e": 4.26
+   },
+   {
+    "w": "it",
+    "s": 4.26,
+    "e": 4.4
+   }
+  ]
+ },
+ "p2-g1": {
+  "hash": "ebd20e8a7d4f",
+  "take": "1e684dcacebf",
+  "seconds": 5.127,
+  "heard": "On Google, your agent studies competitors, builds the campaigns, and optimizes them every day.",
+  "words": [
+   {
+    "w": "On",
+    "s": 0,
+    "e": 0.3
+   },
+   {
+    "w": "Google",
+    "s": 0.3,
+    "e": 0.58
+   },
+   {
+    "w": "your",
+    "s": 0.94,
+    "e": 1.08
+   },
+   {
+    "w": "agent",
+    "s": 1.08,
+    "e": 1.36
+   },
+   {
+    "w": "studies",
+    "s": 1.36,
+    "e": 1.66
+   },
+   {
+    "w": "competitors",
+    "s": 1.66,
+    "e": 2.12
+   },
+   {
+    "w": "builds",
+    "s": 2.76,
+    "e": 2.76
+   },
+   {
+    "w": "the",
+    "s": 2.76,
+    "e": 3
+   },
+   {
+    "w": "campaigns",
+    "s": 3,
+    "e": 3.3
+   },
+   {
+    "w": "and",
+    "s": 3.72,
+    "e": 3.98
+   },
+   {
+    "w": "optimizes",
+    "s": 3.98,
+    "e": 4.24
+   },
+   {
+    "w": "them",
+    "s": 4.24,
+    "e": 4.44
+   },
+   {
+    "w": "every",
+    "s": 4.44,
+    "e": 4.92
+   },
+   {
+    "w": "day",
+    "s": 4.92,
+    "e": 5.1
+   }
+  ]
+ },
+ "p2-m1": {
+  "hash": "5a9c5d0d5e8c",
+  "take": "f6b314b9be18",
+  "seconds": 6.422,
+  "heard": "On Meta, it audits your profile, runs a SWOT analysis, tracks the winning campaigns in your industry, and plans your budget.",
+  "words": [
+   {
+    "w": "On",
+    "s": 0,
+    "e": 0.38
+   },
+   {
+    "w": "Meta",
+    "s": 0.38,
+    "e": 0.74
+   },
+   {
+    "w": "it",
+    "s": 0.96,
+    "e": 0.96
+   },
+   {
+    "w": "audits",
+    "s": 0.96,
+    "e": 1.26
+   },
+   {
+    "w": "your",
+    "s": 1.26,
+    "e": 1.44
+   },
+   {
+    "w": "profile",
+    "s": 1.44,
+    "e": 1.8
+   },
+   {
+    "w": "runs",
+    "s": 2.4,
+    "e": 2.4
+   },
+   {
+    "w": "a",
+    "s": 2.4,
+    "e": 2.62
+   },
+   {
+    "w": "SWOT",
+    "s": 2.62,
+    "e": 2.8
+   },
+   {
+    "w": "analysis",
+    "s": 2.8,
+    "e": 3.26
+   },
+   {
+    "w": "tracks",
+    "s": 3.82,
+    "e": 3.82
+   },
+   {
+    "w": "the",
+    "s": 3.82,
+    "e": 4.04
+   },
+   {
+    "w": "winning",
+    "s": 4.04,
+    "e": 4.24
+   },
+   {
+    "w": "campaigns",
+    "s": 4.24,
+    "e": 4.62
+   },
+   {
+    "w": "in",
+    "s": 4.62,
+    "e": 4.76
+   },
+   {
+    "w": "your",
+    "s": 4.76,
+    "e": 4.92
+   },
+   {
+    "w": "industry",
+    "s": 4.92,
+    "e": 5.18
+   },
+   {
+    "w": "and",
+    "s": 5.5,
+    "e": 6
+   },
+   {
+    "w": "plans",
+    "s": 6,
+    "e": 6
+   },
+   {
+    "w": "your",
+    "s": 6,
+    "e": 6.24
+   },
+   {
+    "w": "budget",
+    "s": 6.24,
+    "e": 6.36
+   }
+  ]
+ },
+ "p2-a1": {
+  "hash": "85f352cc6c33",
+  "take": "27c4af7c108d",
+  "seconds": 1.791,
+  "heard": "Any store. Any industry.",
+  "words": [
+   {
+    "w": "Any",
+    "s": 0,
+    "e": 0.32
+   },
+   {
+    "w": "store",
+    "s": 0.32,
+    "e": 0.64
+   },
+   {
+    "w": "Any",
+    "s": 1.08,
+    "e": 1.34
+   },
+   {
+    "w": "industry",
+    "s": 1.34,
+    "e": 1.62
+   }
+  ]
+ },
+ "p2-a2": {
+  "hash": "5623f379caf6",
+  "take": "b90235b8267d",
+  "seconds": 2.061,
+  "heard": "And nothing goes live without your yes.",
+  "words": [
+   {
+    "w": "And",
+    "s": 0,
+    "e": 0.32
+   },
+   {
+    "w": "nothing",
+    "s": 0.32,
+    "e": 0.5
+   },
+   {
+    "w": "goes",
+    "s": 0.5,
+    "e": 0.8
+   },
+   {
+    "w": "live",
+    "s": 0.8,
+    "e": 1.16
+   },
+   {
+    "w": "without",
+    "s": 1.16,
+    "e": 1.42
+   },
+   {
+    "w": "your",
+    "s": 1.42,
+    "e": 1.72
+   },
+   {
+    "w": "yes",
+    "s": 1.72,
+    "e": 1.96
+   }
+  ]
+ },
+ "p2-e1": {
+  "hash": "02b9a2737a7a",
+  "take": "acc6125627d8",
+  "seconds": 1.977,
+  "heard": "Four teams of work, one subscription.",
+  "words": [
+   {
+    "w": "Four",
+    "s": 0,
+    "e": 0.28
+   },
+   {
+    "w": "teams",
+    "s": 0.28,
+    "e": 0.56
+   },
+   {
+    "w": "of",
+    "s": 0.56,
+    "e": 0.72
+   },
+   {
+    "w": "work",
+    "s": 0.72,
+    "e": 0.96
+   },
+   {
+    "w": "one",
+    "s": 1.3,
+    "e": 1.44
+   },
+   {
+    "w": "subscription",
+    "s": 1.44,
+    "e": 1.76
+   }
+  ]
+ },
+ "p2-e2": {
+  "hash": "fe381f0d43f4",
+  "take": "5a6a922da47e",
+  "seconds": 3.472,
+  "heard": "AutoMerse OS, your whole e-commerce team as software.",
+  "words": [
+   {
+    "w": "AutoMerse",
+    "s": 0,
+    "e": 0.56
+   },
+   {
+    "w": "OS",
+    "s": 0.56,
+    "e": 1.02
+   },
+   {
+    "w": "your",
+    "s": 1.44,
+    "e": 1.54
+   },
+   {
+    "w": "whole",
+    "s": 1.54,
+    "e": 1.84
+   },
+   {
+    "w": "e",
+    "s": 1.84,
+    "e": 2
+   },
+   {
+    "w": "commerce",
+    "s": 2,
+    "e": 2.24
+   },
+   {
+    "w": "team",
+    "s": 2.24,
+    "e": 2.58
+   },
+   {
+    "w": "as",
+    "s": 2.58,
+    "e": 3.04
+   },
+   {
+    "w": "software",
+    "s": 3.04,
+    "e": 3.34
+   }
+  ]
+ },
+ "p2-e3": {
+  "hash": "162c87586bee",
+  "take": "8bc032faf058",
+  "seconds": 2.052,
+  "heard": "Try it free for 14 days.",
+  "words": [
+   {
+    "w": "Try",
+    "s": 0,
+    "e": 0.28
+   },
+   {
+    "w": "it",
+    "s": 0.28,
+    "e": 0.46
+   },
+   {
+    "w": "free",
+    "s": 0.46,
+    "e": 0.78
+   },
+   {
+    "w": "for",
+    "s": 0.78,
+    "e": 1.2
+   },
+   {
+    "w": "14",
+    "s": 1.2,
+    "e": 1.62
+   },
+   {
+    "w": "days",
+    "s": 1.62,
+    "e": 1.92
+   }
+  ]
+ },
+ "p2-c1b": {
+  "hash": "02290db0c5a5",
+  "take": "4366973b8e25",
+  "seconds": 2.422,
+  "heard": "Need a new column? Just ask. It's done.",
+  "words": [
+   {
+    "w": "Need",
+    "s": 0,
+    "e": 0.22
+   },
+   {
+    "w": "a",
+    "s": 0.22,
+    "e": 0.36
+   },
+   {
+    "w": "new",
+    "s": 0.36,
+    "e": 0.54
+   },
+   {
+    "w": "column",
+    "s": 0.54,
+    "e": 0.7
+   },
+   {
+    "w": "Just",
+    "s": 1.14,
+    "e": 1.32
+   },
+   {
+    "w": "ask",
+    "s": 1.32,
+    "e": 1.64
+   },
+   {
+    "w": "It's",
+    "s": 1.92,
+    "e": 2.16
+   },
+   {
+    "w": "done",
+    "s": 2.16,
+    "e": 2.32
+   }
+  ]
+ },
+ "p2-v1b": {
+  "hash": "388e90893054",
+  "take": "d86bf7433bea",
+  "seconds": 2.878,
+  "heard": "Anything you can imagine, Veera gets it done in minutes.",
+  "words": [
+   {
+    "w": "Anything",
+    "s": 0,
+    "e": 0.34
+   },
+   {
+    "w": "you",
+    "s": 0.34,
+    "e": 0.56
+   },
+   {
+    "w": "can",
+    "s": 0.56,
+    "e": 0.74
+   },
+   {
+    "w": "imagine",
+    "s": 0.74,
+    "e": 1.04
+   },
+   {
+    "w": "Veera",
+    "s": 1.46,
+    "e": 1.7
+   },
+   {
+    "w": "gets",
+    "s": 1.7,
+    "e": 1.9
+   },
+   {
+    "w": "it",
+    "s": 1.9,
+    "e": 2.1
+   },
+   {
+    "w": "done",
+    "s": 2.1,
+    "e": 2.22
+   },
+   {
+    "w": "in",
+    "s": 2.22,
+    "e": 2.52
+   },
+   {
+    "w": "minutes",
+    "s": 2.52,
+    "e": 2.78
+   }
+  ]
+ },
+ "p2-m2": {
+  "hash": "59fa2b18219f",
+  "take": "d0eb25083563",
+  "seconds": 5.758,
+  "heard": "Then, it builds your whole month in one calendar, designs every creative in a click, and A-B tests every day.",
+  "words": [
+   {
+    "w": "Then",
+    "s": 0,
+    "e": 0.34
+   },
+   {
+    "w": "it",
+    "s": 0.52,
+    "e": 0.6
+   },
+   {
+    "w": "builds",
+    "s": 0.6,
+    "e": 0.88
+   },
+   {
+    "w": "your",
+    "s": 0.88,
+    "e": 1.06
+   },
+   {
+    "w": "whole",
+    "s": 1.06,
+    "e": 1.34
+   },
+   {
+    "w": "month",
+    "s": 1.34,
+    "e": 1.52
+   },
+   {
+    "w": "in",
+    "s": 1.52,
+    "e": 1.7
+   },
+   {
+    "w": "one",
+    "s": 1.7,
+    "e": 1.88
+   },
+   {
+    "w": "calendar",
+    "s": 1.88,
+    "e": 2.2
+   },
+   {
+    "w": "designs",
+    "s": 2.92,
+    "e": 2.92
+   },
+   {
+    "w": "every",
+    "s": 2.92,
+    "e": 3.22
+   },
+   {
+    "w": "creative",
+    "s": 3.22,
+    "e": 3.6
+   },
+   {
+    "w": "in",
+    "s": 3.6,
+    "e": 3.74
+   },
+   {
+    "w": "a",
+    "s": 3.74,
+    "e": 3.92
+   },
+   {
+    "w": "click",
+    "s": 3.92,
+    "e": 4.08
+   },
+   {
+    "w": "and",
+    "s": 4.46,
+    "e": 4.6
+   },
+   {
+    "w": "A",
+    "s": 4.6,
+    "e": 4.74
+   },
+   {
+    "w": "B",
+    "s": 4.74,
+    "e": 4.94
+   },
+   {
+    "w": "tests",
+    "s": 4.94,
+    "e": 5.26
+   },
+   {
+    "w": "every",
+    "s": 5.26,
+    "e": 5.52
+   },
+   {
+    "w": "day",
+    "s": 5.52,
+    "e": 5.72
+   }
+  ]
+ }
+}

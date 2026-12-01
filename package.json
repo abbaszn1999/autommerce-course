@@ -1,0 +1,30 @@
+{
+  "name": "automerce-training-videos",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Automerce product lesson videos (Remotion) built from real screen captures (Playwright).",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:ci-intro": "remotion render src/index.ts CatalogIntelligenceIntro out/catalog-intelligence-intro.mp4",
+    "still": "remotion still src/index.ts",
+    "capture": "node capture/run.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.535",
+    "@remotion/google-fonts": "4.0.535",
+    "@remotion/media-utils": "4.0.535",
+    "@remotion/sfx": "4.0.535",
+    "@remotion/transitions": "4.0.535",
+    "lucide-react": "1.56.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "remotion": "4.0.535"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "exceljs": "4.4.0",
+    "playwright": "1.64.0",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {"out": "ci-start-projects", "src": "a-new-project/01-projects.png", "marks": [{"box": "newProject", "n": 1}]},
+  {"out": "ci-start-form", "src": "a-new-project/04-new-product.png", "crop": [250, 240, 1320, 660], "marks": [{"box": "productKind", "n": 1}, {"box": "plpKind", "n": 2}, {"box": "sessionName", "n": 3}, {"box": "supplier", "n": 4}, {"box": "notes", "n": 5}]},
+  {"out": "ci-start-uploaded", "src": "a2-upload/02-upload-done.png", "marks": [{"box": "stats", "n": 1}, {"box": "preview", "n": 2}]},
+  {"out": "ci-start-continue", "src": "a-new-project/15-ready-to-continue.png", "marks": [{"box": "continue", "n": 1}]},
+
+  {"out": "ci-match-rules", "src": "b-matching/01-rules.png", "marks": [{"box": "supplierColumn", "n": 1}, {"box": "masterColumn", "n": 2}, {"box": "preview", "n": 3}, {"box": "confirm", "n": 4}]},
+  {"out": "ci-match-preview", "src": "b-matching/04-preview.png", "marks": [{"box": "score", "n": 1}]},
+  {"out": "ci-match-review", "src": "b-matching/07-review-new.png", "marks": [{"box": "existingTab", "n": 1}, {"box": "newTab", "n": 2}, {"box": "continue", "n": 3}]},
+
+  {"out": "ci-hub", "src": "b-matching/08-workspace.png", "marks": [{"box": [8, 150, 163, 222], "n": 1}, {"box": [180, 112, 316, 670], "n": 2}, {"box": [190, 798, 290, 88], "n": 3}, {"box": [508, 105, 455, 30], "n": 4}, {"box": [1195, 105, 395, 30], "n": 5}, {"box": [503, 147, 1090, 535], "n": 6}]},
+  {"out": "ci-row-preview", "src": "c3b-preview/02-preview-top.png", "marks": [{"box": "panel", "n": 1}]},
+
+  {"out": "ci-enrich-open", "src": "c3-enrich/01-enrich-open.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "preset", "n": 1}, {"box": "newToggle", "n": 2}, {"box": "existingToggle", "n": 3}]},
+  {"out": "ci-enrich-instruction", "src": "c3-enrich/09-description-typing-3.png", "marks": [{"box": "dialog"}]},
+  {"out": "ci-enrich-custom", "src": "c3-enrich/19-custom-instructed.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "row", "n": 1}]},
+  {"out": "ci-enrich-existing", "src": "c3-enrich/20-existing-view.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "existingToggle", "n": 1}, {"box": [216, 375, 262, 203], "n": 2}]},
+  {"out": "ci-enrich-sources", "src": "c3-enrich/21-enrich-sources.png", "crop": [0, 56, 1010, 844], "marks": [{"box": [216, 456, 262, 91], "n": 1}, {"box": [216, 622, 262, 144], "n": 2}]},
+  {"out": "ci-enrich-settings", "src": "c3-enrich/22-settings-open.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "language", "n": 1}, {"box": "global", "n": 2}]},
+  {"out": "ci-enrich-run", "src": "c3-enrich/23-enrich-ready.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "header", "n": 1}, {"box": "run", "n": 2}]},
+  {"out": "ci-enrich-results", "src": "c3-enrich/41-enrich-scroll-1200.png"},
+  {"out": "ci-enrich-html", "src": "c6-html/22-specs-preview.png", "marks": [{"box": "codeTab", "n": 1}]},
+  {"out": "ci-enrich-faq", "src": "c6-html/24-faq-popup.png"},
+
+  {"out": "ci-cat-open", "src": "c4-categorize/01-categorize-open.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "storeCats", "n": 1}, {"box": "slider", "n": 2}]},
+  {"out": "ci-cat-instruction", "src": "c4-categorize/03-instruction.png", "marks": [{"box": "dialog"}]},
+  {"out": "ci-cat-sources", "src": "c4-categorize/04-categorize-sources.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "description", "n": 1}]},
+  {"out": "ci-cat-run", "src": "c4-categorize/05-categorize-ready.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "header", "n": 1}, {"box": "run", "n": 2}]},
+  {"out": "ci-cat-results", "src": "c4-categorize/10-categorize-results.png", "marks": [{"box": [609, 144, 191, 544], "n": 1}]},
+
+  {"out": "ci-find-open", "src": "c1-finder/02-finder-open.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "sourceUrlsToggle", "n": 1}, {"box": "imagesToggle", "n": 2}]},
+  {"out": "ci-find-sources-on", "src": "c1-finder/03-source-urls-on.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "card", "n": 1}]},
+  {"out": "ci-find-identifiers", "src": "c1-finder/04-source-columns.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "productName", "n": 1}, {"box": "brand", "n": 2}, {"box": "model", "n": 3}]},
+  {"out": "ci-find-run", "src": "c1-finder/05-rows-selected.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "header", "n": 1}, {"box": "run", "n": 2}]},
+  {"out": "ci-find-images-on", "src": "c1-finder/19-images-on.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "card", "n": 1}]},
+  {"out": "ci-find-images-sources", "src": "c1-finder/20-images-sources.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "sourceUrls", "n": 1}, {"box": "productName", "n": 2}]},
+  {"out": "ci-find-results", "src": "c1b-finder-results/02-finder-columns.png", "marks": [{"box": "sourceUrls", "n": 1}, {"box": "imageUrls", "n": 2}, {"box": "imageSources", "n": 3}]},
+
+  {"out": "ci-lens-open", "src": "c2-lens/02-lens-open.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "matches", "n": 1}, {"box": "productPages", "n": 2}]},
+  {"out": "ci-lens-picture", "src": "c2-lens/03-lens-picture-column.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "imageUrls", "n": 1}]},
+  {"out": "ci-lens-run", "src": "c2-lens/04-lens-ready.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "header", "n": 1}, {"box": "run", "n": 2}]},
+  {"out": "ci-lens-results", "src": "c2-lens/13-lens-results.png", "marks": [{"box": [1398, 144, 202, 544], "n": 1}]},
+
+  {"out": "ci-tools-column", "src": "c5-tools-export/02-column-picked.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "column", "n": 1}]},
+  {"out": "ci-tools-markup", "src": "c5-tools-export/03-markup-preview.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "math", "n": 1}, {"box": "amount", "n": 2}, {"box": "preview", "n": 3}, {"box": "apply", "n": 4}]},
+  {"out": "ci-tools-ai-ask", "src": "c5-tools-export/07-ai-typing-74.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "ask", "n": 1}]},
+  {"out": "ci-tools-ai-plan", "src": "c5-tools-export/08-ai-plan.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "plan", "n": 1}, {"box": "runAi", "n": 2}]},
+  {"out": "ci-tools-results", "src": "c5-tools-export/10-tools-results.png"},
+
+  {"out": "ci-export-button", "src": "c5-tools-export/11-export-button.png", "crop": [0, 56, 1010, 844], "marks": [{"box": "exportButton", "n": 1}]},
+  {"out": "ci-export-dialog", "src": "c5-tools-export/12-export-dialog.png", "crop": [520, 232, 556, 482]}
+]

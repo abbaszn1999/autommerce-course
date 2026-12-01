@@ -1,0 +1,309 @@
+{
+ "stage": "l2-agent",
+ "video": "captures/course/l2-agent/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 434.614,
+ "frames": 21653,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 0.98,
+   "type": "move",
+   "name": "mode-enrich",
+   "box": {
+    "x": 404,
+    "y": 61,
+    "w": 73,
+    "h": 29
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 1.782,
+   "type": "click",
+   "name": "mode-enrich",
+   "box": {
+    "x": 404,
+    "y": 61,
+    "w": 73,
+    "h": 29
+   },
+   "x": 440.5,
+   "y": 75.5
+  },
+  {
+   "t": 3.899,
+   "type": "move",
+   "name": "open",
+   "box": {
+    "x": 3,
+    "y": 417,
+    "w": 46,
+    "h": 165
+   },
+   "from": {
+    "x": 440.5,
+    "y": 75.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 4.697,
+   "type": "click",
+   "name": "open",
+   "box": {
+    "x": 3,
+    "y": 417,
+    "w": 46,
+    "h": 165
+   },
+   "x": 26,
+   "y": 499.5
+  },
+  {
+   "t": 6.616,
+   "type": "mark",
+   "name": "opened"
+  },
+  {
+   "t": 6.616,
+   "type": "spot",
+   "name": "pane",
+   "box": {
+    "x": 0,
+    "y": 100,
+    "w": 440,
+    "h": 800
+   }
+  },
+  {
+   "t": 8.739,
+   "type": "move",
+   "name": "composer",
+   "box": {
+    "x": 12,
+    "y": 757,
+    "w": 414,
+    "h": 64
+   },
+   "from": {
+    "x": 26,
+    "y": 499.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 9.539,
+   "type": "click",
+   "name": "composer",
+   "box": {
+    "x": 12,
+    "y": 757,
+    "w": 414,
+    "h": 64
+   },
+   "x": 219,
+   "y": 789
+  },
+  {
+   "t": 9.972,
+   "type": "type",
+   "name": "request",
+   "box": {
+    "x": 12,
+    "y": 757,
+    "w": 414,
+    "h": 64
+   },
+   "chars": "Finish the last three products like the first five: title, description, FAQ, specifications and key selling points. Tell me the cost first."
+  },
+  {
+   "t": 16.138,
+   "type": "typed",
+   "name": "request"
+  },
+  {
+   "t": 16.217,
+   "type": "move",
+   "name": "send",
+   "box": {
+    "x": 386,
+    "y": 825,
+    "w": 32,
+    "h": 32
+   },
+   "from": {
+    "x": 219,
+    "y": 789
+   },
+   "ms": 650
+  },
+  {
+   "t": 17.007,
+   "type": "click",
+   "name": "send",
+   "box": {
+    "x": 386,
+    "y": 825,
+    "w": 32,
+    "h": 32
+   },
+   "x": 402,
+   "y": 841
+  },
+  {
+   "t": 17.384,
+   "type": "mark",
+   "name": "sent"
+  },
+  {
+   "t": 54.263,
+   "type": "mark",
+   "name": "plan"
+  },
+  {
+   "t": 56.554,
+   "type": "move",
+   "name": "composer-2",
+   "box": {
+    "x": 12,
+    "y": 757,
+    "w": 414,
+    "h": 64
+   },
+   "from": {
+    "x": 402,
+    "y": 841
+   },
+   "ms": 650
+  },
+  {
+   "t": 57.347,
+   "type": "click",
+   "name": "composer-2",
+   "box": {
+    "x": 12,
+    "y": 757,
+    "w": 414,
+    "h": 64
+   },
+   "x": 219,
+   "y": 789
+  },
+  {
+   "t": 57.738,
+   "type": "type",
+   "name": "go-ahead",
+   "box": {
+    "x": 12,
+    "y": 757,
+    "w": 414,
+    "h": 64
+   },
+   "chars": "Full, go ahead."
+  },
+  {
+   "t": 58.69,
+   "type": "typed",
+   "name": "go-ahead"
+  },
+  {
+   "t": 58.69,
+   "type": "mark",
+   "name": "send-2"
+  },
+  {
+   "t": 59.082,
+   "type": "mark",
+   "name": "approved"
+  },
+  {
+   "t": 59.148,
+   "type": "mark",
+   "name": "working"
+  },
+  {
+   "t": 63.221,
+   "type": "spot",
+   "name": "take",
+   "box": {
+    "x": 1032,
+    "y": 486,
+    "w": 104,
+    "h": 28
+   }
+  },
+  {
+   "t": 63.705,
+   "type": "move",
+   "name": "take-hover",
+   "box": {
+    "x": 1032,
+    "y": 486,
+    "w": 104,
+    "h": 28
+   },
+   "from": {
+    "x": 219,
+    "y": 789
+   },
+   "ms": 650
+  },
+  {
+   "t": 67.148,
+   "type": "move",
+   "name": "away",
+   "box": {
+    "x": 877,
+    "y": 584,
+    "w": 135,
+    "h": 16
+   },
+   "from": {
+    "x": 1084,
+    "y": 500
+   },
+   "ms": 650
+  },
+  {
+   "t": 426.976,
+   "type": "mark",
+   "name": "done"
+  },
+  {
+   "t": 428.956,
+   "type": "mark",
+   "name": "show:enrich:titleTag"
+  },
+  {
+   "t": 430.794,
+   "type": "mark",
+   "name": "shown:enrich:titleTag"
+  },
+  {
+   "t": 430.794,
+   "type": "spot",
+   "name": "col:enrich:titleTag",
+   "box": {
+    "x": 475,
+    "y": 141,
+    "w": 200,
+    "h": 36
+   }
+  },
+  {
+   "t": 434.614,
+   "type": "end"
+  }
+ ]
+}

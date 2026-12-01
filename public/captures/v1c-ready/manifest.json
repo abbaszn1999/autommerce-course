@@ -1,0 +1,36 @@
+{
+  "stage": "v1c-ready",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "ready",
+      "file": "captures/v1c-ready/01-ready.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/image-classify/new",
+      "boxes": {
+        "run": {
+          "x": 1404,
+          "y": 860,
+          "w": 139,
+          "h": 40
+        },
+        "grid": {
+          "x": 256,
+          "y": -133,
+          "w": 1304,
+          "h": 956
+        },
+        "count": {
+          "x": 273,
+          "y": 872,
+          "w": 109,
+          "h": 16
+        }
+      },
+      "note": ""
+    }
+  ]
+}

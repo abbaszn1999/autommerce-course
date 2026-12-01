@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+capture/.auth/
+out/
+qa/*
+!qa/*.py
+!qa/course/
+qa/course/*
+!qa/course/*.mjs
+!qa/course/*.py
+capture/course/.tmp/
+capture/course/.frames/
+capture/files/*
+!capture/files/course/
+public/captures/course/_test-recorder/
+.env*
+*.log

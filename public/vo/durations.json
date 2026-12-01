@@ -1,0 +1,542 @@
+{
+  "dashboard": {
+    "hash": "6bf40aa94a91",
+    "seconds": 6.85
+  },
+  "replaces": {
+    "hash": "fcff28335fc1",
+    "seconds": 8.8
+  },
+  "problem": {
+    "hash": "a96944a1bf70",
+    "seconds": 10.85
+  },
+  "categories": {
+    "hash": "04a58df9802f",
+    "seconds": 5.6
+  },
+  "feed": {
+    "hash": "f6a29771ad66",
+    "seconds": 5.9
+  },
+  "products": {
+    "hash": "308f5d810852",
+    "seconds": 10.55
+  },
+  "ci-page": {
+    "hash": "88c60a7b92de",
+    "seconds": 6.05
+  },
+  "ch1": {
+    "hash": "ec73b0be7192",
+    "seconds": 3.25
+  },
+  "upload": {
+    "hash": "18a72672b3fd",
+    "seconds": 7.5
+  },
+  "mode": {
+    "hash": "4e98cffe6a18",
+    "seconds": 6.45
+  },
+  "supplier": {
+    "hash": "8ae8eb28ecc4",
+    "seconds": 4.05
+  },
+  "matching": {
+    "hash": "4f9d4062cde8",
+    "seconds": 6.35
+  },
+  "preview": {
+    "hash": "d8d70fbd7e2c",
+    "seconds": 5.4
+  },
+  "review": {
+    "hash": "c1c313849be9",
+    "seconds": 4.75
+  },
+  "new-project": {
+    "hash": "82944049904f",
+    "seconds": 7.4
+  },
+  "validate": {
+    "hash": "009349baa3ed",
+    "seconds": 5.6
+  },
+  "ch2": {
+    "hash": "cf7edff1a72d",
+    "seconds": 2.3
+  },
+  "presets": {
+    "hash": "b6cca02dff81",
+    "seconds": 13.95
+  },
+  "columns": {
+    "hash": "35e1732823d1",
+    "seconds": 7.95
+  },
+  "instruct": {
+    "hash": "0b21376c2b4e",
+    "seconds": 14.6
+  },
+  "reveal": {
+    "hash": "47fd69d7551f",
+    "seconds": 12.5
+  },
+  "new-existing": {
+    "hash": "dbe9bb9e1ad4",
+    "seconds": 15.75
+  },
+  "sources": {
+    "hash": "8db3ee622cdb",
+    "seconds": 14.6
+  },
+  "settings": {
+    "hash": "2471c7521f63",
+    "seconds": 9.95
+  },
+  "run": {
+    "hash": "5ba6bcfd3a20",
+    "seconds": 6.3
+  },
+  "results": {
+    "hash": "074fc94d478a",
+    "seconds": 10.65
+  },
+  "row": {
+    "hash": "9cd138bfe30e",
+    "seconds": 6.65
+  },
+  "ch3": {
+    "hash": "6c2f4d942b92",
+    "seconds": 2.15
+  },
+  "split": {
+    "hash": "0ca528626522",
+    "seconds": 11.4
+  },
+  "categorize-run": {
+    "hash": "a6c40d242074",
+    "seconds": 6.05
+  },
+  "categorize-results": {
+    "hash": "66c1a87cdd25",
+    "seconds": 8.6
+  },
+  "ch4": {
+    "hash": "01b62a6aaaf2",
+    "seconds": 3.4
+  },
+  "tools": {
+    "hash": "ab1bd4324f5b",
+    "seconds": 3.9
+  },
+  "finder": {
+    "hash": "011c0b17a2fd",
+    "seconds": 8.3
+  },
+  "finder-sources": {
+    "hash": "dcf232a3d3fb",
+    "seconds": 12.3
+  },
+  "finder-images": {
+    "hash": "4dc95eecee85",
+    "seconds": 10.85
+  },
+  "finder-results": {
+    "hash": "690be0e5a5cb",
+    "seconds": 8.2
+  },
+  "lens": {
+    "hash": "d1c0622f706e",
+    "seconds": 10.8
+  },
+  "lens-run": {
+    "hash": "fa081966a20a",
+    "seconds": 9.05
+  },
+  "protip": {
+    "hash": "74d345ad8a4d",
+    "seconds": 9.55
+  },
+  "protip-2": {
+    "hash": "38ccaee74811",
+    "seconds": 14.7
+  },
+  "custom": {
+    "hash": "19aaa2841150",
+    "seconds": 15.6
+  },
+  "tools-math": {
+    "hash": "55783e9cd1c2",
+    "seconds": 13.85
+  },
+  "tools-ai": {
+    "hash": "94411327ed9d",
+    "seconds": 6.95
+  },
+  "ch5": {
+    "hash": "e5bf7bba3736",
+    "seconds": 2.85
+  },
+  "outro": {
+    "hash": "d26d2e22cf4f",
+    "seconds": 12.9
+  },
+  "ch6": {
+    "hash": "d96162e44a0f",
+    "seconds": 2.55
+  },
+  "export": {
+    "hash": "d16a970919e9",
+    "seconds": 5.4
+  },
+  "categorize": {
+    "hash": "55e8e4cd9df3",
+    "seconds": 10.9
+  },
+  "custom-result": {
+    "hash": "7724ea438999",
+    "seconds": 6.55
+  },
+  "faq-popup": {
+    "hash": "8c81a7518399",
+    "seconds": 6.2
+  },
+  "html-preview": {
+    "hash": "9e058c2d58ad",
+    "seconds": 12
+  },
+  "html-instruct": {
+    "hash": "a8018e28c969",
+    "seconds": 12.05
+  },
+  "l2-ch1": {
+    "hash": "8d2c56d9817e",
+    "seconds": 2.85
+  },
+  "l2-problem": {
+    "hash": "2dcfe6c5d099",
+    "seconds": 11.35
+  },
+  "l2-reveal": {
+    "hash": "bfe7588ba821",
+    "seconds": 9.5
+  },
+  "l2-classify-new": {
+    "hash": "bee8133008d3",
+    "seconds": 13.25
+  },
+  "l2-classify-run": {
+    "hash": "0813bfcfe742",
+    "seconds": 6.15
+  },
+  "l2-classify-drop": {
+    "hash": "933ce37918e2",
+    "seconds": 8.6
+  },
+  "l2-classify-result": {
+    "hash": "bbcd59e9622d",
+    "seconds": 10.1
+  },
+  "l2-ch2": {
+    "hash": "0aaaf6278648",
+    "seconds": 2.55
+  },
+  "l2-classify-export": {
+    "hash": "1b1e23c0c41a",
+    "seconds": 10.85
+  },
+  "l2-gallery-create": {
+    "hash": "8fde303f2f93",
+    "seconds": 7.2
+  },
+  "l2-gallery-advanced": {
+    "hash": "e82bb786eaa8",
+    "seconds": 6.65
+  },
+  "l2-gallery-main": {
+    "hash": "543a983ce529",
+    "seconds": 5.4
+  },
+  "l2-gallery-run": {
+    "hash": "cf76979f5881",
+    "seconds": 5.6
+  },
+  "l2-gallery-results": {
+    "hash": "88b356505263",
+    "seconds": 4.6
+  },
+  "l2-gallery-scraping": {
+    "hash": "921f0c31a761",
+    "seconds": 15.65
+  },
+  "l2-gallery-generate": {
+    "hash": "697f5666e75d",
+    "seconds": 9.15
+  },
+  "l2-gallery-gen-run": {
+    "hash": "bc5fe7061eb0",
+    "seconds": 3.25
+  },
+  "l2-gallery-brand": {
+    "hash": "b7ba16bb33cb",
+    "seconds": 5.9
+  },
+  "l2-gallery-scene": {
+    "hash": "0c608f4b4d06",
+    "seconds": 8.6
+  },
+  "l2-gallery-gen-result": {
+    "hash": "71710ab6e599",
+    "seconds": 6.2
+  },
+  "l2-ch3": {
+    "hash": "d4f50bfaf33e",
+    "seconds": 2.9
+  },
+  "l2-viz-open": {
+    "hash": "b32df3c51842",
+    "seconds": 4.55
+  },
+  "l2-viz-intro": {
+    "hash": "057383ff509c",
+    "seconds": 16.5
+  },
+  "l2-viz-settings": {
+    "hash": "ff91ac360e31",
+    "seconds": 7.5
+  },
+  "l2-viz-layout": {
+    "hash": "0480933aa57a",
+    "seconds": 7.45
+  },
+  "l2-viz-showcase-layout": {
+    "hash": "e33a755a3384",
+    "seconds": 9.35
+  },
+  "l2-viz-run": {
+    "hash": "12c8912bcdfd",
+    "seconds": 3.5
+  },
+  "l2-viz-instruct": {
+    "hash": "83706cac2331",
+    "seconds": 4.25
+  },
+  "l2-viz-eye": {
+    "hash": "04613385870f",
+    "seconds": 3.5
+  },
+  "l2-viz-robot": {
+    "hash": "595e9fc09954",
+    "seconds": 7.25
+  },
+  "l2-viz-kitchen": {
+    "hash": "540022edf0fb",
+    "seconds": 4.7
+  },
+  "l2-outro": {
+    "hash": "8e8284f9dbbd",
+    "seconds": 8.85
+  },
+  "l3-ch1": {
+    "hash": "5073ffb9ba28",
+    "seconds": 2.8
+  },
+  "l3-reveal": {
+    "hash": "3aaa582e2085",
+    "seconds": 13.2
+  },
+  "l3-map": {
+    "hash": "18a48867373f",
+    "seconds": 19.45
+  },
+  "l3-nav": {
+    "hash": "0f8c31599217",
+    "seconds": 5.35
+  },
+  "l3-projects": {
+    "hash": "42e53b450609",
+    "seconds": 9.4
+  },
+  "l3-niches": {
+    "hash": "ad750ae2e6be",
+    "seconds": 12.9
+  },
+  "l3-threshold": {
+    "hash": "0e7a688a090f",
+    "seconds": 5.1
+  },
+  "l3-seeds": {
+    "hash": "7682f68d14c3",
+    "seconds": 9.4
+  },
+  "l3-tip": {
+    "hash": "bbe65e9db1d0",
+    "seconds": 12
+  },
+  "l3-seeds-sample": {
+    "hash": "b7f2d5652144",
+    "seconds": 8.95
+  },
+  "l3-seeds-total": {
+    "hash": "5bff21fefef4",
+    "seconds": 7.6
+  },
+  "l3-ch2": {
+    "hash": "2b01fe4b934f",
+    "seconds": 3.5
+  },
+  "l3-extract": {
+    "hash": "70fc64055d34",
+    "seconds": 9.5
+  },
+  "l3-classify": {
+    "hash": "c8cffee22801",
+    "seconds": 7.9
+  },
+  "l3-informational": {
+    "hash": "93a2b49f6782",
+    "seconds": 4.85
+  },
+  "l3-excluded": {
+    "hash": "3f4e9bb41289",
+    "seconds": 4.3
+  },
+  "l3-clean": {
+    "hash": "ced0a83c4033",
+    "seconds": 8.25
+  },
+  "l3-collections": {
+    "hash": "654b59046ed2",
+    "seconds": 15.2
+  },
+  "l3-matched": {
+    "hash": "dd5de5ee9a79",
+    "seconds": 5.15
+  },
+  "l3-duplicate": {
+    "hash": "56a0d5beb524",
+    "seconds": 7.95
+  },
+  "l3-proposal": {
+    "hash": "988b7227144f",
+    "seconds": 11.55
+  },
+  "l3-promo": {
+    "hash": "4eed81e0eaff",
+    "seconds": 13.3
+  },
+  "l3-forecast": {
+    "hash": "886b7b11691e",
+    "seconds": 15.85
+  },
+  "l3-push": {
+    "hash": "31bef295a8a9",
+    "seconds": 6.05
+  },
+  "l3-ch3": {
+    "hash": "4c821600705c",
+    "seconds": 3.2
+  },
+  "l3-instruct": {
+    "hash": "d561ebc8ba67",
+    "seconds": 3.6
+  },
+  "l3-seeds-select": {
+    "hash": "61372c497b02",
+    "seconds": 12.7
+  },
+  "l3-links": {
+    "hash": "b973ccef237c",
+    "seconds": 10.05
+  },
+  "l3-preview": {
+    "hash": "e1a9d29ff74b",
+    "seconds": 9.9
+  },
+  "l3-strategy": {
+    "hash": "a12e7fe50070",
+    "seconds": 13.35
+  },
+  "l3-catalog": {
+    "hash": "23e28fb7dd92",
+    "seconds": 15.95
+  },
+  "l3-customize": {
+    "hash": "48a0f8462793",
+    "seconds": 11.55
+  },
+  "l3-ch4": {
+    "hash": "15caae332281",
+    "seconds": 2.65
+  },
+  "l3-sync": {
+    "hash": "14987c597c6b",
+    "seconds": 13.6
+  },
+  "l3-wallet": {
+    "hash": "edd53894e49a",
+    "seconds": 11.55
+  },
+  "l3-outro": {
+    "hash": "ec992650ce44",
+    "seconds": 12.85
+  },
+  "l3-faq": {
+    "hash": "7c96c9710eee",
+    "seconds": 4.4
+  },
+  "l3-onpage": {
+    "hash": "99519f751b06",
+    "seconds": 9.65
+  },
+  "l3-article": {
+    "hash": "37ccc5645c73",
+    "seconds": 14.1
+  },
+  "os-hook": {
+    "hash": "581d4faf8bbe",
+    "seconds": 4.5
+  },
+  "os-ci-intro": {
+    "hash": "a9513b63c62f",
+    "seconds": 7.1
+  },
+  "os-reveal": {
+    "hash": "b24e4682671d",
+    "seconds": 11.15
+  },
+  "os-burn": {
+    "hash": "819f0acf5954",
+    "seconds": 12.5
+  },
+  "os-vi-studio": {
+    "hash": "077fdf43fafe",
+    "seconds": 10.05
+  },
+  "os-vi-story": {
+    "hash": "23ccd4c769ad",
+    "seconds": 7.8
+  },
+  "os-ge-discover": {
+    "hash": "0023b64eaaa7",
+    "seconds": 10.75
+  },
+  "os-ci-magic": {
+    "hash": "d6ff2430c78e",
+    "seconds": 15
+  },
+  "os-ge-rank": {
+    "hash": "d70fda4c3646",
+    "seconds": 12.95
+  },
+  "os-outro": {
+    "hash": "b772b4d726f7",
+    "seconds": 8.7
+  },
+  "os-agents": {
+    "hash": "51686cf6efe6",
+    "seconds": 13.7
+  }
+}

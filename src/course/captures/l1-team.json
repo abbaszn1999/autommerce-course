@@ -1,0 +1,193 @@
+{
+ "stage": "l1-team",
+ "video": "captures/course/l1-team/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 18.933,
+ "frames": 152,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 1.248,
+   "type": "move",
+   "name": "invite",
+   "box": {
+    "x": 1419,
+    "y": 196,
+    "w": 121,
+    "h": 36
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 2.057,
+   "type": "click",
+   "name": "invite",
+   "box": {
+    "x": 1419,
+    "y": 196,
+    "w": 121,
+    "h": 36
+   },
+   "x": 1479.5,
+   "y": 214
+  },
+  {
+   "t": 3.232,
+   "type": "spot",
+   "name": "invite-form",
+   "box": {
+    "x": 308,
+    "y": 376,
+    "w": 1232,
+    "h": 174
+   }
+  },
+  {
+   "t": 3.254,
+   "type": "move",
+   "name": "email",
+   "box": {
+    "x": 329,
+    "y": 488,
+    "w": 903,
+    "h": 40
+   },
+   "from": {
+    "x": 1479.5,
+    "y": 214
+   },
+   "ms": 650
+  },
+  {
+   "t": 4.057,
+   "type": "click",
+   "name": "email",
+   "box": {
+    "x": 329,
+    "y": 488,
+    "w": 903,
+    "h": 40
+   },
+   "x": 780.5,
+   "y": 508
+  },
+  {
+   "t": 4.429,
+   "type": "type",
+   "name": "email",
+   "box": {
+    "x": 329,
+    "y": 488,
+    "w": 903,
+    "h": 40
+   },
+   "chars": "sara@example.com"
+  },
+  {
+   "t": 5.688,
+   "type": "typed",
+   "name": "email"
+  },
+  {
+   "t": 5.706,
+   "type": "move",
+   "name": "role",
+   "box": {
+    "x": 1244,
+    "y": 488,
+    "w": 144,
+    "h": 40
+   },
+   "from": {
+    "x": 780.5,
+    "y": 508
+   },
+   "ms": 650
+  },
+  {
+   "t": 6.376,
+   "type": "click",
+   "name": "role",
+   "box": {
+    "x": 1244,
+    "y": 488,
+    "w": 144,
+    "h": 40
+   },
+   "x": 1316,
+   "y": 508
+  },
+  {
+   "t": 6.763,
+   "type": "move",
+   "name": "send",
+   "box": {
+    "x": 1400,
+    "y": 488,
+    "w": 119,
+    "h": 40
+   },
+   "from": {
+    "x": 1316,
+    "y": 508
+   },
+   "ms": 650
+  },
+  {
+   "t": 9.636,
+   "type": "mark",
+   "name": "to-roles"
+  },
+  {
+   "t": 10.337,
+   "type": "mark",
+   "name": "roles"
+  },
+  {
+   "t": 10.337,
+   "type": "spot",
+   "name": "roles",
+   "box": {
+    "x": 308,
+    "y": 409,
+    "w": 1232,
+    "h": 627
+   }
+  },
+  {
+   "t": 10.367,
+   "type": "move",
+   "name": "roles",
+   "box": {
+    "x": 377,
+    "y": 426,
+    "w": 232,
+    "h": 20
+   },
+   "from": {
+    "x": 900,
+    "y": 600
+   },
+   "ms": 650
+  },
+  {
+   "t": 13.956,
+   "type": "mark",
+   "name": "roles-more"
+  },
+  {
+   "t": 18.933,
+   "type": "end"
+  }
+ ]
+}

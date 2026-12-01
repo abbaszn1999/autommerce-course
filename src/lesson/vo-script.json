@@ -1,0 +1,547 @@
+{
+  "voice": "cedar",
+  "instructions": "Voice: a warm, confident, premium product-demo narrator for a B2B SaaS. Pace: calm, clear and steady, slightly upbeat, with natural short pauses at commas and full stops. Tone: trustworthy, helpful and modern; never salesy, never exaggerated. Say the brand name Automerce as 'AW-toh-murss'. Say 'SKU' as 'S-K-U', 'AEO' as 'A-E-O', 'GEO' as 'G-E-O', 'FAQ' as 'F-A-Q', 'PLP' as 'P-L-P', 'URL' as 'U-R-L'.",
+  "cues": [
+    {
+      "id": "problem",
+      "text": "Every product needs data. Titles, descriptions, specs, images, categories and sources. By hand, across thousands of products, that’s weeks."
+    },
+    {
+      "id": "reveal",
+      "text": "Meet Catalog Intelligence. Ask for any column, instruct every one, find the exact item and its images, search by image, and file every product into your own categories."
+    },
+    {
+      "id": "products",
+      "text": "Before you start, two optional tabs. Products is your master catalog. With it, every supplier sheet is split into new items to import, and existing items to update."
+    },
+    {
+      "id": "categories",
+      "text": "And Categories is your store’s own taxonomy, if you want products filed into your own collections."
+    },
+    {
+      "id": "feed",
+      "text": "Together, they feed the system. Every supplier sheet arrives sorted, and ready to enrich."
+    },
+    {
+      "id": "ch1",
+      "text": "Chapter one. Create a project."
+    },
+    {
+      "id": "new-project",
+      "text": "Open Catalog Intelligence, and click New project. Four steps take you from upload to the enrichment tool."
+    },
+    {
+      "id": "mode",
+      "text": "Choose Product enrichment for supplier catalogs, or PLP enrichment for your category pages."
+    },
+    {
+      "id": "upload",
+      "text": "Drop in the supplier sheet, Excel or CSV, exactly as your supplier sent it. The project is named from the file."
+    },
+    {
+      "id": "validate",
+      "text": "Add the supplier and a note for your team, check the rows and columns, and continue."
+    },
+    {
+      "id": "matching",
+      "text": "Step two, matching. Compare the supplier’s product name with the title in your catalog."
+    },
+    {
+      "id": "preview",
+      "text": "Two items already exist, so they’ll be updated. Eight are new, so they’ll be imported."
+    },
+    {
+      "id": "review",
+      "text": "Step three, review. Every change is shown before anything is written. Then continue."
+    },
+    {
+      "id": "split",
+      "text": "Step four, the enrichment tool. At the top are two sheets. New holds the eight items to import. Existing holds the two items to update. Each one is enriched separately."
+    },
+    {
+      "id": "tools",
+      "text": "One sheet, five tools. Let’s take them one by one."
+    },
+    {
+      "id": "ch2",
+      "text": "Chapter two. Enrichment."
+    },
+    {
+      "id": "presets",
+      "text": "At the top are your saved settings, called presets. Once your columns and instructions are set up, save them as a preset. With the next supplier sheet, just load it, and every column and instruction comes back. No setting up twice."
+    },
+    {
+      "id": "columns",
+      "text": "Under AI Output Columns, switch on the columns you need: title tag, product description, specifications, and an FAQ section."
+    },
+    {
+      "id": "instruct",
+      "text": "Every column can have its own custom instruction: the layout, the format, the tone of voice, and what to include or avoid. Here, the description should be a hundred and twenty to a hundred and fifty words, open with the main benefit, and stay clear, with no hype."
+    },
+    {
+      "id": "custom",
+      "text": "And here’s where it gets powerful: add any column you can imagine. Key selling points, a care guide, a gift message, a size note: anything your store needs. Name it, instruct it in plain words, and it’s done, for every product in your sheet."
+    },
+    {
+      "id": "new-existing",
+      "text": "Output columns have two modes. New creates new columns next to your data. Existing improves the columns you already have: pick one, and its values are rewritten in place. Use New for missing data, and Existing to upgrade what's already there."
+    },
+    {
+      "id": "sources",
+      "text": "Next, source columns. Choose from the columns already in your sheet, the ones that identify each product, like the product name, the brand, and the model. The AI researches from them, so it finds the exact product, not a look-alike."
+    },
+    {
+      "id": "settings",
+      "text": "In Settings, choose the output language, and add instructions for all columns: one house style for everything. If a column has its own instruction, that one wins."
+    },
+    {
+      "id": "run",
+      "text": "Now select the rows, and click Enrich. Each row runs on its own, and saves the moment it's done."
+    },
+    {
+      "id": "results",
+      "text": "And here's the result. Clean title tags, rich descriptions, real specifications, and FAQs, written from the messy supplier codes we started with."
+    },
+    {
+      "id": "custom-result",
+      "text": "And there’s the custom column, Key Selling Points, written for every product, exactly as instructed."
+    },
+    {
+      "id": "row",
+      "text": "Open any row for the full picture: the original supplier data on top, and every enriched column below."
+    },
+    {
+      "id": "html-instruct",
+      "text": "Instructions can set the layout, too. Here, the specifications are asked for as one clean HTML table, ready to paste into any CMS. Run that column again, and every row follows."
+    },
+    {
+      "id": "html-preview",
+      "text": "Every HTML cell gets a badge. Open one, and the previewer shows it exactly as your store will: a clean specifications table. Switch to HTML, and the code is ready to import."
+    },
+    {
+      "id": "faq-popup",
+      "text": "And the FAQ column opens as clean question and answer pairs, ready for your product page."
+    },
+    {
+      "id": "ch3",
+      "text": "Chapter three. Categorize."
+    },
+    {
+      "id": "categorize",
+      "text": "Turn on Use my store categories, and every product is filed into the collections from your Categories tab. Then set the maximum categories per product. Here, two."
+    },
+    {
+      "id": "categorize-run",
+      "text": "Add an instruction if you need one, choose the source columns, including the description we just wrote, and run it."
+    },
+    {
+      "id": "categorize-results",
+      "text": "Done in seconds. Headphones into audio, the watch into wearables, the camera into cameras, all in your store's own collections."
+    },
+    {
+      "id": "ch4",
+      "text": "Chapter four. Source and Image Finder."
+    },
+    {
+      "id": "finder",
+      "text": "Supplier data is often weak: no images, no sources, private or unknown brands. This tool finds the exact item on the web."
+    },
+    {
+      "id": "finder-sources",
+      "text": "Switch on Source URLs to find the pages that sell this exact product: the brand's own site, retailers, and suppliers. Use the identifiers as source columns, select the rows, and run it."
+    },
+    {
+      "id": "finder-images",
+      "text": "Then switch to Images. Here's the key: tick the new Source URLs column as a source. The agent opens those pages first, so every photo comes from the right product."
+    },
+    {
+      "id": "finder-results",
+      "text": "Your sheet now has new columns: Source URLs, Image URLs with real product photos, and Image sources, for every product."
+    },
+    {
+      "id": "ch5",
+      "text": "Chapter five. Lens Source Checker."
+    },
+    {
+      "id": "lens",
+      "text": "If your sheet already has product pictures, search by image. Using Google Lens technology, it runs an exact match search, and finds the pages that show the very same item."
+    },
+    {
+      "id": "lens-run",
+      "text": "Pick the picture column, here the images we just found. Select the rows, and run it. The matches land in a new column: Lens founds."
+    },
+    {
+      "id": "protip",
+      "text": "Now, the most important tip. Everything the finders bring back becomes a new column: Source URLs, Image URLs, and Lens founds."
+    },
+    {
+      "id": "protip-2",
+      "text": "Tick those columns as source columns in Enrichment, right next to your identifiers. The AI now writes from real evidence: the exact model, the real specifications from the maker's page, and images that match. That's data accuracy you can publish."
+    },
+    {
+      "id": "ch6",
+      "text": "Chapter six. Sheet Tools."
+    },
+    {
+      "id": "tools-math",
+      "text": "Sheet Tools are smart functions for bulk edits. Pick a column, choose a function, and preview it before you apply. Here, a thirty five percent markup turns cost prices into retail prices across every row."
+    },
+    {
+      "id": "tools-ai",
+      "text": "Or simply describe what you want. Create a URL handle from the title tag, and a new column is built for every product."
+    },
+    {
+      "id": "export",
+      "text": "When you're done, export the selected rows, the new sheet, or the whole file, ready for your store."
+    },
+    {
+      "id": "outro",
+      "text": "That's Catalog Intelligence. Ask for any column, instruct every column, find the exact item, bring back its images, search by image, and file it all into your own store. Every product, ready."
+    },
+    {
+      "id": "l2-problem",
+      "text": "Every product needs great images: a clean main shot, a full gallery, a page that sells. But supplier photos arrive as one big folder, and studio shoots cost a fortune."
+    },
+    {
+      "id": "l2-reveal",
+      "text": "Meet Visual Intelligence. Sort any photo dump by product, fill every gallery, and turn every description into a visual story."
+    },
+    {
+      "id": "l2-ch1",
+      "text": "Chapter one. Image Classification."
+    },
+    {
+      "id": "l2-classify-new",
+      "text": "In Visual Intelligence, open Image Classification and create a project. Name it, and tell the AI how to group, in plain words: use the SKU in the file name, and keep every colour as its own product."
+    },
+    {
+      "id": "l2-classify-drop",
+      "text": "Now drop in your photos. Hundreds of them, up to two hundred per project: some named by SKU, some straight off the camera."
+    },
+    {
+      "id": "l2-classify-run",
+      "text": "Classify. The AI looks at every single photo, and sorts the whole batch in under a minute."
+    },
+    {
+      "id": "l2-classify-result",
+      "text": "One group per product, with its SKU. This SKU has four images, this one has seven. Even the photos named straight off the camera found their product."
+    },
+    {
+      "id": "l2-classify-export",
+      "text": "Export it as CSV, upload it to Catalog Intelligence, and start enrichment. So if all you have is images, start from images: classify them, then enrich them."
+    },
+    {
+      "id": "l2-ch2",
+      "text": "Chapter two. Products Gallery."
+    },
+    {
+      "id": "l2-gallery-create",
+      "text": "Say goodbye to Photoshop and photo studios. Create a gallery project: name it, and upload your product worksheet.",
+      "instructions": "Deliver the first sentence with bright, confident, promotional energy."
+    },
+    {
+      "id": "l2-gallery-main",
+      "text": "Mark the column with the main image, and choose the worksheet columns the agent reads about each product."
+    },
+    {
+      "id": "l2-gallery-scraping",
+      "text": "Scraping is a very precise search. The agent studies each product, then fetches its existing galleries from the internet, for the exact same item only. Set how many images you want, and give it a gallery instruction: prefer the brand's official pages."
+    },
+    {
+      "id": "l2-gallery-advanced",
+      "text": "Advanced settings control the research depth, the source preference, the resolution and the aspect ratio."
+    },
+    {
+      "id": "l2-gallery-run",
+      "text": "Select the products and run. Every gallery is filled in correctly, following your instructions."
+    },
+    {
+      "id": "l2-gallery-results",
+      "text": "The main image, then new gallery angles of the very same product."
+    },
+    {
+      "id": "l2-gallery-generate",
+      "text": "Generate mode is an agentic workflow that creates the gallery images for you. Choose standard or premium, for quality and power, and how many images."
+    },
+    {
+      "id": "l2-gallery-scene",
+      "text": "Instruct it, and upload a scene or a model. For fashion, upload a model, and the model wears your products in every shot."
+    },
+    {
+      "id": "l2-gallery-brand",
+      "text": "Turn on branding and upload your logo and colours, so every image matches your brand identity."
+    },
+    {
+      "id": "l2-gallery-gen-run",
+      "text": "Here, we run it on three products."
+    },
+    {
+      "id": "l2-gallery-gen-result",
+      "text": "New gallery shots, in your scene, in your brand. No studio. No Photoshop.",
+      "instructions": "Deliver this line with bright, confident, promotional energy."
+    },
+    {
+      "id": "l2-ch3",
+      "text": "Chapter three. Products Visualizer."
+    },
+    {
+      "id": "l2-viz-intro",
+      "text": "This one is a game changer. Products Visualizer turns long text descriptions into professional visual storytelling, and that boosts your sales and your conversion rate. Say welcome to Amazon-level visual storytelling, for your store, eBay and every channel.",
+      "instructions": "Deliver this with bright, confident, promotional energy, like a product launch."
+    },
+    {
+      "id": "l2-viz-open",
+      "text": "No new project needed here: we open a toy catalog that's already processed."
+    },
+    {
+      "id": "l2-viz-settings",
+      "text": "Choose the image source and the worksheet columns the AI reads, then the image quality: standard, or premium."
+    },
+    {
+      "id": "l2-viz-layout",
+      "text": "Pick a layout: zigzag, feature grid, carousel and more, and switch from the structure to a preview with images."
+    },
+    {
+      "id": "l2-viz-showcase-layout",
+      "text": "Showcase is the most advanced: a hero scene, the product card, highlights, and a swipeable gallery. Then set the number of images, and a theme."
+    },
+    {
+      "id": "l2-viz-instruct",
+      "text": "Add a custom instruction for tone and SEO keywords, and your branding."
+    },
+    {
+      "id": "l2-viz-run",
+      "text": "Select up to three samples, and generate."
+    },
+    {
+      "id": "l2-viz-eye",
+      "text": "Now the showcase. Open the eye on a product."
+    },
+    {
+      "id": "l2-viz-robot",
+      "text": "A hero scene, with the product card on top. Scroll down for the story, then swipe through the carousel."
+    },
+    {
+      "id": "l2-viz-kitchen",
+      "text": "Every product gets a page like this, ready to copy into your store as HTML."
+    },
+    {
+      "id": "l2-outro",
+      "text": "Classify your photos. Fill every gallery. Turn every description into a story that sells. That's Visual Intelligence."
+    },
+    {
+      "id": "l3-promo",
+      "text": "Right now, millions of shoppers are typing exactly what they want into Google. Long, specific searches. Enter. Enter. Enter. And every single time, one page built for that exact search ranks number one. Yours.",
+      "instructions": "Deliver this as a cinematic promo: bright, confident energy, with short punchy beats on 'Enter. Enter. Enter.' and a proud final 'Yours.'"
+    },
+    {
+      "id": "l3-reveal",
+      "text": "Meet the Growth Engine: the real game changer for any online store. It finds every search in your niche, builds a page for each one, and makes it rank. Massive new traffic, and a whole new sales funnel.",
+      "instructions": "Deliver with bright, confident, promotional energy."
+    },
+    {
+      "id": "l3-map",
+      "text": "It's a big system, so let's make it simple. Seven steps. Steps one to three decide what you'll dominate. Four and five pull every search and turn it into collections. Six and seven make those pages rank, with SEO, internal links and content. Plus three tools around it: Customize, Growth Sync and Wallet."
+    },
+    {
+      "id": "l3-ch1",
+      "text": "Chapter one. Discover what to dominate."
+    },
+    {
+      "id": "l3-nav",
+      "text": "The Growth Engine lives here in the sidebar, and everything starts in Market research."
+    },
+    {
+      "id": "l3-projects",
+      "text": "Your projects sit on the right: switch between them, or start a new one. We'll open test, a project that has already run all seven steps, and walk through every tab."
+    },
+    {
+      "id": "l3-niches",
+      "text": "Step one, Niches. The research agent reads your website, its navigation, categories and taxonomy, and tells you what you sell at the parent level. Here, Consumer Electronics. You can discuss it with the agent on the left."
+    },
+    {
+      "id": "l3-catalog",
+      "text": "Step two, Catalog. Under each niche, the agent maps your categories, subcategories, brands and collections, with their product counts. This is where you choose what to dominate: the page that should rank first for every long-tail search in your market."
+    },
+    {
+      "id": "l3-threshold",
+      "text": "To dominate, a page needs depth: by default, at least one hundred products."
+    },
+    {
+      "id": "l3-tip",
+      "text": "And read this tip before you select. Don't pick a whole niche: go narrow. A subcategory has one clear search intent, so you dominate it much faster. You can select several at once."
+    },
+    {
+      "id": "l3-seeds",
+      "text": "Step three, Seed terms. For everything you selected, the agent builds broad seed terms: the entry keywords that every related search contains."
+    },
+    {
+      "id": "l3-seeds-select",
+      "text": "Tick a whole family, or a single term, and analyse. For your target market, here the United States in English, you see how many raw keywords sit behind each term, their search volume, and the price to extract them."
+    },
+    {
+      "id": "l3-seeds-sample",
+      "text": "Open a row for a sample of what it returns. Chargers and cables: one hundred and twenty-five keywords, for seventy-five cents."
+    },
+    {
+      "id": "l3-seeds-total",
+      "text": "The total sits at the bottom: two hundred and sixty-two keywords, one dollar fifty-seven. These are the terms we'll dominate."
+    },
+    {
+      "id": "l3-ch2",
+      "text": "Chapter two. Turn every search into a collection."
+    },
+    {
+      "id": "l3-extract",
+      "text": "Step four, Extract. The engine pulls every raw keyword behind your seeds: the real terms people type into Google, each with its volume and difficulty."
+    },
+    {
+      "id": "l3-classify",
+      "text": "Then AI sorts every term by intent. Suitable for categories: shoppers ready to buy. Each one can become a collection page."
+    },
+    {
+      "id": "l3-informational",
+      "text": "Informational: people who want to learn. These become articles in step seven."
+    },
+    {
+      "id": "l3-excluded",
+      "text": "And excluded: terms outside your niche, each with its reason."
+    },
+    {
+      "id": "l3-clean",
+      "text": "Same-intent duplicates are cleaned out, keeping the strongest wording. Filter by word count, volume and difficulty, or download everything as a CSV."
+    },
+    {
+      "id": "l3-collections",
+      "text": "Step five, Collections. Every suitable term becomes a proposed collection. To fill it, the engine turns your products and the search into vectors, shortlists the closest matches, and an AI check keeps only the products that truly belong."
+    },
+    {
+      "id": "l3-matched",
+      "text": "Open matched products: every product, its match score, and why it's in."
+    },
+    {
+      "id": "l3-duplicate",
+      "text": "Then a duplicate check compares every proposal with the collections already live on your store, so you never build a page you already have."
+    },
+    {
+      "id": "l3-proposal",
+      "text": "Select your collections, and open the proposal. It's live: collections selected, monthly search volume, difficulty, and the cost to publish: five dollars per collection."
+    },
+    {
+      "id": "l3-forecast",
+      "text": "Add your average order value and conversion rate, and it projects your monthly sales if you capture five, twelve or twenty-five percent of that search. This test store is tiny. On a real niche, with tens of thousands of searches, the same maths changes everything."
+    },
+    {
+      "id": "l3-push",
+      "text": "Then push to store: the new collections go live on your website, filled with the matched products."
+    },
+    {
+      "id": "l3-ch3",
+      "text": "Chapter three. Make every page rank."
+    },
+    {
+      "id": "l3-onpage",
+      "text": "Step six, On-page. For every collection you pushed, the engine writes the SEO title, the meta description, the collection description and the FAQ."
+    },
+    {
+      "id": "l3-instruct",
+      "text": "Click the sparkle on any column to give it your own instruction."
+    },
+    {
+      "id": "l3-faq",
+      "text": "Here are the FAQs: written for shoppers, and for Google's rich results."
+    },
+    {
+      "id": "l3-links",
+      "text": "And the internal links: related collections, found by vector similarity, so link equity stays inside your category hub. A recommendation engine between your new pages."
+    },
+    {
+      "id": "l3-preview",
+      "text": "Preview the page: the FAQ above the products, related links below. One small snippet installs them in your theme. Then sync SEO to store."
+    },
+    {
+      "id": "l3-strategy",
+      "text": "Step seven, Content strategy. The informational searches become a content plan: guides, comparisons and FAQ hubs, with volume, difficulty and priority. Each article links out to your new collections."
+    },
+    {
+      "id": "l3-article",
+      "text": "Every article is written for you: SEO title, description, featured image, and the full body, linking back to your collections. That builds topical authority, so the new pages climb faster. Then schedule it straight to your blog."
+    },
+    {
+      "id": "l3-customize",
+      "text": "In Customize, style how the FAQ and the internal links look on your collection pages: dividers, cards or an accent bar; image tiles, pills or circles. Then save."
+    },
+    {
+      "id": "l3-ch4",
+      "text": "Chapter four. Keep it growing."
+    },
+    {
+      "id": "l3-sync",
+      "text": "Growth Sync keeps your collections alive. Create a rule: watch your store collections, pick the project, and every new product added from now on is classified into the collections you built, automatically, every twenty-four hours."
+    },
+    {
+      "id": "l3-wallet",
+      "text": "And the Wallet funds it all. Top up your balance, funds never expire, and you pay only for what you run: six dollars per thousand keywords extracted, and five dollars per collection published."
+    },
+    {
+      "id": "l3-outro",
+      "text": "That's the Growth Engine. Discover your niche. Pull every search. Build a collection for each one. Optimise it, link it, and write the content around it. Every term typed, you're number one.",
+      "instructions": "Finish with warm, confident, promotional energy."
+    },
+    {
+      "id": "os-hook",
+      "instructions": "Bold, punchy Apple-keynote commercial opening. Crisp pause after 'online store', then land 'six different teams' with sharp conviction.",
+      "text": "Running an online store shouldn't take six different teams."
+    },
+    {
+      "id": "os-burn",
+      "instructions": "High-voltage commercial pacing. Hit each role cleanly on a beat, emphasize 'twenty-five thousand dollars a month, gone', then deliver 'Say goodbye to all of them' with decisive power.",
+      "text": "Data entry. SEO agencies. Content writers. Photo studios. Scrapers and PIM tools. Over twenty-five thousand dollars a month, gone. Say goodbye to all of them."
+    },
+    {
+      "id": "os-reveal",
+      "instructions": "Triumphant flagship product reveal. Let 'Welcome to Autommerce OS' ring out with authority and excitement.",
+      "text": "Welcome to Autommerce OS. The all-in-one AI e-commerce operating system. Five specialized intelligence engines sharing one catalog, one store, and one memory."
+    },
+    {
+      "id": "os-ci-intro",
+      "instructions": "Energetic, fast-moving product showcase.",
+      "text": "First: Catalog Intelligence. Drop in any messy supplier spreadsheet, and auto-match every product in seconds."
+    },
+    {
+      "id": "os-ci-magic",
+      "instructions": "Confident, rhythmic delivery. Punch 'Ask for any column. Instruct any column', then build momentum through the capabilities and land 'one hundred percent data accuracy' with weight.",
+      "text": "Ask for any column. Instruct any column in plain English. It finds official sources, pulls product images, runs Google Lens, categorizes your taxonomy, and writes specs and FAQs with one hundred percent data accuracy."
+    },
+    {
+      "id": "os-vi-studio",
+      "instructions": "Crisp, sleek creative-studio energy.",
+      "text": "Second: Visual Intelligence. Drop raw supplier photos to match every SKU, then scrape or generate full studio and lifestyle galleries automatically."
+    },
+    {
+      "id": "os-vi-story",
+      "instructions": "Polished, showcase tone.",
+      "text": "And with Products Visualizer, turn any row into rich A-plus visual storytelling sections, ready to embed on your storefront."
+    },
+    {
+      "id": "os-ge-discover",
+      "instructions": "Driving, momentum-filled SaaS promo voice.",
+      "text": "Third: the Growth Engine. It reads your niches and catalog, extracts tens of thousands of real buyer searches, and builds vector-matched collections with an instant revenue forecast."
+    },
+    {
+      "id": "os-ge-rank",
+      "instructions": "High-impact crescendo. Emphasize 'number one for every long-tail query' and hit 'Google SEO, AEO, and GEO' distinctly.",
+      "text": "Every page gets SEO copy, FAQs, internal links, and authority articles—ranking you number one for every long-tail query on Google SEO, AEO, and GEO."
+    },
+    {
+      "id": "os-agents",
+      "instructions": "Fast, articulate, commanding.",
+      "text": "Plus Store Assistant to audit, transform, and sync your catalog by chat, Website Restructure to rebuild your header and mega-menu live, and Growth Sync running every twenty-four hours."
+    },
+    {
+      "id": "os-outro",
+      "instructions": "Grand finale commercial close. Confident, memorable, leaving a brief pause before 'Welcome to Autommerce OS'.",
+      "text": "One operating system. Twenty-five thousand dollars saved every month. Say goodbye to busywork. Welcome to Autommerce OS."
+    }
+  ]
+}

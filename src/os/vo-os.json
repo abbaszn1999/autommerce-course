@@ -1,0 +1,24 @@
+{
+  "voice": "cedar",
+  "instructions": "You are a world-class commercial voice-over artist recording a premium tech launch ad, in the style of Apple and Stripe product films. Confident, warm and energetic, with crisp consonants and a clear, modern American delivery. Short, punchy phrases with natural micro-pauses between them. Never rushed, never sing-song, never salesy.",
+  "cues": [
+    { "id": "os2-hook", "text": "Running an online store shouldn't take six teams.", "instructions": "Open strong and intrigued. Slight lift on 'six teams'." },
+    { "id": "os2-cost", "text": "Or twenty-five thousand dollars a month.", "instructions": "Dry, knowing, a touch incredulous." },
+    { "id": "os2-bye", "text": "Say goodbye.", "instructions": "Low, calm and decisive, like a trailer line before the drop." },
+    { "id": "os2-meet", "text": "Meet Autommerce OS.", "instructions": "Big, proud product reveal, smiling. Pronounce Autommerce as 'Auto-merce', like commerce." },
+    { "id": "os2-tag", "text": "The all-in-one AI operating system for e-commerce.", "instructions": "Clear and confident, land 'operating system' with weight." },
+    { "id": "os2-hub", "text": "Five AI engines. One catalog. One memory.", "instructions": "Rhythmic, three beats, a short pause between each phrase." },
+    { "id": "os2-ci", "text": "Catalog Intelligence. Drop in a product with missing data.", "instructions": "Name the product with pride, then matter-of-fact." },
+    { "id": "os2-ci2", "text": "It scans the web, finds the exact sources, and fills every column you ask for. In your brand's voice.", "instructions": "Quick and impressive, building momentum through the three actions. Small pause before 'In your brand's voice'." },
+    { "id": "os2-ci3", "text": "One hundred percent data accuracy.", "instructions": "Slow, proud and weighty, every word landing." },
+    { "id": "os2-vi", "text": "Visual Intelligence. One poor photo? It searches official brand pages, picks every angle, and cleans every watermark.", "instructions": "Sleek and visual, a creative-studio feel. A playful lift on 'One poor photo?', then quick and precise." },
+    { "id": "os2-vi2", "text": "Or generates studio and lifestyle shots.", "instructions": "Smooth and elegant." },
+    { "id": "os2-vi3", "text": "And turns long descriptions into visual stories that sell.", "instructions": "Confident, a slight smile on 'stories that sell'." },
+    { "id": "os2-ge", "text": "The Growth Engine finds every search your buyers make.", "instructions": "Driving and intense, the hero feature. Emphasise 'every search'." },
+    { "id": "os2-ge2", "text": "Builds a page for every one of them.", "instructions": "Fast and matter-of-fact." },
+    { "id": "os2-ge3", "text": "And ranks you number one. On Google SEO. A-E-O. And G-E-O.", "instructions": "Crescendo. 'Number one' is the peak. Then spell the letters crisply: S-E-O, A-E-O, G-E-O, with a beat between each." },
+    { "id": "os2-ag", "text": "Store Assistant edits your store by chat. Website Restructure rebuilds your navigation. And Growth Sync keeps it growing, every day.", "instructions": "Quick, confident three-part list, even rhythm." },
+    { "id": "os2-end1", "text": "One operating system. Twenty-five thousand dollars a month, saved.", "instructions": "Big summary. Pause after 'operating system'. Land 'saved' with a smile." },
+    { "id": "os2-end2", "text": "Say goodbye to busywork. Welcome to Autommerce OS.", "instructions": "Grand finale. Brief pause before 'Welcome to Autommerce OS', delivered warmly and proudly." }
+  ]
+}

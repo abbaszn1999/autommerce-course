@@ -1,0 +1,173 @@
+{
+ "stage": "l2-enrich-result",
+ "video": "captures/course/l2-enrich-result/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 28.629,
+ "frames": 1868,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 0.875,
+   "type": "mark",
+   "name": "show:enrich:titleTag"
+  },
+  {
+   "t": 2.241,
+   "type": "mark",
+   "name": "shown:enrich:titleTag"
+  },
+  {
+   "t": 2.241,
+   "type": "spot",
+   "name": "col:enrich:titleTag",
+   "box": {
+    "x": 480,
+    "y": 141,
+    "w": 200,
+    "h": 36
+   }
+  },
+  {
+   "t": 4.126,
+   "type": "mark",
+   "name": "show:enrich:productSpecifications"
+  },
+  {
+   "t": 8.039,
+   "type": "mark",
+   "name": "shown:enrich:productSpecifications"
+  },
+  {
+   "t": 8.039,
+   "type": "spot",
+   "name": "col:enrich:productSpecifications",
+   "box": {
+    "x": 1200,
+    "y": 141,
+    "w": 200,
+    "h": 36
+   }
+  },
+  {
+   "t": 8.227,
+   "type": "move",
+   "name": "specs-cell",
+   "box": {
+    "x": 1212,
+    "y": 186,
+    "w": 175,
+    "h": 49
+   },
+   "from": {
+    "x": 992,
+    "y": 702
+   },
+   "ms": 650
+  },
+  {
+   "t": 9.033,
+   "type": "click",
+   "name": "specs-cell",
+   "box": {
+    "x": 1212,
+    "y": 186,
+    "w": 175,
+    "h": 49
+   },
+   "x": 1299.5,
+   "y": 210.5
+  },
+  {
+   "t": 10.156,
+   "type": "spot",
+   "name": "specs-dialog",
+   "box": {
+    "x": 288,
+    "y": 109,
+    "w": 1024,
+    "h": 683
+   }
+  },
+  {
+   "t": 13.697,
+   "type": "mark",
+   "name": "specs-close"
+  },
+  {
+   "t": 14.718,
+   "type": "move",
+   "name": "faq-cell",
+   "box": {
+    "x": 1038,
+    "y": 186,
+    "w": 149,
+    "h": 30
+   },
+   "from": {
+    "x": 1299.5,
+    "y": 210.5
+   },
+   "ms": 650
+  },
+  {
+   "t": 15.517,
+   "type": "click",
+   "name": "faq-cell",
+   "box": {
+    "x": 1038,
+    "y": 186,
+    "w": 149,
+    "h": 30
+   },
+   "x": 1112.5,
+   "y": 201
+  },
+  {
+   "t": 16.669,
+   "type": "spot",
+   "name": "faq-dialog",
+   "box": {
+    "x": 544,
+    "y": 110,
+    "w": 512,
+    "h": 680
+   }
+  },
+  {
+   "t": 20.204,
+   "type": "mark",
+   "name": "faq-close"
+  },
+  {
+   "t": 21.156,
+   "type": "mark",
+   "name": "show:enrich:custom_key_selling_points"
+  },
+  {
+   "t": 25.286,
+   "type": "mark",
+   "name": "shown:enrich:custom_key_selling_points"
+  },
+  {
+   "t": 25.286,
+   "type": "spot",
+   "name": "col:enrich:custom_key_selling_points",
+   "box": {
+    "x": 1400,
+    "y": 141,
+    "w": 200,
+    "h": 36
+   }
+  },
+  {
+   "t": 28.629,
+   "type": "end"
+  }
+ ]
+}

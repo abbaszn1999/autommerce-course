@@ -1,0 +1,141 @@
+{
+  "voice": "cedar",
+  "tempo": 1.12,
+  "tighten": 0.2,
+  "instructions": "You are a world-class commercial voice-over artist recording a fast, modern software launch film, like the best 2026 product films from Stripe, Linear and Slack. Energetic, confident and bright, with strong forward momentum. Speak briskly, around 180 words per minute. Keep the pauses at commas and full stops very short. Crisp consonants, a clear modern American delivery and a smile in the voice. Never slow, never dramatic, never sing-song. Pronounce Autommerce as 'Auto-merce', rhyming with commerce.",
+  "cues": [
+    {
+      "id": "p2-k1",
+      "text": "Enrich the catalog. Fix the SEO. Shoot the visuals. Build the landing pages. Run Google. Run Meta.",
+      "instructions": "A rapid-fire to-do list of six crisp commands, each a beat apart, the pressure building a little with every one. Tiny gaps only. Spell S-E-O as letters.",
+      "tempo": 1.06
+    },
+    {
+      "id": "p2-k2",
+      "text": "Every week. For every SKU.",
+      "instructions": "Knowing and punchy, a little weary: the weight of it. Say SKU as 'skew'.",
+      "tempo": 1.04
+    },
+    {
+      "id": "p2-l1",
+      "text": "Your store is live. Your products are selling.",
+      "instructions": "A confident, warm open, quick and knowing.",
+      "tempo": 1.06
+    },
+    {
+      "id": "p2-l2",
+      "text": "But every page could sell more.",
+      "instructions": "A sly, intriguing turn. Lean on 'every' and 'more'.",
+      "tempo": 1.04
+    },
+    {
+      "id": "p2-l3",
+      "text": "Fully enriched. SEO and CRO optimised. Visually stunning. Ready to scale on Google and Meta.",
+      "instructions": "An exciting, rising list of four upgrades, crisp and fast, building to 'Google and Meta'. Spell S-E-O and C-R-O as letters."
+    },
+    {
+      "id": "p2-p1",
+      "text": "Today, that takes four teams, and up to sixty thousand dollars a month.",
+      "instructions": "Knowing and brisk. Lift on 'four teams' and on 'sixty thousand dollars'."
+    },
+    {
+      "id": "p2-t1",
+      "text": "Or, one platform.",
+      "instructions": "Quick and decisive, like a trailer line just before the drop.",
+      "tempo": 1.06
+    },
+    {
+      "id": "p2-t2",
+      "text": "Autommerce OS. Four AI agents that run your entire store.",
+      "instructions": "A proud, energetic product reveal. Only a short beat after 'Autommerce OS'.",
+      "tempo": 1.14
+    },
+    {
+      "id": "p2-c1",
+      "text": "Catalog Intelligence takes any supplier file, and enriches any column you need.",
+      "instructions": "Name the product with pride, then fast and capable. Stress both uses of 'any'.",
+      "tempo": 1.05
+    },
+    {
+      "id": "p2-c1b",
+      "text": "Need a new column? Just ask. It's done.",
+      "instructions": "Playful and quick: a question, then two snappy answers.",
+      "tempo": 1.03
+    },
+    {
+      "id": "p2-c2",
+      "text": "It also builds a stunning, ready-to-publish gallery for every SKU.",
+      "instructions": "Excited and vivid, with real energy on 'stunning'. Say SKU as 'skew'. Keep it moving."
+    },
+    {
+      "id": "p2-c3",
+      "text": "And turns every product page into a landing page.",
+      "instructions": "Confident and fast, landing 'landing page'.",
+      "tempo": 1.15
+    },
+    {
+      "id": "p2-v1",
+      "text": "Vera works inside your store. Clean the data, build collections, fix the SEO, write the blog.",
+      "instructions": "Warm on 'Vera', pronounced 'VEER-ah', then a rapid, even list of four commands. Spell S-E-O as letters.",
+      "tempo": 1.05
+    },
+    {
+      "id": "p2-v1b",
+      "text": "Anything you can imagine, Vera gets it done in minutes.",
+      "instructions": "Big and bright, with a smile. Stress 'anything' and 'minutes'. Vera is 'VEER-ah'.",
+      "tempo": 1.03
+    },
+    {
+      "id": "p2-v2",
+      "text": "And its Growth Engine finds what shoppers search for, and builds the pages to win it.",
+      "instructions": "Driving and energetic. Emphasise 'Growth Engine' and 'win it'.",
+      "tempo": 1.03
+    },
+    {
+      "id": "p2-g1",
+      "text": "On Google, your agent studies competitors, builds the campaigns, and optimises them every day.",
+      "instructions": "Brisk and capable, an even three-part list.",
+      "tempo": 1.0
+    },
+    {
+      "id": "p2-m1",
+      "text": "On Meta, it audits your profile, runs a SWOT analysis, tracks the winning campaigns in your industry, and plans your budget.",
+      "instructions": "A fast, impressive list, each item crisp. Say SWOT as one word, 'swot'.",
+      "tempo": 1.0
+    },
+    {
+      "id": "p2-m2",
+      "text": "Then it builds your whole month in one calendar, designs every creative in a click, and A B tests every day.",
+      "instructions": "Sleek and quick, with a smile on 'in a click'. Say 'A B tests' as the letters A and B.",
+      "tempo": 1.0
+    },
+    {
+      "id": "p2-a1",
+      "text": "Any store. Any industry.",
+      "instructions": "Two wide, confident statements, close together.",
+      "tempo": 1.08
+    },
+    {
+      "id": "p2-a2",
+      "text": "And nothing goes live without your yes.",
+      "instructions": "Reassuring and firm, at pace. Land 'your yes'."
+    },
+    {
+      "id": "p2-e1",
+      "text": "Four teams of work. One subscription.",
+      "instructions": "The big summary. A short beat after 'work', then land 'One subscription' with a smile."
+    },
+    {
+      "id": "p2-e2",
+      "text": "Autommerce OS. Your whole ecommerce team, as software.",
+      "instructions": "A warm, confident finale. A short beat after 'Autommerce OS'.",
+      "tempo": 1.07
+    },
+    {
+      "id": "p2-e3",
+      "text": "Try it free for fourteen days.",
+      "instructions": "Friendly and inviting, upbeat.",
+      "tempo": 1.08
+    }
+  ]
+}

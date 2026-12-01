@@ -1,0 +1,330 @@
+{
+  "stage": "v3b-showcase",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "robot-row",
+      "file": "captures/v3b-showcase/01-robot-row.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "eye": {
+          "x": 405,
+          "y": 705,
+          "w": 20,
+          "h": 20
+        },
+        "row": {
+          "x": 337,
+          "y": 695,
+          "w": 2326,
+          "h": 81
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-hero",
+      "file": "captures/v3b-showcase/02-robot-hero.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-scroll-1",
+      "file": "captures/v3b-showcase/03-robot-scroll-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-scroll-2",
+      "file": "captures/v3b-showcase/04-robot-scroll-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-scroll-3",
+      "file": "captures/v3b-showcase/05-robot-scroll-3.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "robot-carousel",
+      "file": "captures/v3b-showcase/06-robot-carousel.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":279,\"y\":235,\"w\":980,\"h\":558}"
+    },
+    {
+      "name": "robot-swipe-1",
+      "file": "captures/v3b-showcase/07-robot-swipe-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":279,\"y\":235,\"w\":980,\"h\":558}"
+    },
+    {
+      "name": "robot-swipe-2",
+      "file": "captures/v3b-showcase/08-robot-swipe-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":279,\"y\":235,\"w\":980,\"h\":558}"
+    },
+    {
+      "name": "kitchen-row",
+      "file": "captures/v3b-showcase/09-kitchen-row.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "eye": {
+          "x": 405,
+          "y": 786,
+          "w": 20,
+          "h": 20
+        },
+        "row": {
+          "x": 337,
+          "y": 776,
+          "w": 2326,
+          "h": 81
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "kitchen-hero",
+      "file": "captures/v3b-showcase/10-kitchen-hero.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "kitchen-scroll-1",
+      "file": "captures/v3b-showcase/11-kitchen-scroll-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "kitchen-scroll-2",
+      "file": "captures/v3b-showcase/12-kitchen-scroll-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "kitchen-scroll-3",
+      "file": "captures/v3b-showcase/13-kitchen-scroll-3.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "kitchen-carousel",
+      "file": "captures/v3b-showcase/14-kitchen-carousel.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":279,\"y\":235,\"w\":980,\"h\":558}"
+    },
+    {
+      "name": "kitchen-swipe-1",
+      "file": "captures/v3b-showcase/15-kitchen-swipe-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":279,\"y\":235,\"w\":980,\"h\":558}"
+    },
+    {
+      "name": "kitchen-swipe-2",
+      "file": "captures/v3b-showcase/16-kitchen-swipe-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/products-visualizer?project=129e0a96-c47c-4f01-9917-2dac3b76c2f6",
+      "boxes": {
+        "dialog": {
+          "x": 250,
+          "y": 94,
+          "w": 1100,
+          "h": 712
+        },
+        "iframe": {
+          "x": 271,
+          "y": 245,
+          "w": 1058,
+          "h": 540
+        }
+      },
+      "note": "{\"x\":279,\"y\":235,\"w\":980,\"h\":558}"
+    }
+  ]
+}

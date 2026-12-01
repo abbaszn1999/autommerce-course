@@ -1,0 +1,84 @@
+{
+ "stage": "l1-usage",
+ "video": "captures/course/l1-usage/video.mp4",
+ "viewport": {
+  "width": 1600,
+  "height": 900
+ },
+ "duration": 12.087,
+ "frames": 65,
+ "events": [
+  {
+   "t": 0,
+   "type": "start"
+  },
+  {
+   "t": 1.915,
+   "type": "mark",
+   "name": "to-uses"
+  },
+  {
+   "t": 2.662,
+   "type": "spot",
+   "name": "uses",
+   "box": {
+    "x": 308,
+    "y": 274,
+    "w": 1232,
+    "h": 221
+   }
+  },
+  {
+   "t": 2.708,
+   "type": "move",
+   "name": "uses",
+   "box": {
+    "x": 377,
+    "y": 291,
+    "w": 369,
+    "h": 20
+   },
+   "from": {
+    "x": 900,
+    "y": 600
+   },
+   "ms": 650
+  },
+  {
+   "t": 6.384,
+   "type": "mark",
+   "name": "to-log"
+  },
+  {
+   "t": 7.089,
+   "type": "spot",
+   "name": "log",
+   "box": {
+    "x": 308,
+    "y": 519,
+    "w": 1232,
+    "h": 492
+   }
+  },
+  {
+   "t": 7.118,
+   "type": "move",
+   "name": "log",
+   "box": {
+    "x": 373,
+    "y": 536,
+    "w": 148,
+    "h": 20
+   },
+   "from": {
+    "x": 900,
+    "y": 600
+   },
+   "ms": 650
+  },
+  {
+   "t": 12.087,
+   "type": "end"
+  }
+ ]
+}

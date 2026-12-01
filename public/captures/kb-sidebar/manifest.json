@@ -1,0 +1,17 @@
+{
+  "stage": "kb-sidebar",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "sidebar-expanded",
+      "file": "captures/kb-sidebar/01-sidebar-expanded.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/waha-lifestyle",
+      "boxes": {},
+      "note": ""
+    }
+  ]
+}

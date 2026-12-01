@@ -1,0 +1,94 @@
+{
+  "stage": "p2-agents",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "assistant-typed",
+      "file": "captures/p2-agents/01-assistant-typed.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/store-assistant",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "assistant-progress-01",
+      "file": "captures/p2-agents/02-assistant-progress-01.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/store-assistant",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "assistant-progress-02",
+      "file": "captures/p2-agents/03-assistant-progress-02.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/store-assistant",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "assistant-progress-03",
+      "file": "captures/p2-agents/04-assistant-progress-03.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/store-assistant",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "assistant-progress-04",
+      "file": "captures/p2-agents/05-assistant-progress-04.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/store-assistant",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "assistant-done",
+      "file": "captures/p2-agents/06-assistant-done.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/store-assistant",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "restructure-test1",
+      "file": "captures/p2-agents/07-restructure-test1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/website-restructure",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "restructure-test1-open",
+      "file": "captures/p2-agents/08-restructure-test1-open.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/website-restructure",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "restructure-test1-hover",
+      "file": "captures/p2-agents/09-restructure-test1-hover.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/website-restructure",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "restructure-autommerce",
+      "file": "captures/p2-agents/10-restructure-autommerce.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/website-restructure",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "restructure-autommerce-open",
+      "file": "captures/p2-agents/11-restructure-autommerce-open.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/website-restructure",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "restructure-autommerce-hover",
+      "file": "captures/p2-agents/12-restructure-autommerce-hover.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/website-restructure",
+      "boxes": {},
+      "note": ""
+    }
+  ]
+}

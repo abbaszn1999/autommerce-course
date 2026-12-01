@@ -1,0 +1,521 @@
+{
+  "stage": "c3-enrich",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "dpr": 2,
+  "steps": [
+    {
+      "name": "enrich-open",
+      "file": "captures/c3-enrich/01-enrich-open.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "preset": {
+          "x": 192,
+          "y": 207,
+          "w": 242,
+          "h": 28
+        },
+        "newToggle": {
+          "x": 361,
+          "y": 278,
+          "w": 51,
+          "h": 19
+        },
+        "existingToggle": {
+          "x": 412,
+          "y": 278,
+          "w": 65,
+          "h": 19
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "on-title-tag",
+      "file": "captures/c3-enrich/02-on-title-tag.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "toggle": {
+          "x": 241,
+          "y": 319,
+          "w": 14,
+          "h": 14
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "on-product-description",
+      "file": "captures/c3-enrich/03-on-product-description.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "toggle": {
+          "x": 241,
+          "y": 355,
+          "w": 14,
+          "h": 14
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "on-product-specifications",
+      "file": "captures/c3-enrich/04-on-product-specifications.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "toggle": {
+          "x": 241,
+          "y": 391,
+          "w": 14,
+          "h": 14
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "on-faq-section",
+      "file": "captures/c3-enrich/05-on-faq-section.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "toggle": {
+          "x": 241,
+          "y": 427,
+          "w": 14,
+          "h": 14
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "description-settings",
+      "file": "captures/c3-enrich/06-description-settings.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "row": {
+          "x": 216,
+          "y": 345,
+          "w": 263,
+          "h": 131
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "description-typing-1",
+      "file": "captures/c3-enrich/07-description-typing-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "dialog": {
+          "x": 556,
+          "y": 264,
+          "w": 489,
+          "h": 372
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "description-typing-2",
+      "file": "captures/c3-enrich/08-description-typing-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "dialog": {
+          "x": 544,
+          "y": 256,
+          "w": 512,
+          "h": 389
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "description-typing-3",
+      "file": "captures/c3-enrich/09-description-typing-3.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "dialog": {
+          "x": 544,
+          "y": 256,
+          "w": 512,
+          "h": 389
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "description-instructed",
+      "file": "captures/c3-enrich/10-description-instructed.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "row": {
+          "x": 216,
+          "y": 345,
+          "w": 263,
+          "h": 131
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "custom-name-4",
+      "file": "captures/c3-enrich/11-custom-name-4.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "input": {
+          "x": 229,
+          "y": 498,
+          "w": 237,
+          "h": 32
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "custom-name-9",
+      "file": "captures/c3-enrich/12-custom-name-9.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "input": {
+          "x": 229,
+          "y": 498,
+          "w": 237,
+          "h": 32
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "custom-name-14",
+      "file": "captures/c3-enrich/13-custom-name-14.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "input": {
+          "x": 229,
+          "y": 498,
+          "w": 237,
+          "h": 32
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "custom-name-18",
+      "file": "captures/c3-enrich/14-custom-name-18.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "input": {
+          "x": 229,
+          "y": 498,
+          "w": 237,
+          "h": 32
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "custom-added",
+      "file": "captures/c3-enrich/15-custom-added.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "row": {
+          "x": 216,
+          "y": 453,
+          "w": 263,
+          "h": 175
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "custom-typing-1",
+      "file": "captures/c3-enrich/16-custom-typing-1.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "dialog": {
+          "x": 552,
+          "y": 262,
+          "w": 495,
+          "h": 376
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "custom-typing-2",
+      "file": "captures/c3-enrich/17-custom-typing-2.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "dialog": {
+          "x": 544,
+          "y": 256,
+          "w": 512,
+          "h": 389
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "custom-typing-3",
+      "file": "captures/c3-enrich/18-custom-typing-3.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "dialog": {
+          "x": 544,
+          "y": 256,
+          "w": 512,
+          "h": 389
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "custom-instructed",
+      "file": "captures/c3-enrich/19-custom-instructed.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "row": {
+          "x": 216,
+          "y": 453,
+          "w": 263,
+          "h": 194
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "existing-view",
+      "file": "captures/c3-enrich/20-existing-view.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "existingToggle": {
+          "x": 412,
+          "y": 278,
+          "w": 65,
+          "h": 19
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "enrich-sources",
+      "file": "captures/c3-enrich/21-enrich-sources.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "productName": {
+          "x": 216,
+          "y": 455,
+          "w": 263,
+          "h": 28
+        },
+        "sourceUrls": {
+          "x": 216,
+          "y": 642,
+          "w": 263,
+          "h": 28
+        },
+        "imageUrls": {
+          "x": 216,
+          "y": 674,
+          "w": 263,
+          "h": 28
+        },
+        "lensFounds": {
+          "x": 216,
+          "y": 738,
+          "w": 263,
+          "h": 28
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "settings-open",
+      "file": "captures/c3-enrich/22-settings-open.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "language": {
+          "x": 200,
+          "y": 582,
+          "w": 101,
+          "h": 14
+        },
+        "global": {
+          "x": 200,
+          "y": 654,
+          "w": 175,
+          "h": 14
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "enrich-ready",
+      "file": "captures/c3-enrich/23-enrich-ready.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {
+        "header": {
+          "x": 508,
+          "y": 152,
+          "w": 14,
+          "h": 14
+        },
+        "run": {
+          "x": 192,
+          "y": 800,
+          "w": 287,
+          "h": 40
+        }
+      },
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-01",
+      "file": "captures/c3-enrich/24-enrich-progress-01.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-02",
+      "file": "captures/c3-enrich/25-enrich-progress-02.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-03",
+      "file": "captures/c3-enrich/26-enrich-progress-03.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-04",
+      "file": "captures/c3-enrich/27-enrich-progress-04.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-05",
+      "file": "captures/c3-enrich/28-enrich-progress-05.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-06",
+      "file": "captures/c3-enrich/29-enrich-progress-06.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-07",
+      "file": "captures/c3-enrich/30-enrich-progress-07.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-08",
+      "file": "captures/c3-enrich/31-enrich-progress-08.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-09",
+      "file": "captures/c3-enrich/32-enrich-progress-09.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-10",
+      "file": "captures/c3-enrich/33-enrich-progress-10.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-11",
+      "file": "captures/c3-enrich/34-enrich-progress-11.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-12",
+      "file": "captures/c3-enrich/35-enrich-progress-12.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-13",
+      "file": "captures/c3-enrich/36-enrich-progress-13.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-progress-14",
+      "file": "captures/c3-enrich/37-enrich-progress-14.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-done",
+      "file": "captures/c3-enrich/38-enrich-done.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-results-end",
+      "file": "captures/c3-enrich/39-enrich-results-end.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-scroll-600",
+      "file": "captures/c3-enrich/40-enrich-scroll-600.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-scroll-1200",
+      "file": "captures/c3-enrich/41-enrich-scroll-1200.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-scroll-1800",
+      "file": "captures/c3-enrich/42-enrich-scroll-1800.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "enrich-scroll-2400",
+      "file": "captures/c3-enrich/43-enrich-scroll-2400.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    },
+    {
+      "name": "row-preview",
+      "file": "captures/c3-enrich/44-row-preview.png",
+      "url": "https://data-enrichment-ai.onrender.com/w/abc/catalog-intelligence/c2e1ff29-f37e-4481-b878-8d0fe6cdc002",
+      "boxes": {},
+      "note": ""
+    }
+  ]
+}
