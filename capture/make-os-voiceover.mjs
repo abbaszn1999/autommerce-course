@@ -16,13 +16,17 @@ const rawDir = join("public", "vo", folder, "raw");
 const outDir = join("public", "vo", folder);
 mkdirSync(rawDir, { recursive: true });
 
-const key = readFileSync("C:\\Users\\abbas\\Desktop\\projects\\Data entry\\.env", "utf8")
-  .split(/\r?\n/)
-  .find((l) => l.startsWith("OPENAI_API_KEY="))
-  ?.slice("OPENAI_API_KEY=".length)
-  .trim()
-  .replace(/^["']|["']$/g, "");
-if (!key) throw new Error("OPENAI_API_KEY not found in the app .env");
+// Cloud/Linux: set OPENAI_API_KEY in the environment. Owner's laptop: falls back to the app .env.
+const appEnv = "C:\\Users\\abbas\\Desktop\\projects\\Data entry\\.env";
+const key =
+  process.env.OPENAI_API_KEY?.trim() ||
+  (existsSync(appEnv) ? readFileSync(appEnv, "utf8") : "")
+    .split(/\r?\n/)
+    .find((l) => l.startsWith("OPENAI_API_KEY="))
+    ?.slice("OPENAI_API_KEY=".length)
+    .trim()
+    .replace(/^["']|["']$/g, "");
+if (!key) throw new Error("OPENAI_API_KEY is not set (environment variable, or the app .env on the owner's laptop)");
 
 const metaFile = join(outDir, "meta.json");
 const meta = existsSync(metaFile) ? JSON.parse(readFileSync(metaFile, "utf8")) : {};

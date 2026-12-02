@@ -99,8 +99,50 @@ and anything that looked wrong. Do not merge into `main`.
 
 - Do not commit secrets. There are none needed for rendering; `.env*` and `capture/.auth/` are excluded.
 - Do not delete project files.
-- Lesson 3 (Vera, Google Ads and Meta Ads in summary) is **not** started and waits for the owner's
-  approval of Lessons 1 and 2. It needs live screen recording against the real app with the owner's demo
-  login, which stays on the owner's laptop. Do not attempt it in the cloud.
 - `capture/course/RESUME.md` is the capture agent's diary. Its first lines say the finals were delivered;
   that is not true yet. Rendering them is this job.
+
+## Part 2: Lesson 3 (ONLY after the owner approves Lessons 1 and 2 in the chat)
+
+Stop after Part 1 and report. Do not start Lesson 3 until the owner tells you, in the session, that
+Lessons 1 and 2 are approved (he may ask for changes first; apply them and re-render).
+
+Lesson 3 is "Vera, Google Ads and Meta Ads in summary". It is the one lesson not yet recorded. The
+approved narration script is `capture/course/Narration Script v1.md` (section "Lesson 3: The agents",
+about 6 minutes); its voice cues (`l3-intro`, `l3-vera-*`, `l3-google`, `l3-meta`, `l3-recap`) are already
+in `src/course/vo-course.json`. The chapter plan and clips (`l3-vera`, `l3-ads`) are in
+`capture/course/RESUME.md` ("Lesson 3"). Follow the same structure, cue format and edit style as
+`lesson1.tsx` / `lesson2.tsx` (and the recorder kit in `capture/course/`, e.g. `l2-a.mjs` as a pattern).
+
+Recording and voice need these **environment variables** (the owner sets them in the cloud environment
+settings; if one is missing, stop and ask him to add it; never ask for the value in chat, never print
+or commit it):
+
+| Name | Used for |
+|---|---|
+| `DEMO_USER`, `DEMO_PASS` | the demo account login on https://platform.autommerce.com (`capture/course/rec.mjs`, `session.mjs`) |
+| `OPENAI_API_KEY` | the cedar voice-over (`capture/course/voice.mjs` → `capture/make-os-voiceover.mjs`) |
+
+The cloud environment's network access must allow `platform.autommerce.com` and `api.openai.com`.
+
+Linux notes: `npx playwright install chromium` first (the recorder uses the bundled Chromium when not on
+Windows, Edge on the owner's laptop). `capture/.auth/` is git-ignored: sign in again with
+`node capture/course/session.mjs`. Use only the demo workspace "Acme Electronics" (slug
+`acme-electronics`).
+
+Hard rules for recording (unchanged):
+- Never open a client workspace or show client data. The recorder aborts if a client name appears.
+- **The Google Ads and Meta Ads pages in the app are behind a preview password. Never look for it, never
+  enter it, never open those pages.** The ads part of Lesson 3 is shown by hovering the agents in the
+  sidebar and dashboard only, plus slides.
+- Every credit balance must be blurred (the recorder blurs credit and plan figures; check the frames).
+- Don't start AI runs that spend more than a few credits; stay within the course cap (about 150 credits
+  total, about 34 already used; Lesson 3 needs only a handful of Vera turns).
+- Keep the whole course within about 30 minutes: Lessons 1 + 2 ≈ 16–17 min, so Lesson 3 ≈ 8–10 min at most.
+- Pronounce Vera "VEER-uh". Never claim the agents share ad results or Meta data (they share the business
+  profile). Avoid the word "retargeting". No Google video campaigns.
+
+Then render Lesson 3 like the others (add it to `CourseRoot.tsx` as `Course-L3-cedar`), run the loudness
+pass, QA, push to the `course-renders` branch, and report. Finally, join the three finished lessons into
+one file with ffmpeg's concat (no re-render) and deliver it as `deliveries/course/Autommerce OS Course -
+Full (final 1080p).mp4`. Wait for the owner's approval before finishing.

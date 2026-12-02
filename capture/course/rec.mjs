@@ -111,7 +111,8 @@ function markSensitive() {
 
 /** A fresh browser on the live platform, signed in as the demo user. */
 export async function openSession({ signedIn = true } = {}) {
-  const browser = await chromium.launch({ channel: "msedge", headless: true });
+  // Windows: Microsoft Edge. Linux/cloud: Playwright's bundled Chromium (npx playwright install chromium).
+  const browser = await chromium.launch(process.platform === "win32" ? { channel: "msedge", headless: true } : { headless: true });
   const context = await browser.newContext({
     storageState: signedIn && existsSync(STATE) ? STATE : undefined,
     viewport: VIEWPORT,
